@@ -167,11 +167,14 @@
 - Nessa sees the blue light. *Three viewers.* She realizes she's live. Owen is crossing the half-flooded bar on foot, waist-deep, with Kim's cruiser and Brennan behind him.
 - Owen breaks the bolt and hauls Thea out with the water at her chin. Nessa runs for her boat, and in the storm surge it hits Gannet Rocks, the same rocks where Marin's shoes were found.
 
+*(As drafted: Thea clings to the iron rungs under the lid, in the dark, with her fingers in Marin's scratch marks. She keeps Nessa talking and learns Tobias is alive in the boathouse. Nessa peels the tape off the camera, sees solid blue, and runs. Owen wades the half-open bar and cuts the padlock with the bolt cutters left there in Ch 12. Nessa's running lights vanish at Gannet Rocks.)*
+
 **Ending hook:** On the studio floor, dropped from Nessa's coat, Marin's phone lights up. In the drafts folder is one unsent message, written at 11:59 p.m. three years ago and addressed to Thea's number.
 
 ### Chapter 15: High Water Mark
 **Status line:** `GUEST HOUSE · CAM 01 · OFFLINE`
 **POV:** Thea
+- *(As drafted: Marin's 11:59 draft is addressed "to whoever you are" and breaks off at "the proof is in the frame of the," which leads to the ledgers hidden behind her self-portrait canvas. Thea cancels the old phone line. The epilogue tag reads "You didn't find everything, Thea," mailed from Nova Scotia.)*
 - Thea reads Marin's draft: *"Thea, I don't know you, but you stayed with me. If I'm gone, look under the easel. They'll say I drowned. Don't let them."* The ledgers she hid are the proof.
 - In the aftermath, Brennan resigns and is charged and Ines surrenders her license. The insurer claws back the payout and the town has to live with what it bought. Tobias is found alive, locked in the Calder boathouse. Nessa's body is never recovered.
 - Thea and Owen face the truth about each other on the widow's walk: two liars, one marriage, and a decision to start over honestly. Thea unplugs the camera, and the blue light dies.
@@ -180,5 +183,4 @@
 
 ---
 
-> **Approve this blueprint to begin drafting Front Matter + Chapters 1–2?**
-> *(Front Matter and Chapter 1 are already drafted per your opening request. On approval, production continues with Chapters 2–3.)*
+> ✅ **Approved. Manuscript complete (Chapters 1–15 + back matter).**

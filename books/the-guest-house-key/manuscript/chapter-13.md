@@ -122,7 +122,11 @@ Keep her talking.
 
 Nessa looks at the floor by the back wall, at the rag rug, and I watch something move in her face, something that might once have been grief.
 
-"I came across at 10:41. She was in here, on her phone, typing to you." Her voice stays even. "She told me she knew. She said she was telling Owen when he got home. She was so *calm.*"
+"I came across at 10:41. She let me in. Can you believe that? I said I wanted to talk." Her voice stays even. "We fought for half an hour, and she walked out here to get away from me, and sat on that stool typing on her phone. To you, it turns out. I waited in the kitchen with a bottle of wine. A little before midnight, I came out to make up."
+
+*i'm not alone tonight. that's the problem.*
+
+"She told me she knew," Nessa says. "She said she was telling Owen when he got home. She was so *calm.*"
 
 "The ice," I say.
 

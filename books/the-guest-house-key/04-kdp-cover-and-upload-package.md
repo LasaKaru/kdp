@@ -17,7 +17,7 @@
 
 **Editable source:** `art/src/cover.html` (vector SVG and real fonts). Re-render everything with `node art/src/render.js` to change the title, pen name or tagline in seconds.
 
-> **Paperback full wrap:** The spine width depends on the final page count, so build the wrap in Cover Creator after the manuscript is finished, using the text-free art.
+> **Paperback full wrap:** The manuscript is finished at about 26,900 words, which comes to roughly 120–130 pages at 5.5 x 8.5 in on cream paper. Upload the formatted interior first, so KDP knows the exact page count and spine width, then build the wrap in Cover Creator with the text-free art.
 
 ---
 

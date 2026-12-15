@@ -5,7 +5,7 @@
 | Step | File | Status |
 |---|---|---|
 | 1. Blueprint | [`01-blueprint.md`](01-blueprint.md) | ✅ Done |
-| 2. Master outline (15 chapters) | [`02-master-outline.md`](02-master-outline.md) | ✅ Approved |
+| 2. Master outline (15 chapters) | [`02-master-outline.md`](02-master-outline.md) | ✅ Approved (with as-drafted notes) |
 | 3. Front matter | [`manuscript/00-front-matter.md`](manuscript/00-front-matter.md) | ✅ Done |
 | 3. Chapter 1: Low Tide | [`manuscript/chapter-01.md`](manuscript/chapter-01.md) | ✅ Done |
 | 3. Chapter 2: Nobody Crossed the Bar | [`manuscript/chapter-02.md`](manuscript/chapter-02.md) | ✅ Done |
@@ -20,8 +20,23 @@
 | 3. Chapter 11: Fresh Water | [`manuscript/chapter-11.md`](manuscript/chapter-11.md) | ✅ Done |
 | 3. Chapter 12: The Cistern | [`manuscript/chapter-12.md`](manuscript/chapter-12.md) | ✅ Done |
 | 3. Chapter 13: The Guest House Key | [`manuscript/chapter-13.md`](manuscript/chapter-13.md) | ✅ Done |
-| 3. Chapters 14–15 + back matter | — | ⏳ Final batch |
+| 3. Chapter 14: Live View | [`manuscript/chapter-14.md`](manuscript/chapter-14.md) | ✅ Done |
+| 3. Chapter 15: High Water Mark | [`manuscript/chapter-15.md`](manuscript/chapter-15.md) | ✅ Done |
+| 3. Back matter (review request, author bio, Book 2 teaser) | [`manuscript/99-back-matter.md`](manuscript/99-back-matter.md) | ✅ Done |
 | 3. Back matter | — | ⏳ At the end |
 | 4. Cover art and upload package | [`04-kdp-cover-and-upload-package.md`](04-kdp-cover-and-upload-package.md), [`art/final/`](art/final/) | ✅ Delivered early |
 
-**Kindle Create import:** Use [`manuscript/the-guest-house-key-manuscript.md`](manuscript/the-guest-house-key-manuscript.md), the combined file. Convert it with `pandoc the-guest-house-key-manuscript.md -o book.docx`, then open the .docx in Kindle Create. It detects the `##` headings as chapters automatically.
+**Manuscript complete:** about 26,900 words (15 chapters plus front and back matter). That's roughly 120–130 pages at 5.5 x 8.5 in.
+
+**Kindle Create import:** Open [`manuscript/the-guest-house-key-kindle-create.docx`](manuscript/the-guest-house-key-kindle-create.docx) in Kindle Create. It's generated from the combined Markdown with a page break before every chapter, centered scene breaks, and `Heading 2` chapter titles that Kindle Create detects automatically.
+
+To regenerate it after edits:
+
+```bash
+cd manuscript && pandoc the-guest-house-key-manuscript.md -t docx --lua-filter=kindle-pagebreaks.lua -o the-guest-house-key-kindle-create.docx
+```
+
+**Before you publish:**
+- Replace the ISBN placeholders on the copyright page.
+- Personalize the About the Author bio. It's written for the Imogen Vale pen name, so adjust it so it's true to you.
+- Select **Yes** for AI-generated text and images in KDP's Content step (see `04-kdp-cover-and-upload-package.md`).

@@ -2859,7 +2859,11 @@ Keep her talking.
 
 Nessa looks at the floor by the back wall, at the rag rug, and I watch something move in her face, something that might once have been grief.
 
-"I came across at 10:41. She was in here, on her phone, typing to you." Her voice stays even. "She told me she knew. She said she was telling Owen when he got home. She was so *calm.*"
+"I came across at 10:41. She let me in. Can you believe that? I said I wanted to talk." Her voice stays even. "We fought for half an hour, and she walked out here to get away from me, and sat on that stool typing on her phone. To you, it turns out. I waited in the kitchen with a bottle of wine. A little before midnight, I came out to make up."
+
+*i'm not alone tonight. that's the problem.*
+
+"She told me she knew," Nessa says. "She said she was telling Owen when he got home. She was so *calm.*"
 
 "The ice," I say.
 
@@ -2924,3 +2928,485 @@ Water pours from the pipe somewhere behind me, roaring in the dark, rising aroun
 Her voice comes through the boards above, muffled and calm.
 
 "Second wife. Same house. The town won't lie for him twice." A pause. "And this time, Thea, it really won't be the sea."
+
+## Chapter 14: Live View
+
+*GUEST HOUSE · CAM 01 · LIVE · 3 VIEWERS*
+
+The dark is total.
+
+Not night-dark. Not closed-eyes dark. The dark of the inside of a stone, so complete that my eyes invent things to fill it: sparks, shapes, a square of lamplight that isn't there.
+
+The cold is worse.
+
+It doesn't feel like water. It feels like being gripped, everywhere at once, by something that wants the heat out of me and is patient enough to take it. My chest locks. My breath comes in short, stupid gasps I can't control.
+
+*Breathe,* I tell myself. *In for four. Out for six.*
+
+I've said it to a hundred strangers. It's the first thing they teach you. Slow the breath, and the mind follows.
+
+In for four. Out for six.
+
+My hands find the wall. Slick granite. I slide along it, sobbing, until my fingers close on iron. A rung. Another, above it. I haul myself up out of the water, one rung, two, my bad knee screaming, until my head bumps the underside of the hatch.
+
+I cling there, curled against the lid in the dark, wet to the skin, shaking so hard my teeth knock.
+
+My hand touches the iron above my face. I feel them under my fingertips. Grooves in the old paint.
+
+Four. Four. Four.
+
+Her scratches.
+
+* * *
+
+Below me, the pipe roars. Rainwater pours down into the dark. I can hear the surface climbing the stone, a hollow slap that gets a little closer every minute.
+
+Not fast. It doesn't need to be fast. The cold will get me before the water does. Ten minutes, twenty, my fingers will stop working, and I'll let go.
+
+Above me, through the boards and the iron, footsteps.
+
+She's still there.
+
+Of course she is. She needs to be sure. She needs to put things where they belong. My phone. Marin's quilt, maybe. A suicide note, typed on Owen's printer.
+
+Keep her talking.
+
+It's the only thing I know how to do. It's the only thing I've ever really known how to do.
+
+"Nessa." My voice comes out cracked and small, bouncing off stone. "Nessa, are you still there?"
+
+The footsteps stop.
+
+"Talk to me," I say.
+
+* * *
+
+A long silence. The water slaps the stone.
+
+Then her voice, through the boards, close. She's sitting on the floor beside the hatch. I can tell by where it comes from.
+
+"You're going to try to talk me down," she says. "That's sweet. That's your whole thing, isn't it?"
+
+"It's not my whole thing." My teeth are chattering so hard I have to bite the words out. "I just want to know about her. Nobody here will talk about her. You're the only one who ever said her name."
+
+Silence.
+
+The training says: don't argue. Don't plead. Find the thing they want to say and make room for it.
+
+"What was she like?" I ask. "When you were kids?"
+
+I hear her breathe out. Something like a laugh.
+
+"Perfect," she says. "She was perfect. You've seen the paintings. Eight years older, and everything she touched turned into something people wanted. Our mother used to say, *Marin has the gift. Nessa has the paperwork.*" A pause. "That's how I got the trust. Nobody else wanted to do the boring part. Sign the checks. Count the money."
+
+"And no one checked."
+
+"No one checked for six years. Mom died, and Marin was painting, and I was the good sister who stayed in town and handled things." Her voice hardens. "Do you know what it costs to be the one who stays? Nobody gives you a plaque."
+
+The water is around my ankles now. I pull my feet up another rung. The iron bites into my palms.
+
+"When did you know she'd found out?"
+
+"October. She came into the gallery with a folder of photocopies and asked me what Harborview was. Like it was nothing. Like she was asking about the weather." Nessa's voice goes quiet. "She said she'd give me until Christmas to put it back. She was going to *forgive* me, Thea. Can you imagine? Being forgiven by Marin. I'd rather have been dead."
+
+"So you started sending Tobias."
+
+"I'd already started. That was always the plan. A sad, drinking, frightened woman. I just..." A breath. "I just moved it up."
+
+The cold is in my bones now. My fingers are going numb. I press them into the scratches on the lid to feel something.
+
+"Where's Tobias, Nessa?"
+
+"Why?"
+
+"Because I liked him." It's true. "He bought his coffee and never paid. June let him."
+
+Something that's almost a laugh. "He's in the boathouse. Tied up. He wanted to go to the state police after you talked to him. He was going to tell them everything." A pause. "I hadn't decided what to do with him yet."
+
+The boathouse. Alive. *Alive.*
+
+"Nessa," I say, "you can still decide."
+
+* * *
+
+That was a mistake.
+
+I hear it the second it leaves my mouth. The shift from listening to persuading. Every caller I ever had could feel that shift, the moment you stop being with them and start working on them.
+
+The silence above me changes.
+
+"You're good," she says. "You really are. Marin would've liked you." I hear her stand up. "But I'm going to go now, and in the morning I'm going to come back and find you, and I'm going to cry. I'm good at crying."
+
+Footsteps. Moving away from the hatch.
+
+"Wait—"
+
+They stop.
+
+Not at the door. Somewhere near the window. Near the front of the room, where a small black camera sits clamped to the frame, turned around to face the room.
+
+I hear her flashlight click on.
+
+Then nothing. For a long, long moment, nothing at all.
+
+"You turned it around," Nessa says.
+
+Her voice is very quiet.
+
+I hear tape tearing. A strip of black electrical tape peeled off a status light.
+
+And her breath goes out of her like she's been punched.
+
+I can't see it. I don't need to. I know exactly what she's looking at. A small, steady, solid blue light.
+
+*Blue means someone is logged in to the live feed. Someone is watching in real time.*
+
+"Who," she says. Not to me. To the light. "Who is watching this?"
+
+"A detective sergeant from the Maine State Police," I say through my chattering teeth. "And my husband. And whoever they've called since you started talking."
+
+Silence.
+
+"Everything you said in that room," I say, "has been going to a server in New Jersey for an hour. You can't delete it this time, Nessa. I changed the password."
+
+* * *
+
+She doesn't scream. I'll remember that.
+
+I hear something hit the wall. The camera, maybe. The bracket, wrenched sideways. A crash, a clatter of something on the floorboards.
+
+Then running. The door banging open. Rain roaring in.
+
+Then nothing but the water.
+
+It's at my knees now. I can't feel my hands at all. I know they're holding on because I haven't fallen yet, and that's the only way I know.
+
+In for four. Out for six.
+
+I count. I don't know what else to do. I count the way I counted posts on the bar the first day, the way I counted Owen's breaths in the dark, the way I counted the minutes between messages in a dental office in Allston, waiting for a woman who never wrote back.
+
+Sixty. One hundred. Two hundred.
+
+Somewhere around four hundred, I start to drift. The cold isn't cold anymore. It's almost warm. I think that's bad. I remember reading that it's bad.
+
+I think about lupines. Purple, whole hillsides, in June.
+
+I think: *I'm sorry, Marin. I tried.*
+
+Then: boots.
+
+Pounding across the studio floor above me, so hard the boards shake.
+
+A voice, raw, ragged, shouting my name.
+
+"*Thea!*"
+
+* * *
+
+I try to answer. Nothing comes out. I lift my numb fist and hit the iron above my face, once, twice, a dull, weak knock.
+
+"She's here—God, she's under—*Thea, hold on!*"
+
+Metal on metal. The scrape of something heavy dragged across the floor. The bolt cutters, I think dimly. We left them by the door.
+
+A crack, sharp as a gunshot. The padlock.
+
+The hatch heaves up.
+
+Light floods down, a flashlight beam straight into my eyes, blinding, and behind it a dark shape, soaked to the chest, hair plastered flat, reaching down for me with both arms.
+
+"I've got you," Owen says. "I've got you. Let go. Let go, Thea, I've got you."
+
+I can't make my hands open. He pries my fingers off the rung, one at a time, and hauls me up through the hatch like something pulled out of the sea, and holds me against him on the studio floor, both of us shaking, both of us soaked.
+
+"The bar," I manage. "It wasn't open."
+
+"It was open enough." He's crying. He doesn't seem to notice. "I walked. Kim's behind me. Marine Patrol's ten minutes out."
+
+"Nessa—"
+
+"I know. I heard. I heard all of it." He presses his mouth against my wet hair. "I heard you."
+
+* * *
+
+Through the studio's open door, out past the edge of the bluff, there's a light on the water.
+
+Running lights, red and green, tossing in the swell. A boat with a red hull, heading north around the point at full throttle, into the dark and the rain.
+
+Toward Gannet Rocks.
+
+Owen sees it too. He goes still.
+
+We watch the lights rise on a swell. Fall. Rise again, swinging wildly. Closer to the black shape of the ledge than any boat should go on a night like this.
+
+Then they're gone.
+
+Not around the point. Just gone. One second there, the next nothing but dark water and rain and the white crash of surf on the rocks.
+
+Far off to the south, a blue strobe appears, pulsing over the water. The Marine Patrol. Too late for that.
+
+I'm shaking so hard I can barely see. But as Owen wraps his coat around me, something on the floor near the paint table catches the flashlight.
+
+A zip-top bag. Dropped in the dark when she ran.
+
+Marin's phone.
+
+Its screen is lit. Still unlocked, the way Nessa left it when she showed me Owen's texts. And as I watch, it dims, about to sleep, and I see what's on the screen.
+
+The crisis line thread. *Seaglass.* My messages, from three years ago, in gray bubbles. Hers, in blue.
+
+And below the last blue bubble, in the text box at the bottom of the screen, words that were never sent.
+
+A draft. Typed at 11:59 p.m. on November ninth, three years ago, one minute after her last message.
+
+Waiting all this time for someone to read it.
+
+## Chapter 15: High Water Mark
+
+*GUEST HOUSE · CAM 01 · OFFLINE*
+
+I read it on the studio floor, wrapped in Owen's coat, with my numb fingers barely able to hold the phone.
+
+Lowercase. Fast. No punctuation where her thumbs ran out of time.
+
+*to whoever you are. thank you for staying with me. she's here. she's in the kitchen with a bottle of wine like nothing happened. if i'm gone tomorrow it was her. N. the proof is in the frame of the*
+
+That's all.
+
+She never finished. She never pressed send. Somewhere between *the* and whatever came next, her sister walked out across the lawn with a bottle of wine to make up.
+
+*the proof is in the frame of the*
+
+I lift my head and look around the studio. The wreck of it. Canvases everywhere, gray seas and black rocks, flung across the floor by two different people searching for two different things.
+
+And leaning against the wall where I left it, bigger than the others, a woman looking out through a rain-streaked window with flat, unbearable patience.
+
+Waiting for someone to finally see.
+
+* * *
+
+Owen cuts the backing off the self-portrait with my kitchen shears while Sergeant Kim holds the flashlight.
+
+Kim arrived on the Marine Patrol boat twenty minutes after the hatch came up. She's smaller than her voice, with a wet ponytail and a state police windbreaker, and the first thing she did was put a foil blanket around my shoulders. The second thing was look at the cistern, and the scratches under the lid, for a long time without saying anything.
+
+The canvas is stretched over a wooden frame. Between the frame and a thin board tacked to the back, folded flat, are papers.
+
+Photocopies. Dozens of pages. Trust ledgers, bank statements, wire transfers. Every one annotated in tall, upright capitals with round *a*'s. Amounts circled. Dates underlined. And on page after page, the same name, highlighted in yellow: *HARBORVIEW HOLDINGS LLC.*
+
+On the last page, a note in Marin's hand.
+
+*For whoever is braver than me.*
+
+Kim reads it twice. Then she slides every page into an evidence bag, seals it, and writes her initials across the seal.
+
+"Mrs. Strand," she says, "you were supposed to stay out of here."
+
+"I know."
+
+"You could have died in that hole."
+
+"I know."
+
+She looks at me for a moment, and something in her tired face eases.
+
+"An hour-long confession," she says. "On video, with audio, timestamped and backed up to the cloud. In twenty-two years, I have never once been handed that." She shakes her head. "Don't ever do it again."
+
+* * *
+
+They search the Calder boathouse at dawn.
+
+Tobias Wick is in the back room, zip-tied to a chair, dehydrated and furious and alive. When they cut him loose, the first thing he asks for is coffee.
+
+The second thing he asks for is a lawyer, and the third is to give a statement, which he does, for four hours, in the new interview room at the barracks in Machias.
+
+Nessa's boat is found that afternoon, its red hull split open on the outer ledge of Gannet Rocks.
+
+Nessa isn't in it.
+
+The Coast Guard searches for nine days. The same nine days. They find her navy slicker tangled in a lobster warp off the north point, and nothing else.
+
+* * *
+
+The rest happens the way these things happen. Slowly, and then all at once, and mostly on paper.
+
+In January, a judge orders Marin's body exhumed. The state medical examiner finds what Ines Ferreira found three years ago and drank three whiskeys to forget. Fresh water in the lungs. Freshwater diatoms, the microscopic kind that live in ponds and rain barrels. Nothing from the ocean at all.
+
+The manner of death on Marin Calder Strand's certificate is amended.
+
+*Homicide.*
+
+Walt Brennan resigns before the selectmen can fire him. He's charged with obstruction and insurance fraud, along with two counts of tampering with evidence. Ines surrenders her medical license and testifies for the state. Ada Pruitt gives a statement admitting she left Wrackline at nine that night, not half past ten, and spent the evening at the Legion. She said half ten because Walt told her to.
+
+Owen walks into the barracks in Machias with a lawyer and tells them everything. The note. The phone call. The kitchen. His own name on the claim forms.
+
+He takes a plea. Fraud, a fine he'll be paying for years, and a suspended sentence, because the state needs him as a witness more than it needs him in a cell. He doesn't argue. He says it's the first thing about that night he's ever been able to set down.
+
+The insurance company sues the Calder Family Trust for the full eight million dollars.
+
+There isn't eight million dollars. There's a cannery, a pier, a clinic wing, and two white police SUVs. There's a town that has to decide what it's willing to give back.
+
+In February, I go into Pelletier's for milk.
+
+The corkboard by the door has been cleared. Lost cats. Firewood. Bean supper at the Grange. And no flyer in the center. Just a bright square of cork where the sun never reached, and a single red pushpin.
+
+June looks at me over her glasses for a long time.
+
+Then she says, "Morning, Thea," and rings me up, and doesn't charge me for the coffee.
+
+* * *
+
+That same week, I take my old phone out of the suitcase for the last time.
+
+Three years of fourteen-dollar months. A number nobody had but a dead woman and the person who killed her.
+
+I scroll up through the thread one last time. *This is Thea. I'm the one you were talking to. Please just tell me you're safe.* Delivered. Never read.
+
+Under it, the last message it ever received. *Welcome home, Thea.*
+
+Kim has copies of everything. She told me I could keep the phone, if I wanted it.
+
+I don't.
+
+I call the carrier and cancel the line. The woman on the other end asks if there's anything else she can help me with today, and I say no, there isn't, and for the first time in three years that's true.
+
+* * *
+
+On a cold, clear evening in March, Owen and I climb to the widow's walk to watch the tide go out.
+
+The bar rises out of the water inch by inch, wet and shining. The reflective posts stand up one after another, like people getting to their feet. Across the mile of sand, the lights of Calder Harbor come on.
+
+We've been talking more than we ever have. Every night. Small true things and large ones. We've agreed there's no one left on this island we need to lie to.
+
+"Can I ask you something?" Owen says.
+
+"Anything."
+
+"The bookstore. Your line." He doesn't look at me. "*Is this any good, or is it just pretty?* Did you practice that?"
+
+"In the mirror. For a week."
+
+He laughs, a real one, surprised out of him. "It was a terrible line."
+
+"It worked."
+
+"It did." He's quiet a moment. "Was any of it real? That first day?"
+
+I think about it. I owe him a real answer.
+
+"The book really was pretty," I say. "And when you laughed, I forgot why I was there. For about four seconds. I've been trying to get those four seconds back ever since."
+
+He turns and looks at me then. Really looks, the way he did over spilled wine at the kitchen island. Except this time there's nothing behind it but the question.
+
+"I'd like to start over," he says. "Not from the bookstore. From here. Two people who've already told each other the worst thing."
+
+"I'd like that."
+
+"There'll be lupines in June."
+
+"I'll hate the blackflies."
+
+"Probably," he says, and takes my hand.
+
+* * *
+
+That night, I go out to the guest house one last time.
+
+The studio is empty now. The state police took the canvases, the laptop, the log, the ledgers, the hair clip. The cistern hatch is welded shut. Owen did it himself, in January, with a borrowed torch, and then sat on the floor beside it for an hour without saying a word.
+
+Only the camera is left, clamped to the window frame. Turned back around to face the glass wall of the house across the lawn.
+
+Its light glows green. Recording. Nobody watching.
+
+I reach behind it, find the cable, and pull.
+
+The green light fades, and goes out.
+
+For the first time in more than three years, nobody is watching Wrackline House.
+
+* * *
+
+*June*
+
+The lupines come up purple on the south side of the house, exactly where he said.
+
+On the first warm Saturday, a small padded envelope arrives in the mail. Ada brings it across in the skiff with the groceries. Ada comes three days a week again. Neither of us has mentioned the Legion.
+
+No return address. A Canadian stamp. A postmark from Yarmouth, Nova Scotia, smeared by rain.
+
+My name on the front, in slanting, cramped blue ink.
+
+I know that handwriting. I'll know it for the rest of my life.
+
+I open it standing in the kitchen, with Owen out in the garden and the radio playing something about a pickup truck.
+
+Inside is a key.
+
+An old one. Brass, long as my finger, its teeth worn smooth, threaded on a loop of tarred twine. And tied to the twine, a manila tag.
+
+One word on the front, in faded ink. Marin's tall capitals.
+
+BOATHOUSE.
+
+My hands are steady when I turn it over. I'm proud of that.
+
+On the back, in darker ink, in a slanting hand, five words.
+
+*You didn't find everything, Thea.*
+
+## A Note from the Author
+
+Thank you for spending these nights at Wrackline House with Thea. If the ending kept you up past your bedtime, I'd be grateful if you could leave an honest review on Amazon, even just a line or two. Reviews are how readers find books like this one, and every single one helps.
+
+## About the Author
+
+Imogen Vale writes psychological thrillers about the secrets people keep in beautiful houses. She grew up in a coastal town where everyone knew everyone's business, and nobody ever said any of it out loud. Before writing fiction she spent years listening to strangers for a living, which taught her that the truth is rarely in what people say. It's in what time they say it happened. She lives near the sea in New England, checks the tide table every morning, and has never once gone into a locked guest house.
+
+*The Guest House Key* is her first novel. *The Wrackline Files* continue in *The Boathouse Light*.
+
+## Sneak Peek: *The Boathouse Light*
+
+*The Wrackline Files · Book Two*
+
+*BOATHOUSE · CAM 02 · RECORDING · DAY 1*
+
+The Calder boathouse sits at the bottom of the north cliff, half on the rock and half on pilings, its doors facing the sea.
+
+I haven't been inside since the morning they found Tobias there, zip-tied to a chair. Nobody has. The state police took their photographs and their fingerprints and left a strip of yellow tape across the door, which the winter storms tore away and the spring tides carried off.
+
+Owen says he'll tear the whole thing down in the fall.
+
+I don't tell him about the key.
+
+I go down at low tide on a gray Tuesday in June, while he's on the mainland. The cliff path is overgrown with beach roses. The boathouse door is swollen with damp, and the lock is old and green with salt.
+
+The key turns like it's been waiting.
+
+Inside, it smells of tar and rope and cold seawater. Light comes in through the gaps in the boards in long, dusty blades. Oars on the walls. A rowboat upside down on sawhorses. The chair, still there, in the back room, with the cut ends of the zip ties on the floor.
+
+And on the workbench under the window, something that wasn't there in November.
+
+A camping lantern. A sleeping bag, rolled tight. A tin mug.
+
+I touch the mug.
+
+It's warm.
+
+Someone was here this morning. Someone with a key to a building that's been empty for seven months. Someone who knew exactly when my husband would leave the island, and exactly when the tide would let me cross.
+
+Under the mug is a folded sheet of paper.
+
+I don't want to open it. I open it anyway.
+
+It's a printout. Grainy, gray-green, night vision. A wide shot of a glass wall, and a bedroom behind it, and a bed.
+
+Two people asleep in it. Me. And Owen.
+
+In the bottom corner, in small white digits: *CAM 02 · 03:02:17.*
+
+Last night.
+
+We took down the camera in the guest house. I unplugged it myself.
+
+Nobody ever said there was only one.
+
+*The Boathouse Light, coming soon from Imogen Vale.*
