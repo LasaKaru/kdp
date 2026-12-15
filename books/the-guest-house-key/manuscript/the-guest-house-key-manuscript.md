@@ -804,3 +804,427 @@ The exact minute I stood at that window and watched a red light blink in the gue
 The sender is a number I've known by heart for three years. The number I texted from a locked bathroom in Allston. The number of a woman who has been dead since that night.
 
 *Welcome home, Thea.*
+
+## Chapter 4: What Time She Drowned
+
+*GUEST HOUSE · CAM 01 · RECORDING · DAY 1,106*
+
+I type three words before I can stop myself.
+
+*Who is this?*
+
+Send. Delivered.
+
+I sit on the closet floor with the phone in both hands. Downstairs, Ada's radio plays a song about a pickup truck and a girl who left.
+
+Under my message, three gray dots appear.
+
+Someone is typing.
+
+The dots pulse. Stop. Pulse again.
+
+I don't breathe.
+
+The dots disappear.
+
+Nothing comes. I wait twenty minutes, until my legs go numb and Ada calls up to ask if I want lunch. Then I switch the phone to silent and bury it at the bottom of the suitcase, like something I need to keep from getting out.
+
+* * *
+
+That afternoon I take a yellow legal pad from Owen's study and draw a line down the middle. TIME on the left. SOURCE on the right.
+
+This is what I do. When four witnesses describe the same night, I don't decide who's lying. I line them up and let them disagree.
+
+Nessa told me to ask them what time. So I ask.
+
+* * *
+
+Ada first, because she's right there in the kitchen, polishing silver nobody uses.
+
+"Can I ask you about the night Marin died?"
+
+The cloth stops. Ada doesn't look up. "You can ask."
+
+"Were you here?"
+
+"I'd done supper. Went home on the evening water, same as always." She polishes harder. "I saw her light from the boat. Flashlight, going down the north path toward the rocks. Half past ten. The news was just starting on the radio."
+
+"You didn't think it was strange? The rocks, at night, in November?"
+
+"Mrs. Strand did a lot of strange things." She picks up another spoon. "I went home and went to bed. Like a Christian."
+
+*10:30. Ada. Flashlight, north path.*
+
+* * *
+
+Chief Walt Brennan comes across on the evening tide in a white SUV with CALDER HARBOR POLICE on the doors. It looks brand new.
+
+He's a big man near sixty, gray crew cut, with a handshake that holds on a beat too long. His wife sent a tuna casserole. He hands it over like evidence.
+
+"Neighborly welcome," he says, hat in hand, eyes moving over the white walls. "Island living takes getting used to. Folks get lonely. Turned around."
+
+"I'm fine."
+
+"Course you are." He nods toward the lawn. "Owen tell you about the guest house? Sills are shot. I'd keep clear. Liability."
+
+"He told me."
+
+He puts his hat on. I could let him go.
+
+"Chief? What happened to Marin? I'd rather hear it from someone official."
+
+The smile stays exactly where it is. Only his eyes change. "Sad business. She'd had a few. Went swimming off the north rocks. Water's fifty degrees that time of year. Body quits on you in minutes."
+
+"Do you know what time?"
+
+"Little after eleven." No hesitation at all. "Her watch stopped at 11:07. Water got into it."
+
+"Her watch."
+
+"Plenty of folks wear a watch, Mrs. Strand." He touches his brim. "Tide waits for no man."
+
+When his taillights are halfway across the bar, I write it down.
+
+*11:07. Chief Brennan. Watch stopped.*
+
+Then I stare at those four digits until they blur.
+
+At 11:07, Marin Calder was not in the sea. She hadn't even started texting me. She started at 11:12.
+
+She was alive, and dry, and typing, until 11:58.
+
+* * *
+
+The next morning Owen climbs to the widow's walk to look at a leak, and I go into his study and close the door.
+
+I'm not proud of it. I do it anyway.
+
+The bottom drawer holds files. Taxes. Permits. And near the back, a thick folder labeled in his block capitals: M. — ESTATE.
+
+Clipped inside the front is a certified copy of a State of Maine Certificate of Death.
+
+*Decedent: Marin Elizabeth Calder Strand. Age 36. Date found: November 18.*
+
+Nine days in the water.
+
+*Immediate cause: Drowning. Manner: Accident. Time of death: Approx. 0100 (estimated). Certifier: Ines Ferreira, M.D.*
+
+Above me, Owen's footsteps cross the widow's walk and stop.
+
+I slide the folder back with its tab at the same half inch and leave the door exactly as I found it.
+
+*1:00 a.m. Dr. Ferreira. Death certificate.*
+
+* * *
+
+On Wednesday I drive the bar alone on the morning tide, fifteen miles an hour, counting posts. When I reach the harbor side, my shirt is stuck to my back.
+
+At Pelletier's, the same man stands at the coffee urn in the same rubber boots. When he turns, I see the limp again.
+
+"Tobias Wick," June says from the register, as if I'd asked. "Harbor master. Harmless. Mostly."
+
+I stand beside him at the urn. "The night Marin died. Did you see anything?"
+
+His hand stops halfway to the creamer. His face goes blank.
+
+"Saw lights," he says finally. "Off the north side. Near midnight. Figured it for a boat." He pours too much creamer. The coffee goes pale. "Wasn't a boat, I guess."
+
+He limps out without paying. Again. June doesn't stop him. Again.
+
+*~12:00. Tobias Wick. Lights in water.*
+
+"Don't mind Tobias," June says, leaning on the counter. She's been waiting for this. "He's the one found her, nine days after. Never been right since. Terrible night, that was. Blowing a gale. I'd just closed up. Nessa was my last customer, right at five to eleven. Six bags of ice, for some party at that gallery of hers. Ice, in November!" She shakes her head. "And the next morning..."
+
+She lets it hang. A perfect pause. In a transcript, I'd type *[pause]* and leave it for the lawyers.
+
+In the car, I write it down, because I write everything down. *10:55. June. Nessa buys ice.*
+
+It doesn't mean anything. I put it in the margin, the way I'd note a dog barking on a deposition tape.
+
+* * *
+
+That night Owen pours wine at the kitchen island, and I ask him. Softly.
+
+"Where were you that night? You don't have to answer."
+
+He keeps pouring. "Upstairs. I took a whole pill instead of half. Asleep by ten. Didn't hear a thing. Walt woke me at six, banging on the door."
+
+The wine reaches the rim. Then goes over. A dark line runs down the stem and pools on the white marble.
+
+Owen stares at it like he has no idea how it got there.
+
+His hand is shaking.
+
+"Why are you asking me this?" Quiet. Level. Only the hand betrays him. "Who have you been talking to?"
+
+"Everyone gives a different time. Ada, the chief, the death certificate—"
+
+"The death certificate." He looks at me then. Really looks. "Where did you see her death certificate, Thea?"
+
+I don't answer.
+
+He sets down the bottle the way you'd set down something that might go off. "Please don't do this. Not here. Not in this house."
+
+He goes upstairs. A minute later, the shower.
+
+I wipe up the wine and watch the marble come clean.
+
+* * *
+
+Alone, I read the legal pad.
+
+*10:30. Ada.*
+*11:07. Chief Brennan.*
+*~12:00. Tobias Wick.*
+*1:00 a.m. Dr. Ferreira.*
+*All night. Owen. Asleep.*
+
+Five people. Five answers. Two and a half hours apart.
+
+And one time none of them knows I have. *11:58. Alive. Typing to me.*
+
+When everyone in a room is wrong about the same night, it's usually because somebody told them what to say, and they never got their stories straight.
+
+* * *
+
+On Thursday, Nessa picks me up at our dock in the red boat, a knit hat pulled to her eyebrows and two coffees in a tray. "Don't tell Owen. He thinks I'm a bad influence."
+
+"Are you?"
+
+"Wildly."
+
+She takes us around the north point, close in, engine low. Then the rocks rise ahead. Gannet Rocks. A black ledge running out from the island like a broken jaw, the sea pulling white lace off every edge.
+
+Nessa idles the engine. "So. What time did they say?"
+
+I tell her. Half ten. 11:07. Midnight. One.
+
+She laughs, short and ugly. "Of course they did."
+
+"Why would they lie?"
+
+"Why does anyone in this town do anything?" She points at a flat shelf of granite above the waterline. "That's where they found her shoes. Side by side. Neat as a pin."
+
+"So?"
+
+"So Marin never paired her shoes in her life. She kicked them off wherever she stood. I tripped over them every Christmas." Her jaw works. "I wasn't here that night. I should have been."
+
+Spray stings my face. The boat rocks.
+
+"Thea." Her voice turns careful. "There's something you should know, and I don't know how to say it, so I'm just going to say it."
+
+I wait.
+
+"Marin was terrified of Owen."
+
+A gull screams somewhere over the cliffs.
+
+"Those last weeks, she called me every night. She said things were happening in the house. That he wanted her to think she was losing her mind." Nessa's eyes are wet. "She told me she was putting up cameras. To prove it."
+
+I see it as clearly as if I were standing there. A black camera in a dusty studio, its lens aimed across the lawn at a glass wall. At a bed.
+
+At the man in it.
+
+Three weeks before she died, Marin set up a camera to watch her husband.
+
+And for four nights now, I've been sleeping beside him.
+
+## Chapter 5: The Log
+
+*GUEST HOUSE · CAM 01 · RECORDING · DAY 1,109*
+
+That night I sleep with my back to my husband and a pair of kitchen shears under my pillow.
+
+I don't actually sleep. I listen to him breathe. Every time the mattress shifts, my fingers find the cold handles.
+
+At 2:30 he gets up for the bathroom. When he comes back, he lays one hand on my hip, warm and heavy and familiar.
+
+"You awake?" he asks the dark.
+
+I keep my breathing slow. In for four. Out for six.
+
+After a while, his hand slides away.
+
+I lie there and think about how good I've gotten at lying since I came to this house, and how little it bothers me, and what that says about me.
+
+* * *
+
+In the morning Owen crosses to the mainland to meet a stonemason. Ada has a dentist appointment in Ellsworth. For the first time since we arrived, I'm alone on the island in daylight.
+
+I know exactly where I'm going.
+
+Nessa says Marin was afraid of Owen. But Marin wrote her account details on a camera card in her own careful hand. A woman that careful doesn't put up a camera without writing down why.
+
+* * *
+
+The studio is cold enough to see my breath.
+
+First I lift the curtain and check the camera. Green. Recording. Nobody watching.
+
+Or nobody watching right now.
+
+Then I work the room the way I'd work a box of discovery documents. Left to right, top to bottom. The paint table. The tea tin and the mug with its dried brown ring. The stacked canvases, each tilted forward just far enough to check behind it without seeing the front.
+
+The easel stands under its sheet. I lift the sheet off.
+
+An unfinished painting. The view from this window: the lawn, the glass wall, the bedroom inside it. At night. The bed is a smear of white. Beside it stands something roughed in with a few strokes of dark blue.
+
+It could be a person. It could be a coat on a hook.
+
+She never finished it.
+
+As I put the sheet back, my heel comes down on a floorboard under the easel, and the board moves. A quarter inch. A hollow sound, different from its neighbors.
+
+I get down on my knees.
+
+The board is shorter than the others, cut clean at both ends. The nail heads are bright instead of rusted. I work a palette knife into the seam and lever.
+
+The board lifts out.
+
+Between the joists lies a dry bag, the kind sailors use, orange vinyl clipped shut. The clip is fastened, but the roll is loose and lopsided, the way you'd close one in a hurry.
+
+Inside is a black notebook with an elastic band. On the first page, in tall, upright capitals:
+
+*THE LOG. If you're reading this, either I was right or I'm gone. Possibly both.*
+
+* * *
+
+I read it on the floor with my back against the paint table, in the gray light from the skylight.
+
+The entries are short, dated, timed. She wrote them the way I'd transcribe them, which makes my throat ache.
+
+*Sept 29. 6:10 a.m. Back door unlocked. I locked it at 11. I KNOW I locked it. O. away — Portland.*
+
+*Oct 4. All my cerulean tubes lined up on the studio windowsill, caps facing out. Like a joke. Like someone wanted me to know. O. away — Portland.*
+
+*Oct 11. 3:05 a.m. Bedroom door open. Wet prints on the stairs. Salt water. Salt, on the stairs. O. away — Portland.*
+
+*Oct 12. Told W.B. He asked how much I'd had to drink. I said two glasses. He wrote down "several."*
+
+*Oct 18. Camera up. If I'm crazy, it'll show me. If I'm not, it'll show them.*
+
+*Oct 25. Nothing on camera all week. O. home all week. Of course.*
+
+*Oct 30. O. to Portland. 2:41 a.m. Camera caught someone crossing the lawn. Yellow oilskin, hood up. Had a KEY. Let themselves in the back. Twenty minutes later, let themselves out.*
+
+*Oct 31. Watched it fifty times. Something about the way they walk. Favoring the right leg? Or the snow on the lawn. Can't tell.*
+
+*Nov 2. Showed Ness the clip. She says it could be anyone. Everyone in town owns a yellow oilskin. She's right. That's what makes it so clever.*
+
+*Nov 4. Dr. F. gave me something "for my nerves." Flushed it.*
+
+Smaller notes crowd the margins, written sideways. Strings of numbers. *Trust ledgers 2017–2020, pages missing?* And, circled twice: *Harborview acct??? Ask N.*
+
+*Favoring the right leg.*
+
+I think of the coffee urn at Pelletier's. Rubber boots. A hitch in the right hip as a man turned to look at me. *Saw lights. Figured it for a boat.*
+
+Everyone in town owns a yellow oilskin. Not everyone in town limps.
+
+I take the legal pad out of my coat pocket, where it's lived for two days, and add a line to the margin. *Tobias Wick — right leg — oilskin?*
+
+Then, under it, smaller: *Harborview acct?* I don't know what that is. I file it the way I filed June's ice. A dog barking on the tape.
+
+Because I've seen something bigger, and I can't stop seeing it.
+
+*O. away — Portland. O. away — Portland. O. away — Portland.*
+
+Every time someone came into this house at night, Owen was gone.
+
+The camera across the lawn wasn't aimed at Owen. It was aimed at the empty half of the bed, waiting for whoever came in when he left.
+
+Nessa told me Marin was terrified of her husband. Marin's own handwriting says she was terrified of someone with a key, who only came when her husband wasn't home.
+
+One of them is lying to me.
+
+One of them is dead.
+
+* * *
+
+Boots on the porch.
+
+The notebook is open on my knees. The board is up. The orange dry bag lies on the floor like a warning flag.
+
+The door handle turns.
+
+I shove the notebook inside my coat, kick the bag into the hole, and drop the board over it, crooked, as the door swings open.
+
+Ada stands there with her purse on her arm.
+
+"Dentist cancelled," she says. "Mr. Strand's been calling the house." Her eyes travel past me to the floor under the easel. To the board sitting a quarter inch too high. "What are you doing in here?"
+
+"I wanted to see her paintings."
+
+Ada looks at my face. At my coat, zipped to the chin over a hard rectangle.
+
+"She used to hide in here too," she says. "At the end."
+
+"Hide from who?"
+
+But Ada has already turned away. "Mr. Strand doesn't like this door open. Lock it behind you."
+
+* * *
+
+The house phone is ringing when I come in through the mudroom.
+
+Ada answers it in the kitchen. "She's here, Mr. Strand." A pause. Her eyes find mine. "She was in the guest house."
+
+She holds out the receiver.
+
+"Thea." Owen's voice is thin, the cell signal on the mainland breaking it into pieces. "Ada says you were out there."
+
+"I wanted to see her paintings."
+
+Silence. Long enough that I think the call has dropped.
+
+"I asked you," he says. "That's all. I asked you for one thing."
+
+"You told me the sills were rotten. They're not. Somebody caulked them."
+
+More silence. When he speaks again, his voice has gone very quiet, the way it went at the kitchen island with wine running down the glass.
+
+"Please stay out of there. I'm not telling you. I'm asking."
+
+"Why?"
+
+"Because I can't—" He stops. I hear him breathe, and traffic somewhere behind him, a truck downshifting. "I'll be back on the evening water. We'll talk."
+
+The line goes dead.
+
+Ada takes the receiver from my hand and hangs it up without a word. I go upstairs and photograph every page of the log with my phone, front and back. Then I zip the notebook into the lining of my suitcase, beside a phone that receives messages from the dead.
+
+* * *
+
+I wait until afternoon, when Ada is vacuuming upstairs and the house is loud. I take the notebook back out, lock myself in the downstairs bathroom, and read the rest.
+
+*Nov 6. Asked O. about the trust. He doesn't know anything. Doesn't want to know anything. I envy him.*
+
+*Nov 7. Called a locksmith in Machias. Earliest he can come is the 15th.*
+
+*Nov 8. I think I've figured out the yellow coat. God. I need one more day to be sure.*
+
+Then the last entry. The handwriting changes here. Faster. The tall capitals lean like they're running.
+
+*Nov 9. I know who it is. I know why. I'm telling O. tonight when he gets back from Portland. If I'm wrong about him too, God help me.*
+
+I read it three times.
+
+*When he gets back from Portland.*
+
+Owen told me he was home that night. Upstairs. Asleep by ten on a whole pill. Walt pounding on the door at six.
+
+On the last day of her life, Marin wrote that he was away.
+
+I turn the page, desperate. A name. Anything.
+
+The next page is gone.
+
+Torn out close to the spine. Only a ragged quarter-inch strip remains, with the faint tail of one blue letter on its edge.
+
+I run my thumb along the tear. Then I hold it up to the light over the sink, and my scalp goes tight.
+
+The rest of the notebook has gone soft and cream-colored with age. But the torn edge is bright white. Clean fibers, sharp, unfaded.
+
+This page wasn't torn out three years ago.
+
+It was torn out a few days ago, by someone who found this notebook before I did, read every word, and put it back under the floor for me to find.

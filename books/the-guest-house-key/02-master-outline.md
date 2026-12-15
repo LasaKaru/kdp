@@ -54,7 +54,7 @@
 **Ending hook:** One new message, received at **2:13 a.m.** last night, from Marin Calder's number: *"Welcome home, Thea."*
 
 ### Chapter 4: What Time She Drowned
-**Status line:** `GUEST HOUSE · CAM 01 · RECORDING · DAY 1,107`
+**Status line:** `GUEST HOUSE · CAM 01 · RECORDING · DAY 1,106`
 **POV:** Thea
 - Thea starts building a timeline the way she would for a deposition. Ada says Marin went down to the rocks "at half ten." Tobias saw "lights in the water near midnight." Chief Brennan, on a too-friendly welcome visit, says "a little after eleven." Dr. Ines's death certificate says "approx. 1:00 a.m." Marin was still texting Thea at 11:58.
 - At the store, June gossips that Nessa bought "six bags of ice right before close, for some gallery party." Thea notes it and moves on (buried clue).
@@ -68,7 +68,7 @@
 ## ACT II — THE TOWN (Chapters 5–10)
 
 ### Chapter 5: The Log
-**Status line:** `GUEST HOUSE · CAM 01 · RECORDING · DAY 1,108`
+**Status line:** `GUEST HOUSE · CAM 01 · RECORDING · DAY 1,109`
 **POV:** Thea, with Marin's voice through her journal
 - Thea goes back to the studio. Under a loose floorboard beneath the easel she finds a waterproof pouch holding Marin's handwritten log: dates, times, footsteps on the stairs, her paintbrushes rearranged, the bedroom door open when she woke.
 - Each entry notes *"O. away — Portland."* The intruder came only when Owen was gone. The camera wasn't watching Owen; it was watching for whoever came in when he left.

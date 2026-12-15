@@ -10,7 +10,9 @@
 | 3. Chapter 1: Low Tide | [`manuscript/chapter-01.md`](manuscript/chapter-01.md) | ✅ Done |
 | 3. Chapter 2: Nobody Crossed the Bar | [`manuscript/chapter-02.md`](manuscript/chapter-02.md) | ✅ Done |
 | 3. Chapter 3: Seaglass | [`manuscript/chapter-03.md`](manuscript/chapter-03.md) | ✅ Done |
-| 3. Chapters 4–15 | — | ⏳ Next batch: Chapters 4–5 |
+| 3. Chapter 4: What Time She Drowned | [`manuscript/chapter-04.md`](manuscript/chapter-04.md) | ✅ Done |
+| 3. Chapter 5: The Log | [`manuscript/chapter-05.md`](manuscript/chapter-05.md) | ✅ Done |
+| 3. Chapters 6–15 | — | ⏳ Next batch: Chapters 6–7 |
 | 3. Back matter | — | ⏳ At the end |
 | 4. Cover art and upload package | [`04-kdp-cover-and-upload-package.md`](04-kdp-cover-and-upload-package.md), [`art/final/`](art/final/) | ✅ Delivered early |
 
