@@ -16,7 +16,9 @@
 | 3. Chapter 7: The Calder Memorial Wing | [`manuscript/chapter-07.md`](manuscript/chapter-07.md) | ✅ Done |
 | 3. Chapter 8: Slack Water (midpoint) | [`manuscript/chapter-08.md`](manuscript/chapter-08.md) | ✅ Done |
 | 3. Chapter 9: Cut Off | [`manuscript/chapter-09.md`](manuscript/chapter-09.md) | ✅ Done |
-| 3. Chapters 10–15 | — | ⏳ Next batch: Chapters 10–11 |
+| 3. Chapter 10: Recently Deleted | [`manuscript/chapter-10.md`](manuscript/chapter-10.md) | ✅ Done |
+| 3. Chapter 11: Fresh Water | [`manuscript/chapter-11.md`](manuscript/chapter-11.md) | ✅ Done |
+| 3. Chapters 12–15 | — | ⏳ Next batch: Chapters 12–13 (Act III) |
 | 3. Back matter | — | ⏳ At the end |
 | 4. Cover art and upload package | [`04-kdp-cover-and-upload-package.md`](04-kdp-cover-and-upload-package.md), [`art/final/`](art/final/) | ✅ Delivered early |
 

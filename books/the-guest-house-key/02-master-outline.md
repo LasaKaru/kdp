@@ -119,15 +119,15 @@
 ### Chapter 10: Recently Deleted
 **Status line:** `GUEST HOUSE · CAM 01 · FILE DELETED · 11-09 · 22:41–01:17`
 **POV:** Thea
-- With dates from the log, Thea answers Marin's cloud account security questions (her first boat, her mother's maiden name) and gets in.
+- Owen brings down Marin's old laptop from the attic. It still has the camera login saved, so they get in **without changing the password** and the watcher isn't alerted.
 - The access log shows a device named **"Marin's iPhone"** downloading the footage nightly from Calder Harbor. The footage from the night of November 9, 22:41 to 01:17, was deleted three years ago.
 - Marin's saved evidence clips from the weeks before her death show a figure in a yellow oilskin letting themselves into the main house with a key. The figure walks with a limp.
 - Thea scrolls to the newest clips.
 
-**Ending hook:** Two nights ago, a woman in **Marin's red coat**, the one in every photograph of her, unlocked the guest house with her hood up. Marin's coat hangs in Thea's closet. Thea checks: it's there, and the hem is still damp, with wet sand in the pockets.
+**Ending hook:** At 2:22 a.m. during the storm, while Owen and Thea stood in the studio, a figure in **Marin's red coat** let itself into the main house and swept a flashlight through their bedroom. Upstairs, the red coat now hangs in Thea's closet, its hem dripping seawater and its pocket full of wet sand.
 
 ### Chapter 11: Fresh Water
-**Status line:** `GUEST HOUSE · CAM 01 · RECORDING · DAY 1,116`
+**Status line:** `GUEST HOUSE · CAM 01 · RECORDING · DAY 1,113`
 **POV:** Thea
 - For a feverish moment Thea wonders whether Marin is alive. Owen tells her he identified the body. "I know it was her. I knew her hands."
 - Thea corners Tobias at the harbor. He breaks down and admits he was the man in the oilskin. Anonymous envelopes of cash appeared in his boat with instructions to go in and move her things, which he was told was a "prank to make her sell." He also pulled Marin out of the water after nine days, and Ines told him privately, then never again, that there was **no salt water in her lungs**.
