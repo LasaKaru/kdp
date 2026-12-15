@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Promo 1080x1350</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+ html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#05090f;font-family:Oswald}
+ .bg{position:absolute;inset:0;background:url(../final/cover-A-waterline-art-textfree.png) center 38%/cover;filter:saturate(1.05)}
+ .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,6,10,.85) 0%,rgba(3,6,10,.15) 30%,rgba(3,6,10,.2) 55%,rgba(3,6,10,.92) 78%,#03060a 100%)}
+ .hook{position:absolute;top:70px;left:0;right:0;text-align:center;color:#ece3cf}
+ .hook .a{font-family:'Bebas Neue';font-size:104px;letter-spacing:4px;line-height:1}
+ .hook .b{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-size:56px;margin-top:14px;color:#e7dfcd}
+ .book{position:absolute;left:80px;bottom:80px;width:300px;box-shadow:0 30px 60px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08)}
+ .copy{position:absolute;left:430px;right:70px;bottom:96px;color:#ece3cf}
+ .copy .t{font-family:'Bebas Neue';font-size:86px;line-height:.95;letter-spacing:2px}
+ .copy .t span{color:#d8ad5e}
+ .copy .au{font-weight:300;font-size:34px;letter-spacing:14px;margin:16px 0 28px;color:#cdbf9f}
+ .copy .cta{display:inline-block;font-weight:500;font-size:30px;letter-spacing:5px;padding:16px 26px;border:2px solid #d8ad5e;color:#f3e7c8}
+ .copy .ku{font-family:'Cormorant Garamond';font-style:italic;font-size:36px;margin-top:18px;color:#e7dfcd}
+</style></head>
+<body>
+ <div class="bg"></div><div class="shade"></div>
+ <div class="hook"><div class="a">THE FIRST WIFE DROWNED.</div><div class="b">The camera never stopped recording.</div></div>
+ <img class="book" src="../final/cover-B-keyhole-lens-ebook.png">
+ <div class="copy">
+   <div class="t">THE GUEST<br>HOUSE <span>KEY</span></div>
+   <div class="au">IMOGEN VALE</div>
+   <div class="cta">READ NOW ON KINDLE</div>
+   <div class="ku">Free to read with Kindle Unlimited</div>
+ </div>
+<script>
+Promise.all(['400 80px "Bebas Neue"','300 30px Oswald','500 30px Oswald','italic 500 40px "Cormorant Garamond"'].map(f=>document.fonts.load(f)))
+ .then(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))).then(()=>document.body.setAttribute('data-ready','1'));
+</script>
+</body></html>

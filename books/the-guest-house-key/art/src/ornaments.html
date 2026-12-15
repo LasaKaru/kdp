@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Interior ornaments</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>html,body{margin:0;background:transparent}svg{display:block}</style></head>
+<body>
+<!-- ?type=chapter (1500x300, 5in @300dpi) | scene (600x150, 2in @300dpi) | camlog (1500x150). ink = #1b1b1b -->
+<div id="o"></div>
+<script>
+const T = new URLSearchParams(location.search).get('type') || 'chapter';
+const INK = '#1b1b1b';
+// a skeleton key, drawn pointing right, bow at origin, ~260px long
+const key = (x, y, s = 1) => `
+ <g transform="translate(${x},${y}) scale(${s})" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+   <circle cx="0" cy="0" r="30"/>
+   <circle cx="0" cy="0" r="14"/>
+   <path d="M30 0 H 52"/>
+   <rect x="52" y="-9" width="16" height="18" rx="3"/>
+   <path d="M68 0 H 220"/>
+   <path d="M196 0 v 24 h 10 v -12 h 8 v 18 h 10 V 0"/>
+   <path d="M150 -6 v 12 M 160 -6 v 12" stroke-width="3"/>
+ </g>`;
+// a sea line that fades toward the edges
+const wave = (x1, x2, y, amp, len, dir) => {
+  let d = `M${x1} ${y}`;
+  for (let x = x1; dir > 0 ? x <= x2 : x >= x2; x += dir * 4) d += ` L${x} ${(y + Math.sin((x - x1) / len) * amp).toFixed(2)}`;
+  return d;
+};
+const o = document.getElementById('o');
+if (T === 'chapter') {
+  o.innerHTML = `<svg width="1500" height="300" viewBox="0 0 1500 300" xmlns="http://www.w3.org/2000/svg">
+   <defs>
+     <linearGradient id="fl" x1="0" x2="1"><stop offset="0" stop-color="${INK}" stop-opacity="0"/><stop offset="1" stop-color="${INK}"/></linearGradient>
+     <linearGradient id="fr" x1="0" x2="1"><stop offset="0" stop-color="${INK}"/><stop offset="1" stop-color="${INK}" stop-opacity="0"/></linearGradient>
+   </defs>
+   <path d="${wave(120, 560, 150, 9, 22, 1)}" stroke="url(#fl)" stroke-width="4" fill="none"/>
+   <path d="${wave(200, 560, 175, 6, 16, 1)}" stroke="url(#fl)" stroke-width="2.5" fill="none" opacity="0.6"/>
+   <path d="${wave(940, 1380, 150, 9, 22, 1)}" stroke="url(#fr)" stroke-width="4" fill="none"/>
+   <path d="${wave(940, 1300, 175, 6, 16, 1)}" stroke="url(#fr)" stroke-width="2.5" fill="none" opacity="0.6"/>
+   ${key(640, 150, 1)}
+  </svg>`;
+} else if (T === 'scene') {
+  o.innerHTML = `<svg width="600" height="150" viewBox="0 0 600 150" xmlns="http://www.w3.org/2000/svg">
+   ${[0, 1, 2].map(i => `<path d="${wave(180, 420, 52 + i * 22, 7, 13, 1)}" stroke="${INK}" stroke-width="${4 - i}" fill="none" opacity="${1 - i * 0.3}"/>`).join('')}
+  </svg>`;
+} else if (T === 'camlog') {
+  // optional styled status-line plate for chapter openers (text can be changed via ?text=)
+  const txt = new URLSearchParams(location.search).get('text') || 'GUEST HOUSE · CAM 01 · RECORDING · DAY 1,104';
+  o.innerHTML = `<svg width="1500" height="150" viewBox="0 0 1500 150" xmlns="http://www.w3.org/2000/svg">
+   <circle cx="230" cy="75" r="13" fill="#c0392b"/>
+   <text x="265" y="88" font-family="Oswald" font-weight="300" font-size="40" letter-spacing="9" fill="${INK}">${txt}</text>
+  </svg>`;
+}
+document.fonts.load('300 40px Oswald').then(() => document.body.setAttribute('data-ready', '1'));
+</script></body></html>

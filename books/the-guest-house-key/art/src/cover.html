@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>The Guest House Key — Cover</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #000; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<!--
+  Render with ?concept=a|b&text=1|0
+  a = "Waterline": the guest house on the bluff at night, one blue camera light, title half-submerged by the tide.
+  b = "The Keyhole Is a Lens": a camera lens staring out of a tarnished brass keyhole on storm-weathered boards.
+-->
+<svg id="cover" xmlns="http://www.w3.org/2000/svg" width="1600" height="2560" viewBox="0 0 1600 2560"></svg>
+<script>
+const P = new URLSearchParams(location.search);
+const CONCEPT = P.get('concept') || 'a';
+const TEXT = P.get('text') !== '0';
+const svg = document.getElementById('cover');
+
+// deterministic random so renders are repeatable
+let seed = 20261109;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+const COMMON_DEFS = `
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 0.55"/></feComponentTransfer>
+  </filter>
+  <radialGradient id="vignette" cx="50%" cy="48%" r="75%">
+    <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0.72"/>
+  </radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+  <filter id="blur8" filterUnits="userSpaceOnUse" x="0" y="0" width="1600" height="2560"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="blur25" filterUnits="userSpaceOnUse" x="0" y="0" width="1600" height="2560"><feGaussianBlur stdDeviation="25"/></filter>
+  <filter id="cloud" filterUnits="userSpaceOnUse" x="0" y="0" width="1600" height="2560"><feTurbulence type="fractalNoise" baseFrequency="0.004 0.012" numOctaves="3" seed="2"/><feDisplacementMap in="SourceGraphic" scale="120" xChannelSelector="R" yChannelSelector="G"/><feGaussianBlur stdDeviation="38"/></filter>
+  <filter id="blur60" filterUnits="userSpaceOnUse" x="0" y="0" width="1600" height="2560"><feGaussianBlur stdDeviation="60"/></filter>
+  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+    <feGaussianBlur stdDeviation="7" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="textShadow" x="-10%" y="-10%" width="120%" height="140%">
+    <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.75"/>
+  </filter>
+  <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f6e2a8"/>
+    <stop offset="0.38" stop-color="#d8ad5e"/>
+    <stop offset="0.52" stop-color="#9a6e2c"/>
+    <stop offset="0.62" stop-color="#c79a4f"/>
+    <stop offset="1" stop-color="#f0d08a"/>
+  </linearGradient>
+`;
+
+function fitText(id, maxWidth) {
+  const t = document.getElementById(id);
+  if (!t) return;
+  let size = parseFloat(t.getAttribute('font-size'));
+  for (let i = 0; i < 60 && t.getBBox().width > maxWidth; i++) {
+    size *= 0.98; t.setAttribute('font-size', size.toFixed(1));
+  }
+}
+
+/* ---------------------------------------------------------------- A */
+function conceptA() {
+  const HORIZON = 1255, WATER = 2190;
+  let stars = '';
+  for (let i = 0; i < 140; i++) {
+    const x = rnd() * 1600, y = rnd() * 1000, r = rnd() * 1.6 + 0.3;
+    stars += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(2)}" fill="#e8eef2" opacity="${(rnd() * 0.5 + 0.1).toFixed(2)}"/>`;
+  }
+  // moon path on the water
+  let glitter = '';
+  for (let y = HORIZON + 8; y < 1800; y += 7 + (y - HORIZON) * 0.018) {
+    const spread = 18 + (y - HORIZON) * 0.38;
+    const n = 2 + Math.floor(rnd() * 3);
+    for (let k = 0; k < n; k++) {
+      const cx = 360 + (rnd() - 0.5) * spread * 2;
+      const w = 8 + rnd() * (14 + (y - HORIZON) * 0.08);
+      const op = Math.max(0, 0.55 - (y - HORIZON) / 1100) * (0.4 + rnd() * 0.6);
+      glitter += `<rect x="${(cx - w / 2).toFixed(0)}" y="${y.toFixed(0)}" width="${w.toFixed(0)}" height="${(2 + (y - HORIZON) * 0.006).toFixed(1)}" rx="1.5" fill="#dfe6e3" opacity="${op.toFixed(2)}"/>`;
+    }
+  }
+  // faint wave strokes across the sea
+  let waves = '';
+  for (let i = 0; i < 70; i++) {
+    const y = HORIZON + 20 + Math.pow(rnd(), 1.6) * (WATER - HORIZON - 40);
+    const x = rnd() * 1600, w = 30 + rnd() * 160 * ((y - HORIZON) / 600 + 0.3);
+    waves += `<path d="M${x.toFixed(0)} ${y.toFixed(0)} q ${(w / 2).toFixed(0)} -4 ${w.toFixed(0)} 0" stroke="#7d97a3" stroke-width="${(1 + (y - HORIZON) / 500).toFixed(1)}" fill="none" opacity="${(0.06 + rnd() * 0.12).toFixed(2)}"/>`;
+  }
+  // underwater particles
+  let motes = '';
+  for (let i = 0; i < 90; i++) {
+    const x = rnd() * 1600, y = WATER + 20 + rnd() * 360, r = rnd() * 2.6 + 0.4;
+    motes += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(1)}" fill="#bfe3dc" opacity="${(rnd() * 0.35 + 0.05).toFixed(2)}"/>`;
+  }
+  // dune grass on the bluff
+  let grass = '';
+  for (let i = 0; i < 160; i++) {
+    const x = 640 + rnd() * 960;
+    const top = x < 700 ? 1240 : x < 900 ? 1200 - (x - 700) * 0.02 : 1192 - (x - 900) * 0.025;
+    const h = 12 + rnd() * 34, lean = (rnd() - 0.4) * 16;
+    grass += `<path d="M${x.toFixed(0)} ${(top + 6).toFixed(0)} q ${(lean / 2).toFixed(1)} ${(-h / 2).toFixed(1)} ${lean.toFixed(1)} ${(-h).toFixed(1)}" stroke="#05090d" stroke-width="2.2" fill="none"/>`;
+  }
+  // water line wave
+  let wl = `M0 ${WATER}`;
+  for (let x = 0; x <= 1600; x += 20) wl += ` L${x} ${(WATER + Math.sin(x / 47) * 4 + Math.sin(x / 13) * 1.5).toFixed(1)}`;
+  const wlClip = wl + ` L1600 2560 L0 2560 Z`;
+  const wlAbove = wl + ` L1600 0 L0 0 Z`;
+
+  const text = TEXT ? `
+    <text x="800" y="190" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-weight="500" font-size="66" fill="#e7dfcd" opacity="0.92">She drowned three years ago.</text>
+    <text x="800" y="268" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-weight="500" font-size="66" fill="#e7dfcd" opacity="0.92">The camera never stopped recording.</text>
+    <text x="800" y="1600" text-anchor="middle" font-family="Oswald" font-weight="300" font-size="78" letter-spacing="46" fill="#ece3cf" filter="url(#textShadow)">THE</text>
+    <text id="t-gh" x="800" y="1885" text-anchor="middle" font-family="Bebas Neue" font-size="300" letter-spacing="10" fill="#ece3cf" filter="url(#textShadow)">GUEST HOUSE</text>
+    <g clip-path="url(#aboveWater)">
+      <text id="t-key" x="800" y="2410" text-anchor="middle" font-family="Bebas Neue" font-size="620" letter-spacing="24" fill="url(#brass)" filter="url(#textShadow)">KEY</text>
+    </g>
+    <g clip-path="url(#belowWater)" filter="url(#ripple)">
+      <text x="800" y="2422" text-anchor="middle" font-family="Bebas Neue" font-size="620" letter-spacing="24" fill="#a8d2c9" opacity="0.42">KEY</text>
+    </g>
+    <text x="800" y="2515" text-anchor="middle" font-family="Oswald" font-weight="500" font-size="80" letter-spacing="34" fill="#ece3cf">IMOGEN VALE</text>
+  ` : '';
+
+  svg.innerHTML = `
+  <defs>${COMMON_DEFS}
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05090f"/>
+      <stop offset="0.5" stop-color="#101c29"/>
+      <stop offset="0.85" stop-color="#22344400"/>
+    </linearGradient>
+    <linearGradient id="skyBase" x1="0" y1="0" x2="0" y2="${HORIZON}" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#05090f"/>
+      <stop offset="0.55" stop-color="#0f1b27"/>
+      <stop offset="0.9" stop-color="#243646"/>
+      <stop offset="1" stop-color="#3a4e5c"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="${HORIZON}" x2="0" y2="${WATER}" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2b3d4a"/>
+      <stop offset="0.08" stop-color="#172734"/>
+      <stop offset="1" stop-color="#060f16"/>
+    </linearGradient>
+    <linearGradient id="under" x1="0" y1="${WATER}" x2="0" y2="2560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1f5d60"/>
+      <stop offset="0.35" stop-color="#0c3337"/>
+      <stop offset="1" stop-color="#020809"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f4efe0" stop-opacity="0.55"/>
+      <stop offset="0.3" stop-color="#b9c8cf" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#b9c8cf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="curtain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a3420"/>
+      <stop offset="1" stop-color="#1c130b"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="1170" x2="0" y2="1500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#121d26"/>
+      <stop offset="0.12" stop-color="#070c11"/>
+      <stop offset="1" stop-color="#030508"/>
+    </linearGradient>
+    <filter id="ripple" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.006 0.05" numOctaves="2" seed="9"/>
+      <feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+    <clipPath id="aboveWater"><path d="${wlAbove}"/></clipPath>
+    <clipPath id="belowWater"><path d="${wlClip}"/></clipPath>
+  </defs>
+
+  <!-- sky -->
+  <rect width="1600" height="${HORIZON}" fill="url(#skyBase)"/>
+  ${stars}
+  <circle cx="360" cy="560" r="420" fill="url(#moonGlow)"/>
+  <circle cx="360" cy="560" r="64" fill="#efe9d8"/>
+  <circle cx="345" cy="548" r="64" fill="#c9cbc3" opacity="0.18"/>
+  <!-- clouds dragging across the moon -->
+  <g filter="url(#cloud)">
+    <ellipse cx="420" cy="590" rx="380" ry="34" fill="#0a121b" opacity="0.85"/>
+    <ellipse cx="220" cy="520" rx="260" ry="22" fill="#0a121b" opacity="0.6"/>
+    <ellipse cx="1200" cy="420" rx="520" ry="60" fill="#0c1520" opacity="0.5"/>
+    <ellipse cx="900" cy="760" rx="700" ry="50" fill="#16222e" opacity="0.45"/>
+    <ellipse cx="300" cy="980" rx="600" ry="70" fill="#1c2a37" opacity="0.55"/>
+  </g>
+  <g filter="url(#blur8)">
+    <ellipse cx="470" cy="600" rx="200" ry="10" fill="#9fb0b8" opacity="0.25"/>
+  </g>
+
+  <!-- sea -->
+  <rect y="${HORIZON}" width="1600" height="${WATER - HORIZON + 10}" fill="url(#sea)"/>
+  <rect y="${HORIZON - 16}" width="1600" height="34" fill="#55697a" opacity="0.35" filter="url(#blur8)"/>
+  ${glitter}
+  ${waves}
+
+  <!-- bluff -->
+  <path d="M540 1480 C 575 1420, 600 1350, 628 1300 L 690 1238 C 760 1206, 830 1196, 900 1194 L 1600 1168 L 1600 1515 C 1380 1508, 980 1496, 540 1480 Z" fill="url(#rock)"/>
+  <path d="M628 1300 L 690 1238 C 760 1206, 830 1196, 900 1194 L 1600 1168" stroke="#7f95a3" stroke-width="2.5" fill="none" opacity="0.45"/>
+  <path d="M560 1458 C 640 1440, 700 1470, 780 1462" stroke="#3e4f5b" stroke-width="2" fill="none" opacity="0.6"/>
+  <!-- foam at the foot of the cliff -->
+  <g filter="url(#blur8)">
+    <path d="M520 1486 C 800 1500, 1200 1512, 1600 1518" stroke="#c9d6da" stroke-width="10" fill="none" opacity="0.35"/>
+  </g>
+  <path d="M540 1484 C 800 1497, 1200 1508, 1600 1514" stroke="#e1eaec" stroke-width="2" fill="none" opacity="0.4"/>
+  ${grass}
+  <!-- cliff stairs -->
+
+
+  <!-- the guest house -->
+  <g>
+    <rect x="905" y="1004" width="430" height="192" fill="#091017"/>
+    <polygon points="884,1010 1120,842 1356,1010" fill="#060b10"/>
+    <path d="M884 1010 L 1120 842" stroke="#a2b5bf" stroke-width="3" opacity="0.55"/>
+    <path d="M905 1004 L 905 1196" stroke="#6e8290" stroke-width="2" opacity="0.35"/>
+    <rect x="1228" y="858" width="50" height="118" fill="#060b10"/>
+    <rect x="1220" y="850" width="66" height="14" fill="#060b10"/>
+    <path d="M1220 850 L 1286 850" stroke="#a2b5bf" stroke-width="2" opacity="0.4"/>
+    <!-- shingle courses, barely visible -->
+    ${Array.from({ length: 9 }, (_, i) => `<line x1="905" x2="1335" y1="${1024 + i * 19}" y2="${1024 + i * 19}" stroke="#16222c" stroke-width="1.4"/>`).join('')}
+    <!-- gable vent -->
+    <rect x="1100" y="925" width="40" height="40" fill="#03070a" stroke="#1a2731" stroke-width="3"/>
+    <!-- door -->
+    <rect x="955" y="1082" width="58" height="114" fill="#03070a"/>
+    <rect x="945" y="1186" width="78" height="10" fill="#0e161d"/>
+    <!-- the window, curtains drawn -->
+    <rect x="1058" y="1058" width="122" height="104" fill="#0b0805" stroke="#1d2a33" stroke-width="7"/>
+    <rect x="1062" y="1062" width="56" height="96" fill="url(#curtain)" opacity="0.85"/>
+    <rect x="1120" y="1062" width="56" height="96" fill="url(#curtain)" opacity="0.85"/>
+    ${[1074, 1088, 1102, 1132, 1146, 1162].map(x => `<line x1="${x}" x2="${x}" y1="1062" y2="1158" stroke="#120c07" stroke-width="2" opacity="0.6"/>`).join('')}
+    <line x1="1119" x2="1119" y1="1062" y2="1158" stroke="#000" stroke-width="3"/>
+    <!-- the light -->
+    <circle cx="1119" cy="1128" r="40" fill="#2f9cff" opacity="0.22" filter="url(#blur8)"/>
+    <circle cx="1119" cy="1128" r="6.5" fill="#bfe6ff" filter="url(#glow)"/>
+    <circle cx="1119" cy="1128" r="3" fill="#ffffff"/>
+  </g>
+  <!-- blue spill on the porch grass -->
+  <ellipse cx="1119" cy="1200" rx="90" ry="10" fill="#2f9cff" opacity="0.07" filter="url(#blur8)"/>
+
+  <!-- under the surface -->
+  <path d="${wlClip}" fill="url(#under)"/>
+  <g clip-path="url(#belowWater)" opacity="0.55" filter="url(#blur25)">
+    <polygon points="250,${WATER} 330,${WATER} 160,2560 20,2560" fill="#cfeee6" opacity="0.10"/>
+    <polygon points="700,${WATER} 760,${WATER} 820,2560 600,2560" fill="#cfeee6" opacity="0.08"/>
+    <polygon points="1180,${WATER} 1260,${WATER} 1500,2560 1290,2560" fill="#cfeee6" opacity="0.10"/>
+  </g>
+  ${motes}
+  <path d="${wl}" stroke="#d9f0ee" stroke-width="3" fill="none" opacity="0.75"/>
+  <path d="${wl}" stroke="#d9f0ee" stroke-width="16" fill="none" opacity="0.12" filter="url(#blur8)"/>
+
+  ${text}
+
+  <!-- finish -->
+  <rect width="1600" height="2560" fill="url(#vignette)"/>
+  <rect width="1600" height="2560" filter="url(#grain)" opacity="0.10" style="mix-blend-mode:overlay"/>
+  `;
+  fitText('t-gh', 1430);
+}
+
+/* ---------------------------------------------------------------- B */
+function conceptB() {
+  const CX = 800, CY = 1180;
+  const plate = { x: 590, y: 860, w: 420, h: 980 };
+  const HWM = 1985; // the high water mark across the boards
+
+  // plank seams
+  const seams = [0, 300, 640, 960, 1290, 1600];
+  let planks = '';
+  seams.forEach((x, i) => {
+    if (i > 0) planks += `<rect x="${x - 6}" y="0" width="12" height="2560" fill="#04080b" opacity="0.9"/><rect x="${x + 6}" y="0" width="3" height="2560" fill="#55707c" opacity="0.18"/>`;
+  });
+  // nail heads
+  let nails = '';
+  seams.slice(0, -1).forEach((x, i) => {
+    const mid = (x + seams[i + 1]) / 2;
+    [260, 2380].forEach(y => {
+      nails += `<circle cx="${mid - 40 + (i % 2) * 70}" cy="${y + (i % 3) * 18}" r="7" fill="#2a1a10"/><circle cx="${mid - 42 + (i % 2) * 70}" cy="${y - 2 + (i % 3) * 18}" r="3" fill="#6b4a32" opacity="0.6"/><path d="M${mid - 40 + (i % 2) * 70} ${y + 8 + (i % 3) * 18} l 0 60" stroke="#3a1f10" stroke-width="5" opacity="0.35" filter="url(#soft)"/>`;
+    });
+  });
+  // wrack specks along the high water mark
+  let wrack = '';
+  for (let i = 0; i < 260; i++) {
+    const x = rnd() * 1600, y = HWM + (rnd() - 0.5) * 26 + Math.sin(x / 90) * 10;
+    wrack += `<ellipse cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" rx="${(rnd() * 5 + 1).toFixed(1)}" ry="${(rnd() * 2 + 0.6).toFixed(1)}" fill="${rnd() > 0.5 ? '#0a1410' : '#c9d2c6'}" opacity="${(rnd() * 0.5 + 0.2).toFixed(2)}"/>`;
+  }
+  let hwm = `M0 ${HWM}`;
+  for (let x = 0; x <= 1600; x += 25) hwm += ` L${x} ${(HWM + Math.sin(x / 90) * 10 + Math.sin(x / 23) * 3).toFixed(1)}`;
+
+  // keyhole shape
+  const r = 118;
+  const keyhole = `M ${CX - 44} ${CY + 98}
+    A ${r} ${r} 0 1 1 ${CX + 44} ${CY + 98}
+    L ${CX + 92} ${CY + 420} Q ${CX} ${CY + 440} ${CX - 92} ${CY + 420} Z`;
+
+  // aperture blades
+  let blades = '';
+  for (let i = 0; i < 7; i++) {
+    const a = (i / 7) * Math.PI * 2;
+    const x1 = CX + Math.cos(a) * 30, y1 = CY + Math.sin(a) * 30;
+    const x2 = CX + Math.cos(a + 0.9) * 78, y2 = CY + Math.sin(a + 0.9) * 78;
+    blades += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#2c4a66" stroke-width="1.6" opacity="0.6"/>`;
+  }
+
+  const text = TEXT ? `
+    <text x="800" y="205" text-anchor="middle" font-family="Oswald" font-weight="300" font-size="74" letter-spacing="40" fill="#e9e0cc">IMOGEN VALE</text>
+    <text id="b-t1" x="800" y="500" text-anchor="middle" font-family="Playfair Display" font-weight="900" font-size="230" fill="#efe6d2" filter="url(#textShadow)">THE GUEST</text>
+    <text id="b-t2" x="800" y="730" text-anchor="middle" font-family="Playfair Display" font-weight="900" font-size="230" fill="#efe6d2" filter="url(#textShadow)">HOUSE <tspan fill="url(#brass)">KEY</tspan></text>
+    <text x="800" y="2275" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-weight="500" font-size="78" fill="#e9e0cc">Someone is still watching.</text>
+    <text x="800" y="2400" text-anchor="middle" font-family="Oswald" font-weight="300" font-size="44" letter-spacing="20" fill="#cdbf9f">A PSYCHOLOGICAL THRILLER</text>
+  ` : '';
+
+  svg.innerHTML = `
+  <defs>${COMMON_DEFS}
+    <filter id="woodGrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0025 0.11" numOctaves="4" seed="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.02  0 0 0 0 0.04  0 0 0 0 0.05  1.9 0 0 0 -0.75"/>
+    </filter>
+    <filter id="woodLight" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.004 0.2" numOctaves="3" seed="23"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.55  0 0 0 0 0.6  0 1.8 0 0 -1.05"/>
+    </filter>
+    <filter id="verdigris" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="5"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.25  0 0 0 0 0.55  0 0 0 0 0.5  0 0 2.4 0 -1.25"/>
+    </filter>
+    <linearGradient id="plateG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9b56c"/>
+      <stop offset="0.35" stop-color="#9b7234"/>
+      <stop offset="0.6" stop-color="#6a4a1f"/>
+      <stop offset="1" stop-color="#b38a48"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="0.42" cy="0.38" r="0.65">
+      <stop offset="0" stop-color="#1b4f80"/>
+      <stop offset="0.45" stop-color="#0a2340"/>
+      <stop offset="1" stop-color="#010307"/>
+    </radialGradient>
+    <radialGradient id="lensRim" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.75" stop-color="#0a0d10"/>
+      <stop offset="0.9" stop-color="#2a3138"/>
+      <stop offset="1" stop-color="#050607"/>
+    </radialGradient>
+    <linearGradient id="wet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe3ea" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#cfe3ea" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="below" x1="0" y1="${HWM}" x2="0" y2="2560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0c2a2a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#020606" stop-opacity="0.8"/>
+    </linearGradient>
+    <clipPath id="plateClip"><rect x="${plate.x}" y="${plate.y}" width="${plate.w}" height="${plate.h}" rx="70"/></clipPath>
+    <clipPath id="holeClip"><path d="${keyhole}"/></clipPath>
+    <clipPath id="belowHWM"><path d="${hwm} L1600 2560 L0 2560 Z"/></clipPath>
+  </defs>
+
+  <!-- boards -->
+  <rect width="1600" height="2560" fill="#1d2c35"/>
+  <rect width="1600" height="2560" filter="url(#woodGrain)"/>
+  <rect width="1600" height="2560" filter="url(#woodLight)" opacity="0.5"/>
+  ${planks}
+  ${nails}
+  <!-- cold light from above -->
+  <ellipse cx="800" cy="1150" rx="900" ry="1000" fill="#9cc4d6" opacity="0.10" filter="url(#blur60)"/>
+
+  <!-- tide stain below the high water mark -->
+  <path d="${hwm} L1600 2560 L0 2560 Z" fill="url(#below)"/>
+  <path d="${hwm}" stroke="#d6ddd2" stroke-width="5" fill="none" opacity="0.35" filter="url(#soft)"/>
+  ${wrack}
+
+  <!-- escutcheon shadow -->
+  <rect x="${plate.x + 22}" y="${plate.y + 34}" width="${plate.w}" height="${plate.h}" rx="70" fill="#000" opacity="0.6" filter="url(#blur25)"/>
+  <!-- escutcheon -->
+  <rect x="${plate.x}" y="${plate.y}" width="${plate.w}" height="${plate.h}" rx="70" fill="url(#plateG)"/>
+  <g clip-path="url(#plateClip)">
+    <rect x="${plate.x}" y="${plate.y}" width="${plate.w}" height="${plate.h}" filter="url(#verdigris)" opacity="0.55"/>
+    <rect x="${plate.x}" y="${plate.y}" width="${plate.w}" height="${plate.h}" filter="url(#grain)" opacity="0.35"/>
+  </g>
+  <rect x="${plate.x + 4}" y="${plate.y + 4}" width="${plate.w - 8}" height="${plate.h - 8}" rx="66" fill="none" stroke="#f3d998" stroke-width="4" opacity="0.55"/>
+  <rect x="${plate.x + 26}" y="${plate.y + 26}" width="${plate.w - 52}" height="${plate.h - 52}" rx="50" fill="none" stroke="#3b2810" stroke-width="3" opacity="0.6"/>
+  <!-- screws -->
+  ${[plate.y + 90, plate.y + plate.h - 90].map(y => `
+    <circle cx="${CX}" cy="${y}" r="24" fill="#5a3f19"/>
+    <circle cx="${CX - 3}" cy="${y - 3}" r="21" fill="#c49a52"/>
+    <line x1="${CX - 16}" y1="${y + 6}" x2="${CX + 14}" y2="${y - 8}" stroke="#2f2009" stroke-width="5"/>`).join('')}
+
+  <!-- the keyhole: a lens looking out -->
+  <path d="${keyhole}" fill="#000"/>
+  <g clip-path="url(#holeClip)">
+    <rect x="${CX - 200}" y="${CY - 200}" width="400" height="700" fill="#010203"/>
+    <circle cx="${CX}" cy="${CY}" r="104" fill="url(#lensRim)"/>
+    <circle cx="${CX}" cy="${CY}" r="86" fill="url(#glass)"/>
+    ${blades}
+    <circle cx="${CX}" cy="${CY}" r="30" fill="#000"/>
+    <circle cx="${CX}" cy="${CY}" r="58" fill="none" stroke="#3f7fb6" stroke-width="1.5" opacity="0.45"/>
+    <!-- a tiny reflected window: the bedroom across the lawn -->
+    <rect x="${CX - 16}" y="${CY - 8}" width="30" height="17" rx="1" fill="#f2c27a" opacity="0.92" transform="skewX(-8)"/>
+    <rect x="${CX - 16}" y="${CY + 9}" width="30" height="6" fill="#f2c27a" opacity="0.18" transform="skewX(-8)"/>
+    <path d="M ${CX - 62} ${CY - 30} A 70 70 0 0 1 ${CX - 10} ${CY - 70}" stroke="#ffffff" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.55"/>
+    <circle cx="${CX + 38}" cy="${CY + 40}" r="5" fill="#ffffff" opacity="0.35"/>
+    <!-- inner shadow of the hole walls -->
+    <path d="${keyhole}" fill="none" stroke="#000" stroke-width="30" opacity="0.9" filter="url(#blur8)"/>
+  </g>
+  <!-- status ring: solid blue -->
+  <circle cx="${CX}" cy="${CY}" r="98" fill="none" stroke="#45b4ff" stroke-width="4" filter="url(#glow)" opacity="0.95"/>
+  <circle cx="${CX}" cy="${CY}" r="150" fill="#2d8fff" opacity="0.10" filter="url(#blur25)"/>
+  <!-- keyhole bevel highlight -->
+  <path d="${keyhole}" fill="none" stroke="#f6e0a4" stroke-width="3" opacity="0.5" transform="translate(-2,-2)"/>
+
+  <!-- seawater running from the keyhole -->
+  <path d="M ${CX + 30} ${CY + 432} C ${CX + 34} ${CY + 520}, ${CX + 22} ${CY + 600}, ${CX + 28} ${CY + 700} S ${CX + 40} ${CY + 820}, ${CX + 34} ${CY + 905}"
+        stroke="url(#wet)" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M ${CX + 27} ${CY + 440} C ${CX + 31} ${CY + 520}, ${CX + 19} ${CY + 600}, ${CX + 25} ${CY + 700}" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.5"/>
+  <ellipse cx="${CX + 34}" cy="${CY + 925}" rx="15" ry="21" fill="#cfe3ea" opacity="0.5"/>
+  <ellipse cx="${CX + 29}" cy="${CY + 917}" rx="4" ry="6" fill="#ffffff" opacity="0.85"/>
+
+  ${text}
+
+  <rect width="1600" height="2560" fill="url(#vignette)"/>
+  <rect width="1600" height="2560" filter="url(#grain)" opacity="0.10" style="mix-blend-mode:overlay"/>
+  `;
+  fitText('b-t1', 1380);
+  fitText('b-t2', 1380);
+  // keep both title lines the same size
+  const t1 = document.getElementById('b-t1'), t2 = document.getElementById('b-t2');
+  if (t1 && t2) {
+    const s = Math.min(+t1.getAttribute('font-size'), +t2.getAttribute('font-size'));
+    t1.setAttribute('font-size', s); t2.setAttribute('font-size', s);
+  }
+}
+
+Promise.all([
+  '300px "Bebas Neue"', '300 80px Oswald', '500 80px Oswald',
+  'italic 500 66px "Cormorant Garamond"', '900 200px "Playfair Display"'
+].map(f => document.fonts.load(f))).then(() => document.fonts.ready).then(() => {
+  (CONCEPT === 'b' ? conceptB : conceptA)();
+  document.body.setAttribute('data-ready', '1');
+});
+</script>
+</body>
+</html>

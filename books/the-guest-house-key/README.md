@@ -1,0 +1,15 @@
+# The Guest House Key: KDP Production Folder
+
+*A Psychological Thriller* by Imogen Vale · The Wrackline Files, Book 1
+
+| Step | File | Status |
+|---|---|---|
+| 1. Blueprint | [`01-blueprint.md`](01-blueprint.md) | ✅ Done |
+| 2. Master outline (15 chapters) | [`02-master-outline.md`](02-master-outline.md) | ✅ Waiting for approval |
+| 3. Front matter | [`manuscript/00-front-matter.md`](manuscript/00-front-matter.md) | ✅ Done |
+| 3. Chapter 1: Low Tide | [`manuscript/chapter-01.md`](manuscript/chapter-01.md) | ✅ Done |
+| 3. Chapters 2–15 | — | ⏳ After approval, 2–3 chapters per batch |
+| 3. Back matter | — | ⏳ At the end |
+| 4. Cover art and upload package | [`04-kdp-cover-and-upload-package.md`](04-kdp-cover-and-upload-package.md), [`art/final/`](art/final/) | ✅ Delivered early |
+
+**Kindle Create import:** Use [`manuscript/the-guest-house-key-manuscript.md`](manuscript/the-guest-house-key-manuscript.md), the combined file. Convert it with `pandoc the-guest-house-key-manuscript.md -o book.docx`, then open the .docx in Kindle Create. It detects the `##` headings as chapters automatically.
