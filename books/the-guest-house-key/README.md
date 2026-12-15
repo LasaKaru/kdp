@@ -5,10 +5,12 @@
 | Step | File | Status |
 |---|---|---|
 | 1. Blueprint | [`01-blueprint.md`](01-blueprint.md) | ✅ Done |
-| 2. Master outline (15 chapters) | [`02-master-outline.md`](02-master-outline.md) | ✅ Waiting for approval |
+| 2. Master outline (15 chapters) | [`02-master-outline.md`](02-master-outline.md) | ✅ Approved |
 | 3. Front matter | [`manuscript/00-front-matter.md`](manuscript/00-front-matter.md) | ✅ Done |
 | 3. Chapter 1: Low Tide | [`manuscript/chapter-01.md`](manuscript/chapter-01.md) | ✅ Done |
-| 3. Chapters 2–15 | — | ⏳ After approval, 2–3 chapters per batch |
+| 3. Chapter 2: Nobody Crossed the Bar | [`manuscript/chapter-02.md`](manuscript/chapter-02.md) | ✅ Done |
+| 3. Chapter 3: Seaglass | [`manuscript/chapter-03.md`](manuscript/chapter-03.md) | ✅ Done |
+| 3. Chapters 4–15 | — | ⏳ Next batch: Chapters 4–5 |
 | 3. Back matter | — | ⏳ At the end |
 | 4. Cover art and upload package | [`04-kdp-cover-and-upload-package.md`](04-kdp-cover-and-upload-package.md), [`art/final/`](art/final/) | ✅ Delivered early |
 
