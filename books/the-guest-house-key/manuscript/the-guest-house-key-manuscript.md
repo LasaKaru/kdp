@@ -1228,3 +1228,435 @@ The rest of the notebook has gone soft and cream-colored with age. But the torn 
 This page wasn't torn out three years ago.
 
 It was torn out a few days ago, by someone who found this notebook before I did, read every word, and put it back under the floor for me to find.
+
+## Chapter 6: Two in the Morning
+
+*GUEST HOUSE · CAM 01 · LIVE · 1 VIEWER*
+
+Owen comes home on the evening water with flowers.
+
+Not florist flowers. A fistful of late asters and dried sea lavender, pulled from somebody's roadside, stems still gritty. He holds them out in the mudroom like a kid with a report card he isn't sure about.
+
+"I was a jerk on the phone," he says.
+
+"You were."
+
+"I'm sorry. Can I make you dinner and not be a jerk?"
+
+I should say no. I should ask why his dead wife wrote that he was in Portland the night he swears he was asleep upstairs.
+
+I put the flowers in a jar instead.
+
+* * *
+
+He makes risotto, which means forty minutes of standing and stirring. I think he chose it for that. Something to do with his hands.
+
+He talks while he stirs. Not about her. About spring. A garden on the south side of the house, where the granite breaks the wind. Rugosa roses. Beach peas along the fence.
+
+"And lupines," he says. "They come up purple all over the coast in June. Whole hillsides. You'll see."
+
+"I'd like that."
+
+"You'll hate the blackflies."
+
+"Probably."
+
+He leans over the pot to kiss me. He tastes of white wine and parmesan, and for one stupid moment I forget the legal pad in my coat and the notebook in my suitcase and the blue light across the lawn.
+
+Then he sets down the spoon.
+
+"About the guest house." He doesn't look at me. "I lied about the sills."
+
+I wait.
+
+"There's nothing wrong with it. I had it painted with the rest of the house so it wouldn't look abandoned. But I haven't been inside since. I can't. It still smells like her turpentine. I open that door and it's three years ago."
+
+He looks up. His eyes are red at the rims.
+
+"So I told you it was falling down. Because that was easier than saying I'm a coward."
+
+It's a good explanation. Human, sad, and it fits.
+
+It doesn't explain the clean path through the dust. Or the camera. Or a woman writing *O. away — Portland* in her own hand, again and again.
+
+"You're not a coward," I say.
+
+"Then I'm something worse." He turns back to the stove and stirs, though the rice doesn't need it.
+
+I take the smallest step I can. "Did she ever tell you she was scared?"
+
+The spoon keeps moving. Round and round.
+
+"She told everyone," he says. "That fall, she said someone was coming into the house at night. Moving her things. She'd wake up and the bedroom door would be open." He swallows. "I thought it was the drinking. She'd stopped for two years, and then she started again, and I thought... I thought she was leaving doors open herself and not remembering."
+
+"Did you tell her that?"
+
+"I told her that." He finally stops stirring. "I was in Portland half that autumn on a job. The Morse house, on the Eastern Promenade. Three, four nights a week. She'd call me at two in the morning, and I'd tell her to check the locks and go back to sleep."
+
+He turns off the burner. The kitchen goes quiet except for the wind.
+
+"I wasn't there," he says. "That's what I'm something worse than a coward about. She needed someone, and I wasn't there."
+
+Half that autumn. Three, four nights a week.
+
+But not that night. That night, he says, he was upstairs. Asleep on a whole pill.
+
+"The rice is burning," he says, and it is.
+
+* * *
+
+While Owen showers, I find the router.
+
+It sits on a shelf in the study closet beside the printer, blinking green, with the admin password printed on a sticker underneath. Nobody ever changes the admin password. I learned that transcribing a week of depositions in a data-breach lawsuit last spring.
+
+I type the address into my phone and log in.
+
+CONNECTED DEVICES. Owen's laptop. Owen's phone. My phone. The thermostat. The printer.
+
+And one more. *HALVARD-TSP-4471.*
+
+It's connected through a network I've never seen on my phone: *WRACKLINE-STUDIO.* Hidden. It doesn't broadcast its name. You'd have to know it was there.
+
+So the camera doesn't rely on its antenna alone. When it can, it rides our own Wi-Fi out to the world. Through this little white box. In my husband's closet.
+
+I tap the device. A graph loads. Data sent, hour by hour, for the last thirty days.
+
+Mostly a low, flat hum. The steady trickle of clips saving to the cloud.
+
+And every night, without exception, a spike.
+
+A tall, sharp tower of outgoing data. Live video, streaming to somebody's screen. Always between two and three in the morning.
+
+I scroll back. Thirty nights. Including the nights before we arrived, when the bedroom was empty and the bed was made and there was nothing in the world to see.
+
+Someone was watching an empty room. Every night. Waiting.
+
+I scroll forward to last night.
+
+*2:27 a.m. – 2:41 a.m.*
+
+Last night, at 2:30, Owen got up and went into the bathroom. I lay there with my hand on the shears and listened. He was in there a long time. I counted.
+
+Fourteen minutes.
+
+* * *
+
+Upstairs, the shower stops.
+
+I log out and clear the browser history. When Owen comes in wearing a towel, I'm on the bed with a book open on my knees.
+
+"Good book?"
+
+"Terrible," I say, and he smiles.
+
+He goes back to brush his teeth, and his phone is lying on the nightstand.
+
+I've watched him unlock it a hundred times, across restaurant tables and car seats and this bed. Four digits. 1-1-0-9. I always assumed it was some architect thing. A building code. A lot number.
+
+Tonight I look at those four digits in my memory and the floor tilts.
+
+*Eleven. Nine.* November ninth.
+
+My husband unlocks his life with the day his wife died. Every time he checks the weather. Every time he texts me *miss you.*
+
+The tap is running in the bathroom. I pick up the phone and type it in.
+
+It opens.
+
+My heart is going so hard I can feel it in my teeth. I swipe through his apps fast. Email. Maps. A banking app. Architecture software. A tide app with the bar crossing times starred.
+
+No Halvard. Nothing called TrailSight. No camera app at all.
+
+I check his browser. The history is empty. Not short. Empty. Cleared.
+
+The tap shuts off. I put the phone back exactly where it was, screen down, an inch from the edge, and pick up my book.
+
+An empty history doesn't prove anything.
+
+Neither does a clean one.
+
+* * *
+
+Later, locked in the bathroom with the fan running, I look up the doctor.
+
+*Ines Ferreira, MD. Calder Harbor Family Health. Family medicine. Deputy Medical Examiner, Washington County.*
+
+A clinic headshot. Mid-forties. Short dark hair with two clean streaks of gray at the temples. Wire glasses. The kind of reassuring smile you put on a website.
+
+She signed the certificate. She gave Marin something for her nerves.
+
+I memorize her face without meaning to. Old habit.
+
+* * *
+
+I don't sleep. I lie with my back to Owen, eyes shut, breath slow, and I keep a timeline in my head the way I'd keep one on a deposition tape.
+
+*11:40. Owen's breathing slows.*
+
+*12:15. The furnace kicks on.*
+
+*1:30. A gull, far off.*
+
+*1:58. Owen's breathing changes.*
+
+It's subtle. If I hadn't spent eleven months beside him, I'd miss it. The long, heavy rhythm of real sleep shortens into something lighter. Awake. Waiting.
+
+Like mine.
+
+*2:04.* The mattress shifts.
+
+He sits up slowly. I feel him look at me. I keep my mouth soft and breathe. In for four. Out for six.
+
+He slides out of bed.
+
+No bathroom light this time. I hear him dress in the dark. Jeans. The belt buckle muffled in his fist. A sweater over his head. He crosses the room, stepping around the boards he knows creak. The door opens. Closes.
+
+I count to thirty and go to the window.
+
+A dark figure crosses the lawn below. Not toward the guest house. Past it, toward the edge of the bluff.
+
+Toward the cliff stairs.
+
+* * *
+
+By the time I have my boots on, he's gone over the edge.
+
+The stairs are wooden, bolted to the rock face, slick with salt. I go down in the dark with one hand on the rail, stopping every few steps to listen. Wind. Surf. The groan of the railing under my weight.
+
+Halfway down, I see it.
+
+A flashlight on the rocks below, held low, pointed at the ground. It sits in a pocket of shore where the bluff curls around a scrap of shingle beach, invisible from the house.
+
+Someone was waiting down there before Owen ever got out of bed.
+
+I crouch on the stairs and watch my husband pick his way across the wet rocks toward that light.
+
+A dinghy is pulled up on the shingle beyond it. The person holding the flashlight hears him coming and turns, and for one second the beam swings up across her face.
+
+Two clean streaks of gray at the temples. Wire glasses, catching the light.
+
+Dr. Ines Ferreira.
+
+## Chapter 7: The Calder Memorial Wing
+
+*GUEST HOUSE · CAM 01 · RECORDING · DAY 1,110*
+
+The wind takes most of their words.
+
+I'm twenty feet above them, pressed flat against the cliff stairs, the wet railing soaking through my gloves. Below, the flashlight beam jerks across the stones as Ines talks, fast, her free hand chopping the air.
+
+Owen stands with his hands jammed in his pockets and his head down.
+
+The surf pulls back for a breath, and a scrap of her voice climbs the rock to me.
+
+"—asking questions, Owen. June told me. Walt told me—"
+
+A wave buries the rest.
+
+Owen shakes his head. Ines grabs his arm.
+
+"—lose everything. All of us. Not just—"
+
+Gone again.
+
+Owen pulls free. He says one word, loud enough to carry, and it hits me like a slap.
+
+"Thea."
+
+Just my name. Then he turns his back on her and starts across the rocks toward the stairs.
+
+Toward me.
+
+* * *
+
+I climb faster than I've ever climbed anything.
+
+At the top I don't stop. Across the lawn, past the guest house and its blue light, on, of course it's on, into the mudroom. Boots off. Coat on the hook. Up the stairs in my socks.
+
+I'm in bed with the duvet at my ear when the mudroom door opens below.
+
+He doesn't come up. 2:49. 2:55. 3:00. I lie alone in the big white bed, facing the window, eyes closed, while somewhere beneath me my husband sits in the dark.
+
+At 3:20 the stairs creak. He slides in behind me, freezing, smelling of seawater and wet wool.
+
+He doesn't touch me.
+
+I don't think either of us sleeps.
+
+* * *
+
+In the morning he's already dressed, travel mug in hand.
+
+"I have to go to Portland," he says. "Client in the Old Port. Roofers botched the flashing and there's water coming through a hundred-year-old ceiling. Two nights. Maybe three."
+
+Portland.
+
+*O. away — Portland. O. away — Portland.*
+
+"Today?" My voice sounds normal. I'm almost impressed.
+
+"I'll drop you in town on the way. Ada can bring you back in the skiff tonight." He doesn't quite meet my eyes. "I already asked her."
+
+He already asked her.
+
+* * *
+
+He leaves me at the bottom of Main Street at eight with a kiss on the cheek. "Lock the doors tonight."
+
+I call the clinic from the sidewalk. A receptionist with a smoker's voice says there's a cancellation at ten. I give my name.
+
+A pause. Just long enough.
+
+"Strand," she repeats. "Dr. Ferreira will see you."
+
+* * *
+
+The clinic is a low brick building near the harbor, and it has a new wing.
+
+You can see the seam. The old brick is soft and salt-pitted. The new brick is crisp and red, with tall windows and a curved glass entrance and a bronze plaque beside the door.
+
+THE CALDER MEMORIAL WING
+GIFT OF THE CALDER FAMILY TRUST
+IN LOVING MEMORY OF MARIN CALDER STRAND
+
+Inside, the waiting room still smells of fresh paint. Four people in molded plastic chairs look up when I come in, and keep looking. An old man with an oxygen tank. A mother with a toddler on her knee. Two women in fleece who stop talking mid-sentence.
+
+On the wall above the reception desk hangs a framed photograph of Marin, painting at an easel on the bluff, her hair tied up in a blue scarf. A small brass plate underneath: *She gave us a future.*
+
+I sit under it and wait to be called, and nobody in the room says a word.
+
+Dr. Ferreira sees me in an exam room overlooking the boats. She's smaller than she looked on the rocks. She smiles the website smile, and her hands are perfectly steady as she wraps the blood pressure cuff around my arm.
+
+Her eyes are not steady at all.
+
+"What brings you in, Mrs. Strand?"
+
+"Trouble sleeping."
+
+"Common with a move." The cuff tightens. "New house. New sounds."
+
+"New dead wife," I say.
+
+The bulb in her hand stops squeezing.
+
+"You signed her death certificate." I keep it pleasant. Conversational. "One in the morning. Estimated."
+
+"As deputy medical examiner. It's public record." She lets the air out in a long hiss. "One-twelve over seventy-eight. Very good."
+
+"How do you estimate time of death after nine days in cold water?"
+
+"With difficulty. And with care." She folds the cuff into a precise square. "Is there something medical I can help you with?"
+
+"You gave her something for her nerves."
+
+That lands. A tiny flinch at the corner of her mouth.
+
+Then the smile returns, thinner. She stands and opens the door.
+
+"Go back to Boston, Mrs. Strand. That house has never been good for wives."
+
+* * *
+
+The public library is one white clapboard room with a woodstove and a librarian named Pat, who is thrilled to have anyone at all.
+
+"The *Gazette*? Every issue back to 1904. It's a weekly. Not much happens."
+
+I take down the green bound volumes for the year Marin died and the year after, and sit at the long oak table by the stove. I read the way I'd read a deposition. Looking for the place where the story changes.
+
+September, three years ago. CANNERY TO CLOSE BY YEAR'S END. 140 JOBS. Women in hairnets on a packing line, looking into the camera like they already know.
+
+October. TOWN PIER CONDEMNED. NO FUNDS FOR REPAIR.
+
+October again. CLINIC MAY LOSE LAST FULL-TIME DOCTOR.
+
+November. A black border around the front page. MARIN CALDER STRAND, 36.
+
+Then February, and the town breathes out.
+
+CALDER TRUST ANNOUNCES HISTORIC GIFT TO HARBOR. Nessa on the town office steps in a black coat, holding an oversized check. Beside her, Walt Brennan, beaming. Behind them, half the town.
+
+*Trustee Vanessa Calder said the gift was made possible by an accidental-death benefit from a policy her sister took out years ago, payable to the family trust. "Marin loved this town," Calder said. "This is what she would have wanted."*
+
+March. TRUST BUYS CANNERY. ALL JOBS SAVED.
+
+April. GROUNDBREAKING FOR CLINIC WING.
+
+June. NEW PIER OPENS. And below it: POLICE ADD TWO NEW CRUISERS. Chief Brennan, grinning beside a white SUV with blue letters on the door.
+
+The woodstove ticks. Pat comes over with two mugs of tea I didn't ask for and sets one at my elbow.
+
+"Oh," she says, seeing the page. "Marin."
+
+"Did you know her?"
+
+"Everyone knew her. She came in every week. Tide tables, art books, the odd mystery." Pat sits down across from me, warming her hands on her mug. "That last fall, though, she wanted the strangest things. The county probate index. Old trust filings, the public ones, from the registry in Machias. I had to order microfiche. She sat right where you're sitting for two whole afternoons with a calculator, adding things up."
+
+"Did she say why?"
+
+"She said the numbers didn't make sense." Pat smiles sadly. "I said, honey, numbers never make sense, that's why I became a librarian. She laughed. That was the week before."
+
+She pats my hand and goes back to her desk, humming.
+
+I've transcribed three insurance hearings over accidental-death policies. I know how they work. They pay for accidents. They don't pay for illness. They don't pay if the beneficiary did it.
+
+And they never pay for suicide.
+
+The cannery. The clinic. The pier. The chief's new truck. A whole town, bought and paid for with one woman's death and one word on her death certificate.
+
+*Accident.*
+
+Vouched for by four people who couldn't agree on what time it happened.
+
+* * *
+
+Ada brings me back in the skiff at dusk. For most of the crossing she says nothing, her face set against the spray, one hand on the tiller.
+
+Halfway across, she cuts the throttle. The boat wallows in the swell.
+
+"You were at the clinic," she says. Not a question.
+
+"Calder Harbor's a small town."
+
+"Smaller than you think." She looks past me at the island, at the dark house on its bluff. "Mr. Strand shouldn't leave you out here alone. I told him so. He doesn't listen. He never listened to her either."
+
+"Listen about what, Ada?"
+
+But she's already opened the throttle again, and the engine swallows the question.
+
+At the dock she holds the boat steady while I climb out, then backs into the gray water without waiting to see me up the stairs.
+
+The house is dark. I turn on every light.
+
+Everything is as we left it. Owen's mug in the sink. My slippers by the door.
+
+I carry my bag up to the bedroom, switch on the lamp, and stop.
+
+The bed has been made. Not the way I make it.
+
+Someone has stripped off our white duvet and spread something else in its place. A quilt. Old, hand-stitched, faded blues and grays in a pattern of waves.
+
+I've seen it once before, in a photograph. Wrapped around the shoulders of a laughing woman on a sailboat.
+
+Marin's quilt.
+
+On my pillow, squared neatly to the edge, lies a sheet of printer paper.
+
+I make myself pick it up.
+
+A photograph. Grainy, gray-green, the washed-out color of night vision. A glass wall, a bedroom, a bed.
+
+One person in it, on the left side, facing the window. Eyes closed. Alone.
+
+Me.
+
+In the corner, in small white digits: *CAM 01 · 03:02:17.*
+
+Last night. At 3:02 I lay alone in this bed pretending to sleep, while my husband sat downstairs in the dark after meeting a doctor on the rocks.
+
+Someone watched me lie there. Someone saved that frame, printed it, and walked into my bedroom today, while I was gone and Owen was gone, and laid it on a dead woman's quilt.
+
+I turn it over.
+
+Five words on the back, in slanting, cramped blue ink. The same hand as the back of the key tag.
+
+*He leaves. He always leaves.*

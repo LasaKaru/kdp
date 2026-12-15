@@ -87,11 +87,13 @@
 **Ending hook:** At 2:04 a.m. Owen slides out of bed, dresses in the dark and goes down the cliff stairs to the shore. Thea follows. A flashlight is waiting on the rocks, and the woman holding it turns. It's **Dr. Ines Ferreira.**
 
 ### Chapter 7: The Calder Memorial Wing
-**Status line:** `GUEST HOUSE · CAM 01 · RECORDING · DAY 1,111`
+**Status line:** `GUEST HOUSE · CAM 01 · RECORDING · DAY 1,110`
 **POV:** Thea
 - Thea books a clinic appointment as a pretext. Ines is jumpy, and a brass plaque on the shiny new extension reads CALDER MEMORIAL WING — GIFT OF THE CALDER FAMILY TRUST.
 - At the library she goes through back issues of the *Calder Harbor Gazette*. The cannery was days from closing, and then a Calder Trust windfall paid for a new harbor, the clinic wing and two new police trucks. Thea traces the source to an **$8 million accidental-death policy** on Marin.
 - She realizes the whole town profited, and the payout depended on one word on the death certificate: *accident*.
+
+*(As drafted: after the shore meeting, Owen leaves for "two nights in Portland," echoing the log's "O. away — Portland," and the librarian recalls Marin auditing the trust's filings the week before she died.)*
 
 **Ending hook:** Thea comes home to find Marin's old quilt spread on the bed. On her pillow is a printed still from the camera showing Thea asleep, alone, last night. The timestamp reads **3:02 a.m.**, while Owen was out.
 
@@ -99,7 +101,7 @@
 **Status line:** `GUEST HOUSE · CAM 01 · RECORDING · DAY 1,112`
 **POV:** Thea, with the second layer of her secret revealed to the reader
 - The chapter opens: *"I should tell you how I really met my husband, because I lied about that too."* Thea admits she studied Owen for a year, went to his lecture, staged the meeting in the Cambridge bookstore and married a stranger to get inside the house where Marin died. Somewhere along the way the lie stopped being a lie, and she loves him.
-- A nor'easter cuts off the island at high tide. By candlelight, Owen confesses. He came home from Portland that night (he wasn't asleep), found a typed suicide note in the kitchen and took it to Brennan. The town agreed to call it an accident, because suicide voids the policy and the town was dying. Ines has been his go-between, and the meetings on the shore were about Thea's questions.
+- Owen cuts his Portland trip short ahead of the storm. A nor'easter cuts off the island at high tide. By candlelight, Owen confesses. He came home from Portland that night (he wasn't asleep), found a typed suicide note in the kitchen and took it to Brennan. The town agreed to call it an accident, because suicide voids the policy and the town was dying. Ines has been his go-between, and the meetings on the shore were about Thea's questions.
 - Thea asks who's watching the camera. "What camera?" His shock looks real.
 - Owen takes the note from the safe. It's typed and unsigned, and it is nothing like the voice in Marin's log.
 
