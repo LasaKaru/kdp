@@ -182,7 +182,7 @@ He reaches across the island and covers my hand with his. His palm is warm, a li
 
 On the fridge behind him, pinned under a lobster magnet, is the month's tide chart. Someone has circled a date in red pen.
 
-November ninth. Two weeks from tomorrow.
+November ninth. Two weeks from today.
 
 "I know," I say.
 

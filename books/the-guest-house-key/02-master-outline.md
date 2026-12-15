@@ -146,6 +146,8 @@
 - They pry up the studio floor and find the hatch to the old rainwater cistern beneath it. Inside are Marin's silver hair clip and scratch marks on the underside of the hatch.
 - Thea sets her trap. She calls Det. Sgt. Rosa Kim of the Maine State Police, who is skeptical but agrees to watch. She turns the camera to face the studio, changes the account password and shares live access with Kim and Owen.
 
+*(As drafted: Kim schedules Owen's formal statement in Machias for Sunday, November 9. Thea tapes over the camera's status light so no one in the room can see it turn blue, then texts Owen and Kim to watch. The chapter ends with Thea herself noticing the 11-minute gap, so she walks into the meeting as bait, not as a victim.)*
+
 **Ending hook:** It's November 9. Ten minutes after the password change, Nessa calls in a panic. Someone kicked her out of Marin's account, which Thea never told her about, though Thea misses it. "I found Marin's phone in Walt's truck. Meet me at the guest house before the tide. Don't tell Owen. I think he's been helping Walt."
 
 ### Chapter 13: The Guest House Key

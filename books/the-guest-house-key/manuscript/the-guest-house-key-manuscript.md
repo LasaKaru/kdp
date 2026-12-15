@@ -241,7 +241,7 @@ He reaches across the island and covers my hand with his. His palm is warm, a li
 
 On the fridge behind him, pinned under a lobster magnet, is the month's tide chart. Someone has circled a date in red pen.
 
-November ninth. Two weeks from tomorrow.
+November ninth. Two weeks from today.
 
 "I know," I say.
 
@@ -2524,3 +2524,403 @@ I hear it through the floor. The flat, practiced voice of the Coast Guard statio
 Owen sits up beside me.
 
 "That's Tobias's boat," he says.
+
+## Chapter 12: The Cistern
+
+*GUEST HOUSE · CAM 01 · RECORDING · DAY 1,114*
+
+Walt Brennan comes across on the noon tide with his hat already in his hands.
+
+He doesn't bring a casserole this time.
+
+"Coast Guard's searching," he says in the front hall. He doesn't look at the white walls. He looks at me. "Toby's skiff turned up at first light, drifting off the north end of your island. Kill switch pulled. No sign of him."
+
+"We heard it on the radio."
+
+"I'll bet you did." He turns his hat slowly in his big hands. "Funny thing, Mrs. Strand. Far as anyone can tell, you were the last person to have a private conversation with Tobias Wick. In his office. Getting him all worked up."
+
+Owen comes out of the study behind me. "Walt."
+
+"Owen." The smile arrives, wide and practiced. "Just telling your wife how this looks. Outsider comes to town, stirs up old grief, and a good man goes missing. People wonder."
+
+"Let them."
+
+"I'm trying to help you here." Walt's eyes slide back to me. "Maybe it's time for a little trip to Boston. Till things settle."
+
+Owen walks past me and opens the front door. Cold sunlight and wind pour in.
+
+"Get off my island, Walt."
+
+The smile flickers.
+
+"And hear me," Owen says, quietly. "If anything happens to my wife, anything at all, I drive to the state police in Machias and tell them everything about that night. The note. The phone call. The certificate. All of it."
+
+Walt goes very still. "You'd go down too."
+
+"I know."
+
+Two men who made a deal in a dark kitchen three years ago. Only one of them still believes in it.
+
+Walt puts on his hat. "Tide's turning," he says, and goes.
+
+* * *
+
+When the cruiser is halfway across the bar, Owen leans back against the door and shuts his eyes.
+
+"Did you mean that?"
+
+"I've never meant anything more in my life." He opens his eyes. "Get your boots. We're opening the cistern."
+
+* * *
+
+He finds it in ten minutes, because he's the one who hid it.
+
+Near the back wall of the studio, under a faded rag rug, is a square of floor where the boards run the wrong way. Owen kneels and runs his hand over it.
+
+"I laid these myself. After. I nailed them so tight you'd need a pry bar."
+
+He doesn't need a pry bar. He hooks his fingers into the seam and the whole section lifts like a lid. Every nail has been pulled.
+
+Underneath is iron. A square hatch, black with age, set in a collar of granite, with a heavy hinged hasp. Through the hasp hangs a padlock.
+
+Brass. Bright. The shackle shines.
+
+"That's not mine," Owen says.
+
+I think of an empty hook. CISTERN. A key in an envelope in a missing man's boat.
+
+Owen fetches bolt cutters from the shed. The shackle snaps with a sound like a bone.
+
+Together, we lift the hatch.
+
+* * *
+
+Cold air rises out of the dark. Wet stone. Rust. And under it, something stale and sweet that closes my throat.
+
+Owen shines the flashlight down.
+
+A square shaft lined with fitted granite, glistening with damp. Iron rungs set into one wall. Eight feet below, the beam hits water. Black and perfectly still, so clear I can see silt on the bottom, a few feet under the surface. In the far corner, an old iron pipe comes through the stone from above, the downspout from the roof, still connected.
+
+Rainwater. Fresh water.
+
+*No salt in her.*
+
+"Owen," I say. "The lid."
+
+He turns the light onto the underside of the hatch.
+
+Old red paint, flaking. And in the paint, near the edge, marks. Short, ragged gouges in clusters of four, scraped through the paint to bare iron. Dozens of them.
+
+Fingernails.
+
+Owen makes a sound I've never heard a person make. He goes down on his knees at the edge of the shaft.
+
+I take the flashlight from him, because one of us has to, and I look.
+
+There's a narrow stone ledge just above the waterline. Something small glints on it. Silver.
+
+I climb down three rungs, boots slipping on wet iron, the cold rising off the water into my bones. I reach out and pick it up.
+
+A hair clip. Silver, shaped like a cresting wave, its spring snapped.
+
+When I climb back up and open my hand, Owen stops breathing.
+
+"I gave her that. Our first anniversary. She wore it every day."
+
+He takes it from my palm and folds his hand around it and holds it against his chest. His shoulders shake, silently, for a long time.
+
+I kneel beside him with my hand on his back and look down into the still, black water where Marin Calder died.
+
+Not the sea. Never the sea.
+
+* * *
+
+That afternoon, I call the Maine State Police.
+
+It takes three transfers to reach Major Crimes. Detective Sergeant Rosa Kim has a flat, tired voice and asks me to spell everything twice.
+
+I tell her. A camera. A log. A deleted file. A missing harbor master. A sealed cistern with fingernail marks under the lid. A doctor who said, drunk, that there was no salt in the lungs.
+
+I leave out the insurance. Owen wants to tell that part himself.
+
+When I finish, there's a long pause.
+
+"Mrs. Strand, do you know how many calls I get from people who just moved into a house where somebody died?"
+
+"Does that number include missing harbor masters?"
+
+A shorter pause.
+
+"No," she says. "It doesn't." A pen scratches. "I want your husband in my office in Machias. Sunday, three p.m. Formal statement. Then I'll decide if I can get a judge interested in an exhumation. Until then, you don't touch that cistern, and you don't confront anyone. Understood?"
+
+"Understood."
+
+Sunday. November ninth.
+
+I don't tell her what day that is. I think she already knows.
+
+* * *
+
+The days between are the longest of my life.
+
+The Coast Guard suspends the search for Tobias on Friday. Nobody in town says his name. Ada stops coming. Nessa texts twice, all exclamation points, with a photo of her gallery's new window display. I send back a heart.
+
+Owen and I sleep in the small guest room on the second floor, the one with no glass wall. We lie awake holding hands like teenagers, telling each other true things in the dark for the first time.
+
+His mother's name. My father's drinking. The real reason he became an architect. "Houses," he says, "are the only things that stay where you put them."
+
+On Saturday night he says, "When this is over, I don't know what we are."
+
+"Neither do I."
+
+"I'd like to find out." His thumb moves across my knuckles. "If you would."
+
+I don't answer. I hold on.
+
+* * *
+
+On Sunday at one, Owen crosses the bar for Machias. The tide will close behind him. He won't be able to drive back until the night tide, a little before midnight.
+
+"Lock the doors," he says. "Don't go out there. I mean it."
+
+This time, I hear what's under *I mean it.* Not a warning. A plea.
+
+At four o'clock, alone, I go out to the studio and set my trap.
+
+I've read the Halvard manual twice this week. The bracket swivels, so the camera can face the window or the room. It records sound through a pinhole microphone beside the lens. And the account owner can invite other users, who see everything, live.
+
+I unscrew the bracket and turn the camera around, away from the glass, to face the inside of the studio. The easel. The paint table. The square of floor by the back wall.
+
+On Marin's laptop, I invite two new users. *Det. Sgt. R. Kim, Maine State Police.* And *Owen Strand.*
+
+Then I cut a small square of black electrical tape and press it over the status light, so that no one standing in this room can see it change color.
+
+At 4:41, I change the password.
+
+*Password updated. All other devices have been signed out.*
+
+Somewhere, a phone that has watched our bed every night for three years just went dark.
+
+* * *
+
+At 4:52, my phone rings.
+
+Nessa.
+
+"Thea." She sounds breathless. Frightened. Close to tears. "Is Owen there?"
+
+"He's on the mainland."
+
+"Good. Listen. I found Marin's phone."
+
+My whole body goes cold.
+
+"It was in Walt's truck. Under the seat, wrapped in a rag. I wasn't snooping, I was... it doesn't matter. I have it. And Thea, there are things on it. About Owen." Her voice cracks. "I think he's been helping Walt this whole time. I think they did it together."
+
+"Nessa—"
+
+"I can't take it to the police. Walt *is* the police. Meet me at the guest house tonight. I'll come by boat. Ten-thirty." A ragged breath. "Please don't tell Owen. I couldn't bear it if he..."
+
+"I'll be there," I say.
+
+The line goes dead.
+
+I stand in the cold studio with the phone in my hand. Something in that call has snagged in me like a burr in wool, and I can't find it. I go back over every word the way I'd go back over a tape.
+
+Then I look at the laptop, still open on the paint table.
+
+*Password updated. 4:41 p.m.*
+
+Three years, and no one finds Marin's phone.
+
+Eleven minutes after it goes dark, Nessa does.
+
+## Chapter 13: The Guest House Key
+
+*GUEST HOUSE · CAM 01 · RECORDING · 11-09 · 22:41*
+
+I text Owen at 5:03.
+
+*Nessa is coming to the guest house at 10:30. Says she found Marin's phone in Walt's truck. She found it 11 minutes after I changed the password. Camera faces the room now. You and Kim have access. Watch.*
+
+He calls before I can set the phone down.
+
+"No." His voice is raw. "Thea, no. You don't go out there."
+
+"She's coming whether I'm there or not. If I'm not, she leaves, and that phone goes into the sea, and Tobias stays wherever she put him."
+
+"We don't know it's her."
+
+"Then she'll show me a phone, and I'll owe her an apology."
+
+A scuffle on the line. A new voice, flat and hard. "Mrs. Strand, this is Sergeant Kim. I am telling you not to meet this woman."
+
+"Then send someone."
+
+Silence.
+
+"The nearest officer to your island," Kim says slowly, "is Walt Brennan. I can get a Marine Patrol boat out of Jonesport. In this sea, that's two hours."
+
+"Then I'll keep her talking for two hours."
+
+Owen again, close to the phone. "The bar opens at 11:50. I'll be across at 11:50. Thea. Keep her talking."
+
+"That's the one thing I know how to do," I say.
+
+* * *
+
+By ten, it's raining. Not a storm. A steady, heavy autumn rain, drumming on the studio skylight and gurgling down the iron pipe into the cistern beneath the floor.
+
+I've put the boards back over the hatch and the rug back over the boards. I've turned on the lamp by the paint table. I sit on Marin's stool with my hands in my lap and her canvases leaning against every wall, a dozen gray seas, a dozen black rocks, a woman's face in a window.
+
+In my coat pocket are the kitchen shears. I don't think I could use them. I bring them anyway.
+
+At 10:41, the door opens.
+
+The same minute. Three years to the minute. I know it before I check my phone.
+
+* * *
+
+Nessa comes in shaking rain off a navy slicker, her blunt dark hair plastered to her jaw. She shuts the door and leans on it and looks at me, and her eyes fill.
+
+"You came," she says. "Oh, thank God."
+
+She crosses the room and hugs me. I let her. She smells of diesel and rain and that expensive scent underneath.
+
+"Show me," I say.
+
+She pulls it out of her slicker. An iPhone in a zip-top bag, its case worn at the corners. She wakes it, and the lock screen lights her face from below: Marin and Owen on a sailboat, laughing into the wind.
+
+"Her passcode was our mother's birthday. She used it for everything." Nessa types four digits. "Look. Look at what he sent her."
+
+She holds it out. A text thread. *Owen.* The fall Marin died.
+
+*You need to stop this. Go to bed.*
+
+*Nobody is in the house, M. Check the locks.*
+
+*I can't do this every night.*
+
+I know these messages. Owen told me himself, in the kitchen, with the rice burning. *I'd tell her to check the locks and go back to sleep.*
+
+"He was gaslighting her," Nessa says. "Making her think she was crazy. And that night he lied to everyone about where he was. Walt covered for him. Thea, you have to take this to the state police. Tomorrow. Tell them what you know. Tell them Owen lied."
+
+"Why me? Why not you?"
+
+"Because they'll believe you." She takes both my hands. Hers are ice. "You don't have a reason to lie. You're nobody here. And you came all this way because of one text message. Don't you want to finish it?"
+
+The rain drums on the skylight.
+
+I look at her hands holding mine. Silver rings on every finger.
+
+"Nessa," I say. "I never told you about a text message."
+
+* * *
+
+She doesn't let go right away. That's what I'll remember.
+
+For one long moment she keeps holding my hands, and her face stays exactly the same, warm and wet-eyed and pleading. Then, like someone flipping a switch, the brightness goes out of it.
+
+"No," she says softly. "You didn't."
+
+She lets go and steps back.
+
+"*This is Thea,*" she says. "*I'm the one you were talking to. Please just tell me you're safe.*" She smiles. "I've read it a thousand times. Her phone was in my pocket when it buzzed. Twenty past midnight. I almost answered."
+
+My mouth is dry. Keep her talking.
+
+"How did you know it was me? When Owen brought me home?"
+
+"Owen called me in the spring. He sounded happy, for the first time in years. He said he'd met someone. A Thea, who transcribed depositions in Boston." Nessa tilts her head. "I knew before he finished the sentence. I've been waiting for you a long time."
+
+"The key on my windowsill."
+
+"My boat, the first night. You sleep with your mouth open."
+
+"The quilt. The coat. The picture of me asleep."
+
+"Scared women make better witnesses." She says it the way you'd say the tide comes in. "You were supposed to find a camera Marin set up to catch her husband. A log that proved she was afraid. A man who lied about where he was. You were supposed to be terrified of him, and walk into the state police, and tell them so."
+
+"You tore the page out of her log."
+
+"It had my name on it. Twice." She sounds almost apologetic. "She wrote it the afternoon she died. *It's N. It's been N. all along. The Harborview account is hers.*"
+
+"What is Harborview?"
+
+"A company with my name on it, in Delaware. Where the trust's money has been going for six years." She shrugs. "Two point three million. The trust paid for everything and nobody checked. Then Marin started checking. She sat in that sad little library with a calculator and added it all up."
+
+Keep her talking.
+
+"So you paid Tobias."
+
+"Tobias needed money. Everyone in this town needs money. I typed some notes, left some cash. Open some doors, move some paint. A woman who sees things that aren't there can drown herself, and no one is surprised."
+
+"And that night."
+
+Nessa looks at the floor by the back wall, at the rag rug, and I watch something move in her face, something that might once have been grief.
+
+"I came across at 10:41. She was in here, on her phone, typing to you." Her voice stays even. "She told me she knew. She said she was telling Owen when he got home. She was so *calm.*"
+
+"The ice," I say.
+
+Nessa's eyebrows lift. "June. God, that woman." She almost laughs. "Six bags. I'd opened the hatch that afternoon and poured them in. Cold water stops a heart in a minute or two, and it makes a time of death useless. I didn't think anyone would ever look at her lungs."
+
+"She scratched the lid."
+
+"I sat on it." Very quietly. "Until she stopped."
+
+The rain roars on the skylight. Beneath the floor, the downpipe gurgles, filling the dark.
+
+"Then I typed a note on Owen's printer. Took her to Gannet Rocks in my boat. Paired her shoes, because Marin never could. Deleted the camera files at four in the morning." She spreads her hands. "And then the most beautiful thing happened, Thea. I didn't have to lie. Walt came up with the accident all by himself. The whole town lined up to help."
+
+"And Tobias?"
+
+"Tobias went for a swim."
+
+* * *
+
+She walks to the back wall, crouches, and folds back the rug. Lifts the boards in one practiced piece, the way Owen did. She sees the cut lock and clicks her tongue.
+
+"You cut my padlock." She reaches into her slicker and takes out another, brass and bright, and the key with the manila tag. CISTERN. "I always carry a spare."
+
+She swings the hatch open. Cold air breathes up out of the black. I can hear water running in from the pipe, loud now, steady.
+
+"Here's what I don't understand," I say. My voice shakes. I let it. "Why now? Why bring me here at all?"
+
+"Because she left Wrackline to Owen. And after Owen, to his wife." She stands, brushing off her knees. "But in Maine, if a man kills his wife, he can't inherit a thing from her. The slayer statute. Convict Owen, and Wrackline comes home to the Calders. To me. You were going to be my witness."
+
+"I won't. He didn't do it."
+
+"I know. I watched you two in that bed for two weeks. I know exactly what you won't do." She picks something up from beside the door, where she must have leaned it coming in. A long wooden pole with a steel hook at the end. A boat gaff. "So here's the new story. The second Mrs. Strand, obsessed with the first, broke into her studio on the anniversary of her death. She fell. Grief does strange things."
+
+"Owen—"
+
+"Will be ruined. Two dead wives in one house. Walt won't lie for him twice." She raises the gaff. "Nobody will need a slayer statute after that."
+
+I go for the door.
+
+The gaff handle catches me across the knee. White pain. My leg folds. I hit the floor hard and twist, scrabbling, and her boot finds my shoulder and pushes, almost gently.
+
+The edge of the hatch is under my hand, and then it isn't.
+
+I fall.
+
+* * *
+
+The cold is a fist.
+
+It closes over my head, black and absolute, driving the air out of my chest in a burst of bubbles. My shoulder strikes stone. I kick, and kick, and break the surface gasping, chest-deep, my feet sliding on silt.
+
+Above me, a square of lamplight. Nessa's face, looking down.
+
+"Nessa—"
+
+The hatch swings shut.
+
+Total dark. The iron booms against the granite collar. A scrape of the hasp. The small, final click of a brass padlock.
+
+Water pours from the pipe somewhere behind me, roaring in the dark, rising around my ribs.
+
+Her voice comes through the boards above, muffled and calm.
+
+"Second wife. Same house. The town won't lie for him twice." A pause. "And this time, Thea, it really won't be the sea."
