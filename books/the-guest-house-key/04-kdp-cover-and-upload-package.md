@@ -44,9 +44,9 @@ Paste one per box in KDP's 7 keyword fields:
 4. `hidden camera stalker thriller`
 5. `isolated island house small town secrets`
 6. `unreliable narrator suspense novel`
-7. `kindle unlimited thriller books for women`
+7. `dark marriage secrets twisty page turner`
 
-*(No author names, no subjective claims like "bestseller," and no words already in the title. Those waste space.)*
+*(No author names, no Amazon program names such as "Kindle Unlimited" or "KDP Select" (KDP prohibits them), no subjective claims like "bestseller," and no words already in the title. All seven are under the 50-character limit.)*
 
 ---
 

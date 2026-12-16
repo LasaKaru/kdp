@@ -41,7 +41,7 @@ On **"What would you like to create?"**, click **Create eBook** (Kindle eBook).
 | **Reading age** | Leave blank (an adult book) |
 | **Primary marketplace** | Amazon.com |
 | **Categories** | Choose **3**: (1) Mystery, Thriller & Suspense › Thrillers & Suspense › **Psychological Thrillers**; (2) … › Thrillers & Suspense › **Domestic Thrillers**; (3) … › Suspense › **Small Town** (or the closest coastal/small-town option offered) |
-| **Keywords** (7 boxes, one per box) | `psychological thriller with twist ending` · `domestic suspense new wife secrets` · `husband first wife drowned mystery` · `hidden camera stalker thriller` · `isolated island house small town secrets` · `unreliable narrator suspense novel` · `kindle unlimited thriller books for women` |
+| **Keywords** (7 boxes, one per box) | `psychological thriller with twist ending` · `domestic suspense new wife secrets` · `husband first wife drowned mystery` · `hidden camera stalker thriller` · `isolated island house small town secrets` · `unreliable narrator suspense novel` · `dark marriage secrets twisty page turner` |
 | **Pre-order** | ● **I am ready to release my book now** |
 
 **Description:**
