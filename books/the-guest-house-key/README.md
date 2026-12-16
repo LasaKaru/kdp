@@ -1,6 +1,6 @@
 # The Guest House Key: KDP Production Folder
 
-*A Psychological Thriller* by Imogen Vale · The Wrackline Files, Book 1
+*A Psychological Thriller* by L.K. Vale · Published by HELAO2 (PVT) LTD · The Wrackline Files, Book 1
 
 | Step | File | Status |
 |---|---|---|
@@ -38,5 +38,7 @@ cd manuscript && pandoc the-guest-house-key-manuscript.md -t docx --lua-filter=k
 
 **Before you publish:**
 - Replace the ISBN placeholders on the copyright page.
-- Personalize the About the Author bio. It's written for the Imogen Vale pen name, so adjust it so it's true to you.
+- Check the About the Author bio. It says Vale lives in Sri Lanka and runs HELAO2 (PVT) LTD. Edit either line if that isn't right.
+- Copyright is in the pen name, with HELAO2 (PVT) LTD as the publisher. If the company owns the rights, change the line to `Copyright © 2026 HELAO2 (PVT) LTD`.
+- Upload `art/final/cover-FINAL-ebook.jpg` as the eBook cover. KDP requires JPG or TIFF.
 - Select **Yes** for AI-generated text and images in KDP's Content step (see `04-kdp-cover-and-upload-package.md`).

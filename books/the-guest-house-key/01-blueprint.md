@@ -3,7 +3,7 @@
 **Title:** *The Guest House Key*
 **Subtitle:** A Psychological Thriller
 **Series:** The Wrackline Files, Book 1 *(Book 2 teaser: *The Boathouse Light*)*
-**Pen name:** Imogen Vale
+**Pen name:** L.K. Vale *(initials of the author, gender-neutral; published by HELAO2 (PVT) LTD)*
 **Format:** Kindle eBook (KU enrolled) + Paperback
 **Trim size:** 5.5 x 8.5 in (fiction standard), cream paper, matte cover
 **Target length:** 15 chapters × 1,800–2,200 words ≈ 30,000–33,000 words (a fast, single-sitting KU read). To make it a full-length 70k+ novel later, each chapter splits into two at its midpoint hook. The outline was built so those splits land on mini-cliffhangers.

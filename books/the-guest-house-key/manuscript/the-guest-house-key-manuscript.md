@@ -2,15 +2,17 @@
 
 *A Psychological Thriller*
 
-**IMOGEN VALE**
+**L.K. VALE**
 
 *The Wrackline Files · Book One*
 
 ## Copyright
 
-Copyright © 2026 Imogen Vale
+Copyright © 2026 L.K. Vale
 
-All rights reserved. No part of this book may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, whether electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the author, except for brief quotations in a book review.
+Published by HELAO2 (PVT) LTD
+
+All rights reserved. No part of this book may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, whether electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the publisher, except for brief quotations in a book review.
 
 This is a work of fiction. Names, characters, businesses, places, events, and incidents are either the products of the author's imagination or used in a fictitious manner. Calder Harbor, Calder Ledge, and Wrackline House do not exist. Any resemblance to actual persons, living or dead, or to actual events is purely coincidental.
 
@@ -18,7 +20,7 @@ ISBN (Paperback): [Insert KDP ISBN]
 
 ISBN (eBook): [Insert ISBN or leave blank; Amazon assigns an ASIN]
 
-Cover design and interior ornaments by the author.
+Cover design and interior ornaments by HELAO2 (PVT) LTD.
 
 First Edition
 
@@ -3359,9 +3361,13 @@ Thank you for spending these nights at Wrackline House with Thea. If the ending 
 
 ## About the Author
 
-Imogen Vale writes psychological thrillers about the secrets people keep in beautiful houses. She grew up in a coastal town where everyone knew everyone's business, and nobody ever said any of it out loud. Before writing fiction she spent years listening to strangers for a living, which taught her that the truth is rarely in what people say. It's in what time they say it happened. She lives near the sea in New England, checks the tide table every morning, and has never once gone into a locked guest house.
+L.K. Vale writes psychological thrillers about the secrets people keep behind good manners and locked doors.
 
-*The Guest House Key* is her first novel. *The Wrackline Files* continue in *The Boathouse Light*.
+Vale lives in Sri Lanka, on an island where the monsoon arrives on schedule, the sea is never far away, and the most interesting part of any family story is the part nobody tells you directly. Wrackline House is an ocean and a hemisphere away from home. The silences inside it are not.
+
+When not writing, Vale runs HELAO2 (PVT) LTD, the small independent press that publishes these books, and reads far too many thrillers after midnight with the door locked.
+
+*The Guest House Key* is Vale's first novel. *The Wrackline Files* continue in *The Boathouse Light*. Follow L.K. Vale on Amazon to hear the moment it arrives.
 
 ## Sneak Peek: *The Boathouse Light*
 
@@ -3369,39 +3375,31 @@ Imogen Vale writes psychological thrillers about the secrets people keep in beau
 
 *BOATHOUSE · CAM 02 · RECORDING · DAY 1*
 
-The Calder boathouse sits at the bottom of the north cliff, half on the rock and half on pilings, its doors facing the sea.
+I haven't been inside the boathouse since the morning they found Tobias there, zip-tied to a chair. Nobody has.
 
-I haven't been inside since the morning they found Tobias there, zip-tied to a chair. Nobody has. The state police took their photographs and their fingerprints and left a strip of yellow tape across the door, which the winter storms tore away and the spring tides carried off.
+Owen says he'll tear it down in the fall. I don't tell him about the key.
 
-Owen says he'll tear the whole thing down in the fall.
-
-I don't tell him about the key.
-
-I go down at low tide on a gray Tuesday in June, while he's on the mainland. The cliff path is overgrown with beach roses. The boathouse door is swollen with damp, and the lock is old and green with salt.
+I go down at low tide on a gray Tuesday in June, while he's on the mainland. The cliff path is choked with beach roses. The lock is green with salt.
 
 The key turns like it's been waiting.
 
-Inside, it smells of tar and rope and cold seawater. Light comes in through the gaps in the boards in long, dusty blades. Oars on the walls. A rowboat upside down on sawhorses. The chair, still there, in the back room, with the cut ends of the zip ties on the floor.
+Inside: tar, rope, cold seawater. Light through the boards in long, dusty blades. The chair is still in the back room, the cut zip ties still on the floor.
 
-And on the workbench under the window, something that wasn't there in November.
+And on the workbench, something that wasn't there in November.
 
 A camping lantern. A sleeping bag, rolled tight. A tin mug.
 
-I touch the mug.
+I touch the mug. It's warm.
 
-It's warm.
+Someone was here this morning. Someone who knew exactly when my husband would leave the island, and exactly when the tide would let me cross.
 
-Someone was here this morning. Someone with a key to a building that's been empty for seven months. Someone who knew exactly when my husband would leave the island, and exactly when the tide would let me cross.
+Under the mug is a folded sheet of paper, crisp, still curled from the printer. I don't want to open it. I open it anyway.
 
-Under the mug is a folded sheet of paper.
+Grainy, gray-green, night vision. A glass wall, a bedroom behind it, a bed.
 
-I don't want to open it. I open it anyway.
+Two people asleep. Me. And Owen.
 
-It's a printout. Grainy, gray-green, night vision. A wide shot of a glass wall, and a bedroom behind it, and a bed.
-
-Two people asleep in it. Me. And Owen.
-
-In the bottom corner, in small white digits: *CAM 02 · 03:02:17.*
+In the corner, in small white digits: *CAM 02 · 03:02:17.*
 
 Last night.
 
@@ -3409,4 +3407,4 @@ We took down the camera in the guest house. I unplugged it myself.
 
 Nobody ever said there was only one.
 
-*The Boathouse Light, coming soon from Imogen Vale.*
+*The Boathouse Light, coming soon from L.K. Vale.*

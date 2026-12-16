@@ -2,15 +2,17 @@
 
 *A Psychological Thriller*
 
-**IMOGEN VALE**
+**L.K. VALE**
 
 *The Wrackline Files · Book One*
 
 ## Copyright
 
-Copyright © 2026 Imogen Vale
+Copyright © 2026 L.K. Vale
 
-All rights reserved. No part of this book may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, whether electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the author, except for brief quotations in a book review.
+Published by HELAO2 (PVT) LTD
+
+All rights reserved. No part of this book may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, whether electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the publisher, except for brief quotations in a book review.
 
 This is a work of fiction. Names, characters, businesses, places, events, and incidents are either the products of the author's imagination or used in a fictitious manner. Calder Harbor, Calder Ledge, and Wrackline House do not exist. Any resemblance to actual persons, living or dead, or to actual events is purely coincidental.
 
@@ -18,7 +20,7 @@ ISBN (Paperback): [Insert KDP ISBN]
 
 ISBN (eBook): [Insert ISBN or leave blank; Amazon assigns an ASIN]
 
-Cover design and interior ornaments by the author.
+Cover design and interior ornaments by HELAO2 (PVT) LTD.
 
 First Edition
 

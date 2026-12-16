@@ -4,6 +4,7 @@
 
 | File | Use |
 |---|---|
+| `cover-FINAL-ebook.jpg` | **✅ Selected cover. Upload this file.** Concept B as a 1600x2560 JPG (KDP eBook covers must be JPG or TIFF), credited to L.K. Vale. |
 | `cover-B-keyhole-lens-ebook.png` | **Recommended eBook cover.** It reads best at thumbnail size: one bold image, and a title you can read at 90px wide. |
 | `cover-A-waterline-ebook.png` | Alternate eBook cover (moodier and more cinematic). Good for A/B testing ads. |
 | `cover-B-keyhole-lens-art-textfree.png` | Text-free art for **KDP Cover Creator** (paperback). It leaves clean space at the top and bottom for Cover Creator's fonts. |
@@ -75,7 +76,9 @@ A slow-burn domestic thriller with an isolated estate, a small town full of liar
 - **Title:** The Guest House Key
 - **Subtitle:** A Psychological Thriller
 - **Series:** The Wrackline Files, Book 1
-- **Author:** Imogen Vale
+- **Author (Primary Author or Contributor):** L.K. Vale
+- **Publisher / Imprint:** HELAO2 (PVT) LTD (paperback: enter it in the Imprint field if you use your own ISBN; with a free KDP ISBN, Amazon lists the publisher as "Independently published")
+- **Final cover:** Concept B, "The Keyhole Is a Lens", uploaded as `art/final/cover-FINAL-ebook.jpg`
 - **Categories:** see `01-blueprint.md`
 - **Age/Grade:** Adult (18+)
 - **KDP Select (Kindle Unlimited):** Enroll
