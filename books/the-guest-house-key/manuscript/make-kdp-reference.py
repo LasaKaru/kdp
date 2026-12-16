@@ -67,6 +67,16 @@ fmt(para_style('Dedication'), size=13, italic=True, align=C, before=8, after=8, 
 fmt(para_style('Contents Entry'), size=12, align=C, after=6, indent=Inches(0))
 fmt(para_style('Scene Break'), size=12, align=C, before=12, after=12, indent=Inches(0))
 
+# Word's built-in "toc 1" style for the Table of Contents entries (centered, no indent).
+if find('toc 1') is None:
+    from docx.oxml import parse_xml
+    d.styles.element.append(parse_xml(
+        '<w:style xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" '
+        'w:type="paragraph" w:styleId="TOC1"><w:name w:val="toc 1"/><w:basedOn w:val="Normal"/>'
+        '<w:next w:val="Normal"/><w:uiPriority w:val="39"/><w:unhideWhenUsed/>'
+        '<w:pPr><w:spacing w:before="0" w:after="120"/><w:jc w:val="center"/></w:pPr>'
+        '<w:rPr><w:rFonts w:ascii="Georgia" w:hAnsi="Georgia"/><w:sz w:val="24"/></w:rPr></w:style>'))
+
 # Kindle reflows text: no headers, footers or page numbers anywhere.
 for sec in d.sections:
     for hf in (sec.header, sec.footer, sec.first_page_header, sec.first_page_footer,

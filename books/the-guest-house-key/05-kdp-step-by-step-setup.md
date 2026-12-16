@@ -115,13 +115,13 @@ Click **Publish Your Kindle eBook**. Amazon reviews it, usually within 72 hours,
 | **Real page breaks, not repeated Enters** | ✅ 22 true page breaks, the same break Word's **Ctrl+Enter** makes: one before the copyright, dedication, content note, contents, each chapter, and each back-matter section. No blank-line padding anywhere. |
 | **No page numbers, headers, or footers** | ✅ The file has no header or footer parts and no page-number fields. Kindle reflows the text to the reader's font size. |
 | **Front and back matter** | ✅ Title page (*The Guest House Key* / A Psychological Thriller / **L.K. VALE** / The Wrackline Files · Book One) → copyright page (**© 2026 HELAO2 (PVT) LTD. All rights reserved.**, *Published by HELAO2 (PVT) LTD*) → dedication → content note → clickable **Contents** → 15 chapters → A Note from the Author → **About the Author** (L.K. Vale bio) → Book 2 sneak peek. |
-| **Clickable Contents page** | ✅ All 18 entries are live links to their chapters, and none are broken. |
+| **Table of Contents (fixes KDP's "Missing Table of Contents" warning)** | ✅ A real Word **Table of Contents field**, the same thing References → Table of Contents → *Use hyperlinks, no page numbers* makes. It sits inside Word's Table of Contents content control and has a bookmark named `toc`, the two markers KDP's checker looks for. All 18 entries link to their Heading 1, and none are broken. If Word asks to *update the table*, click **Update entire table**. Don't delete it and retype it by hand. |
 | **No ISBN placeholders** | ✅ They're removed from the eBook. They stay in the Markdown source for a future paperback. |
 | **Scene breaks** | ✅ Centered `* * *`, so Kindle doesn't collapse them. |
 | **Document properties** | Title *The Guest House Key*, author *L.K. Vale* |
 
 **If you edit the file in Word before uploading:**
-- Keep chapter titles in **Heading 1** (Home tab → Styles → Heading 1).
+- Keep chapter titles in **Heading 1** (Home tab → Styles → Heading 1). If you add or rename a chapter, right-click the Contents list → **Update Field → Update entire table**.
 - Start a new chapter with **Ctrl+Enter**, never by pressing Enter repeatedly.
 - Don't add page numbers, headers, footers, text boxes, or tab-indents. Indents come from the paragraph style.
 - Save as **.docx** (Word Document), not .doc or PDF.
