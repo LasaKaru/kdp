@@ -28,6 +28,8 @@
 
 **Manuscript complete:** about 26,900 words (15 chapters plus front and back matter). That's roughly 120–130 pages at 5.5 x 8.5 in.
 
+**Upload to KDP (recommended):** Upload [`manuscript/the-guest-house-key-KDP-ebook.docx`](manuscript/the-guest-house-key-KDP-ebook.docx) directly as the eBook manuscript. It uses Heading 1 chapters, real page breaks, no headers, footers or page numbers, and a clickable Contents page. Rebuild it with `manuscript/build-kdp-ebook.sh`. Every KDP screen and field is covered in [`05-kdp-step-by-step-setup.md`](05-kdp-step-by-step-setup.md).
+
 **Kindle Create import:** Open [`manuscript/the-guest-house-key-kindle-create.docx`](manuscript/the-guest-house-key-kindle-create.docx) in Kindle Create. It's generated from the combined Markdown with a page break before every chapter, centered scene breaks, and `Heading 2` chapter titles that Kindle Create detects automatically.
 
 To regenerate it after edits:
