@@ -8,11 +8,11 @@
 
 ## Copyright
 
-Copyright © 2026 L.K. Vale
+© 2026 HELAO2 (PVT) LTD. All rights reserved.
 
 Published by HELAO2 (PVT) LTD
 
-All rights reserved. No part of this book may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, whether electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the publisher, except for brief quotations in a book review.
+No part of this book may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, whether electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the publisher, except for brief quotations in a book review.
 
 This is a work of fiction. Names, characters, businesses, places, events, and incidents are either the products of the author's imagination or used in a fictitious manner. Calder Harbor, Calder Ledge, and Wrackline House do not exist. Any resemblance to actual persons, living or dead, or to actual events is purely coincidental.
 
@@ -3361,11 +3361,7 @@ Thank you for spending these nights at Wrackline House with Thea. If the ending 
 
 ## About the Author
 
-L.K. Vale writes psychological thrillers about the secrets people keep behind good manners and locked doors.
-
-Vale lives in Sri Lanka, on an island where the monsoon arrives on schedule, the sea is never far away, and the most interesting part of any family story is the part nobody tells you directly. Wrackline House is an ocean and a hemisphere away from home. The silences inside it are not.
-
-When not writing, Vale runs HELAO2 (PVT) LTD, the small independent press that publishes these books, and reads far too many thrillers after midnight with the door locked.
+L.K. Vale writes fast-paced psychological thrillers filled with domestic secrets, unreliable narrators, and late-night twists. When not plotting the next cliffhanger, Vale enjoys black coffee, coastal walks, and classic suspense films.
 
 *The Guest House Key* is Vale's first novel. *The Wrackline Files* continue in *The Boathouse Light*. Follow L.K. Vale on Amazon to hear the moment it arrives.
 

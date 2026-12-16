@@ -76,7 +76,8 @@ A slow-burn domestic thriller with an isolated estate, a small town full of liar
 - **Title:** The Guest House Key
 - **Subtitle:** A Psychological Thriller
 - **Series:** The Wrackline Files, Book 1
-- **Author (Primary Author or Contributor):** L.K. Vale
+- **Author (Primary Author or Contributor):** first name `L.K.`, last name `Vale`, so it displays as **L.K. Vale**. Keep the periods and the space before Vale so it matches the cover and title page exactly.
+- **Copyright holder:** HELAO2 (PVT) LTD (copyright page: `© 2026 HELAO2 (PVT) LTD. All rights reserved.`). In KDP's rights step, choose "I own the copyright and I hold the necessary publishing rights."
 - **Publisher / Imprint:** HELAO2 (PVT) LTD (paperback: enter it in the Imprint field if you use your own ISBN; with a free KDP ISBN, Amazon lists the publisher as "Independently published")
 - **Final cover:** Concept B, "The Keyhole Is a Lens", uploaded as `art/final/cover-FINAL-ebook.jpg`
 - **Categories:** see `01-blueprint.md`

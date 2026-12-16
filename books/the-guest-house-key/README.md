@@ -38,7 +38,7 @@ cd manuscript && pandoc the-guest-house-key-manuscript.md -t docx --lua-filter=k
 
 **Before you publish:**
 - Replace the ISBN placeholders on the copyright page.
-- Check the About the Author bio. It says Vale lives in Sri Lanka and runs HELAO2 (PVT) LTD. Edit either line if that isn't right.
-- Copyright is in the pen name, with HELAO2 (PVT) LTD as the publisher. If the company owns the rights, change the line to `Copyright © 2026 HELAO2 (PVT) LTD`.
+- The author name is **L.K. Vale** everywhere: cover, title page, and KDP. Enter it in KDP's Author field exactly as `L.K. Vale` (first name `L.K.`, last name `Vale`) so it matches the cover.
+- The copyright belongs to the company: `© 2026 HELAO2 (PVT) LTD. All rights reserved.` HELAO2 (PVT) LTD is also the publisher. The bio doesn't name a location.
 - Upload `art/final/cover-FINAL-ebook.jpg` as the eBook cover. KDP requires JPG or TIFF.
 - Select **Yes** for AI-generated text and images in KDP's Content step (see `04-kdp-cover-and-upload-package.md`).
