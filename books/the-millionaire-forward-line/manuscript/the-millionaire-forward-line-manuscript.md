@@ -10,7 +10,7 @@
 
 Published by HELAO2 (PVT) LTD
 
-No part of this book may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, whether electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the publisher, except for brief quotations in a book review.
+No part of this book may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, whether electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the copyright holder, except for brief quotations in a book review.
 
 This book is for general educational purposes only. It is not financial, investment, tax, accounting, or legal advice, and it does not create an adviser relationship of any kind. Laws, tax rules, retirement accounts, and business regulations differ from country to country and change over time. Before you make significant financial, tax, or legal decisions, speak with a qualified professional who knows your situation and your local rules.
 

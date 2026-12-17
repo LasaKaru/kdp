@@ -1,8 +1,12 @@
 #!/usr/bin/env bash
 # Builds the 6 x 9 in paperback interior PDF from the Markdown manuscript.
-# Usage:  print/build-print.sh                      (no ISBN line on the copyright page)
-#         ISBN=979-8-XXXXXXXXX print/build-print.sh  (prints "ISBN: ..." on the copyright page)
+# Usage:  print/build-print.sh
+# Defaults are this edition's KDP-assigned ISBN and imprint. Override either for a new edition:
+#         ISBN=979-8-XXXXXXXXX IMPRINT='Your Imprint' print/build-print.sh
+#         ISBN= print/build-print.sh   (no ISBN line at all)
 set -euo pipefail
+export ISBN="${ISBN-9798153539232}"
+export IMPRINT="${IMPRINT-Independently published}"
 cd "$(dirname "$0")"
 M=../manuscript
 { cat $M/00-front-matter.md; for f in $M/chapter-*.md $M/99-back-matter.md; do echo; cat "$f"; done; } > $M/the-millionaire-forward-line-manuscript.md

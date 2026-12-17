@@ -163,7 +163,7 @@ Click **Save and Continue**.
 
 | Field | What to choose |
 |---|---|
-| **Print ISBN** | Click **Get a free KDP ISBN**, then **Assign ISBN**. Write the number down. Free KDP ISBNs only work on KDP, and Amazon lists the publisher as *Independently published*. To show **HELAO2 (PVT) LTD** as the publisher instead, buy or request an ISBN from your national ISBN agency (if the company is registered in Sri Lanka, that's the National Library and Documentation Services Board), choose *Use my own ISBN*, and type `HELAO2 (PVT) LTD` in the Imprint field. **The ISBN can't be changed once the book is published.** |
+| **Print ISBN** | ✅ Done: free KDP ISBN **9798153539232**, imprint **Independently published**. The ISBN can't be changed once the book is published. |
 | Publication date | Leave blank. |
 | Ink and paper type | **Black & white interior with white paper.** (The cover is sized for white paper. If you pick cream, rebuild the cover first; see the end of this section.) |
 | Trim size | **6 x 9 in** (15.24 x 22.86 cm). |
@@ -171,13 +171,7 @@ Click **Save and Continue**.
 | Paperback cover finish | **Glossy** suits the dark navy cover best: matte looks elegant, but it shows scuffs and fingerprints on dark colours. Either is fine. |
 | Reading direction | Left to right. |
 
-**Before uploading the manuscript, put the ISBN on the copyright page.** From the book folder (`books/the-millionaire-forward-line`), run this with your real ISBN:
-
-```bash
-ISBN=979-8-XXXXXXXXX print/build-print.sh
-```
-
-This adds `ISBN: 979-8-...` to the copyright page and rewrites the interior PDF. The page count stays at 164, so the cover doesn't change.
+**The ISBN is already in the interior.** The copyright page reads `ISBN: 9798153539232` and `Independently published`, matching what KDP has on record. The title page has no publisher line, and the back cover names HELAO2 (PVT) LTD only as copyright holder. The build uses this ISBN and imprint by default, so later rebuilds keep them.
 
 | Field | What to do |
 |---|---|
@@ -206,10 +200,10 @@ Click **Publish Your Paperback Book.** Review takes up to 72 hours. The eBook an
 The interior and cover are generated from the Markdown, so edits stay consistent:
 
 1. Edit the chapter files in `manuscript/`.
-2. Rebuild the interior (with your ISBN):
+2. Rebuild the interior from the book folder. The ISBN and imprint are built in:
 
    ```bash
-   ISBN=979-8-XXXXXXXXX print/build-print.sh
+   print/build-print.sh
    ```
 
    It prints the new page count and saves it in `print/page-count.txt`. KDP needs an even count; the build adds a blank last page when needed.

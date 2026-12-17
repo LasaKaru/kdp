@@ -40,10 +40,10 @@ To re-render the covers after changing the title, subtitle or author name in `ar
 cd art/src && node render.js
 ```
 
-To rebuild the paperback interior (add your ISBN once KDP assigns it), then the wrap cover sized to the new page count:
+To rebuild the paperback interior (ISBN 9798153539232 and the "Independently published" imprint are built in), then the wrap cover sized to the new page count:
 
 ```bash
-ISBN=979-8-XXXXXXXXX print/build-print.sh
+print/build-print.sh
 ```
 
 ```bash
@@ -51,7 +51,7 @@ cd art/src && node render-wrap.js white
 ```
 
 **Before you publish:**
-- ISBNs: not needed for the eBook (the build drops those lines). For the paperback, assign the ISBN in KDP first, then rebuild the interior with `ISBN=... print/build-print.sh` so it prints on the copyright page. The page count stays at 164, so the cover doesn't change.
+- ISBNs: none for the eBook (the build drops those lines). Paperback: free KDP ISBN **9798153539232**, imprint **Independently published**, already printed on the copyright page.
 - The author name is **Lasantha Karunarathne** on the title page and in the bio. Enter it in KDP's Author field exactly that way (first name `Lasantha`, last name `Karunarathne`) and use the same spelling on the cover.
 - Copyright and publisher: `© 2026 HELAO2 (PVT) LTD. All rights reserved.` / `Published by HELAO2 (PVT) LTD`.
 - Check **About the Author**: it says Lasantha is a founding engineer of a million-dollar company, and describes what being there from the early days taught. Edit anything that isn't accurate.

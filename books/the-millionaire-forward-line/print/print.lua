@@ -5,11 +5,15 @@
 --   * "Chapter 3: Price Like..." -> data-num="Chapter 3" + title "Price Like...", for the opener
 --   * Contents list -> links that the CSS turns into "title ..... page number"
 --   * ISBN lines: replaced with the ISBN from the ISBN environment variable, or dropped if unset
+--   * IMPRINT (environment): replaces the "Published by ..." line on the copyright page; with
+--     "Independently published" (a free KDP ISBN) the title page shows no publisher line
 --   * "[Optional: ...]" author-note lines are dropped
 --   * "- [ ]" checklists -> a div.checklist of paragraphs (the CSS draws the box)
 --   * tables lose pandoc's equal column widths so they size to their content
 
 local ISBN = os.getenv('ISBN')
+local IMPRINT = os.getenv('IMPRINT')
+if IMPRINT == '' then IMPRINT = nil end
 
 local function slug(text)
   return (text:lower():gsub('[^%w%s-]', ''):gsub('%s+', '-'))
@@ -67,8 +71,9 @@ function Pandoc(doc)
           b = pandoc.Para({ pandoc.Emph({ pandoc.Str(a), pandoc.LineBreak(), pandoc.Str(c) }) })
         end
         table.insert(title, pandoc.Div({ b }, pandoc.Attr('', { cls })))
-        if cls == 'author' then
-          table.insert(title, pandoc.Div({ pandoc.Para({ pandoc.Str('HELAO2 (PVT) LTD') }) },
+        local pub = IMPRINT or 'HELAO2 (PVT) LTD'
+        if cls == 'author' and pub ~= 'Independently published' then
+          table.insert(title, pandoc.Div({ pandoc.Para({ pandoc.Str(pub) }) },
             pandoc.Attr('', { 'publisher' })))
         end
       end
@@ -100,6 +105,9 @@ function Pandoc(doc)
       end
       table.insert(out, pandoc.Div(items, pandoc.Attr('', { 'toc-list' })))
       table.insert(out, pandoc.Div({}, pandoc.Attr('', { 'front-filler' })))
+
+    elseif section == 'Copyright' and IMPRINT and pandoc.utils.stringify(b):find('^Published by') then
+      table.insert(out, pandoc.Para({ pandoc.Str(IMPRINT) }))
 
     elseif section == 'Copyright' and pandoc.utils.stringify(b):find('^ISBN') then
       local text = pandoc.utils.stringify(b)

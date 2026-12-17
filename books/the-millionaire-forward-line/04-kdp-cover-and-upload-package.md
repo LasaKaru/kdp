@@ -87,7 +87,8 @@ You don't need a big idea or a lucky break. You need a line drawn forward from t
 - **Series:** None (standalone)
 - **Author (Primary Author or Contributor):** first name `Lasantha`, last name `Karunarathne`, so it displays as **Lasantha Karunarathne**, matching the cover and title page exactly.
 - **Copyright holder:** HELAO2 (PVT) LTD (copyright page: `© 2026 HELAO2 (PVT) LTD. All rights reserved.`). In KDP's rights step, choose "I own the copyright and I hold the necessary publishing rights."
-- **Publisher / Imprint:** HELAO2 (PVT) LTD (paperback: enter it in the Imprint field if you use your own ISBN; with a free KDP ISBN, Amazon lists the publisher as "Independently published")
+- **Paperback ISBN:** `9798153539232` (free KDP ISBN, assigned). It is printed on the copyright page; KDP prints the barcode on the back cover.
+- **Publisher / Imprint:** paperback **Independently published** (the imprint that comes with a free KDP ISBN). The paperback's copyright page says "Independently published", and the copyright holder stays HELAO2 (PVT) LTD on the copyright page and the back cover. The eBook has no ISBN and still says "Published by HELAO2 (PVT) LTD".
 - **Final cover:** Concept A, "Forward Line", uploaded as `art/final/cover-FINAL-ebook.jpg`
 - **Categories:** see `01-blueprint.md` (Small Business; Wealth Management or Budgeting & Money Management; Entrepreneurship)
 - **Reading age:** Leave blank (adult nonfiction)
