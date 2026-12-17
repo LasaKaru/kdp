@@ -74,7 +74,7 @@ The safer path is to build wealth outside the business *while* you run it, so th
 
 ### Where the money leaks sideways
 
-If a business earns money for years but the owner ends up with little, the money went somewhere. In my experience it usually leaks out in five places. Most owners have at least two of these leaks. Many have all five.
+If a business earns money for years but the owner ends up with little, the money went somewhere. It usually leaks out in five places. Most owners have at least two of these leaks. Many have all five.
 
 **1. Underpricing.** This is the biggest leak and the hardest one to see, because it doesn't show up as a cost. It shows up as money you never received. Owners copy competitors' prices, worry about losing customers, forget to include their own time, or set prices once and never raise them while costs creep up every year. A business can be busy every day and still be underpriced by 10 to 20 percent. We'll deal with this in Chapter 3.
 

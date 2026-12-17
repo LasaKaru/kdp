@@ -203,7 +203,7 @@ Then stop talking. Let them decide.
 
 If they leave, let them go politely. A customer who stays only because you're the cheapest will leave the moment someone else is cheaper. You've just learned that a little earlier than you otherwise would have.
 
-In my experience, the customers who complain most about price are rarely the ones who matter most to your profit. They're often the ones who ask for the most extra work, take longest to pay, and leave bad reviews over small things. Losing some of them is often a relief.
+The customers who complain most about price are rarely the ones who matter most to your profit. They're often the ones who ask for the most extra work, take longest to pay, and leave bad reviews over small things. Losing some of them is often a relief.
 
 ### Firing unprofitable products, services, and customers
 

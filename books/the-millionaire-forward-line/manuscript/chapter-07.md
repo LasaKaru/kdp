@@ -181,7 +181,7 @@ If one customer is already a large share of your business, you don't have to dro
 
 ### Growth that usually pays, and growth that often doesn't
 
-After years of watching small businesses grow, some patterns stand out.
+Across many small businesses, some patterns stand out.
 
 **Growth that usually pays:**
 

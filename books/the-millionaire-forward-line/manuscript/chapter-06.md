@@ -14,7 +14,7 @@ Ana spent the first week of her recovery answering her phone from a hospital bed
 
 The business survived. One client didn't. The factory gave notice at the end of the month, citing "reliability concerns." It was her second-largest contract.
 
-When Ana was well again, she said something that stayed with me. "I always thought I was the business's biggest strength. It turns out I was its biggest risk."
+When Ana was well again, she put it simply. "I always thought I was the business's biggest strength. It turns out I was its biggest risk."
 
 ### The owner bottleneck
 

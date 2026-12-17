@@ -15,8 +15,27 @@
 | 3. Chapter 6: Get the Business Out of Your Head | [`manuscript/chapter-06.md`](manuscript/chapter-06.md) | ✅ Done |
 | 3. Chapter 7: Grow Only What Pays You | [`manuscript/chapter-07.md`](manuscript/chapter-07.md) | ✅ Done |
 | 3. Chapter 8: Debt, Risk, and the Disasters You Can See Coming | [`manuscript/chapter-08.md`](manuscript/chapter-08.md) | ✅ Done |
-| 3. Chapters 9–10 | `manuscript/` | ⏳ Next: final batch |
-| 3. Back matter (review request, author bio, next steps) | `manuscript/99-back-matter.md` | ⏳ Final batch |
-| 4. Cover art and upload package | `04-kdp-cover-and-upload-package.md` | ⏳ |
+| 3. Chapter 9: Move Money Out of the Business and Into Real Wealth | [`manuscript/chapter-09.md`](manuscript/chapter-09.md) | ✅ Done |
+| 3. Chapter 10: The Long Game | [`manuscript/chapter-10.md`](manuscript/chapter-10.md) | ✅ Done |
+| 3. Back matter (review request, author bio, next steps) | [`manuscript/99-back-matter.md`](manuscript/99-back-matter.md) | ✅ Done (bio is a template) |
+| 4. Cover art and upload package | `04-kdp-cover-and-upload-package.md` | ⏳ Next |
 
-**Placeholders to fill before publishing:** `[AUTHOR NAME]` (title page), `[Copyright Holder]` and `[Publisher Name]` (copyright page), and both ISBN lines.
+**Manuscript complete:** about 40,500 words (introduction, 10 chapters, front and back matter), roughly 180 pages at 6 x 9 in. The whole book in one file: [`manuscript/the-millionaire-forward-line-manuscript.md`](manuscript/the-millionaire-forward-line-manuscript.md).
+
+To rebuild the combined file after editing any chapter:
+
+```bash
+cd manuscript && { cat 00-front-matter.md; for f in chapter-*.md 99-back-matter.md; do echo; cat "$f"; done; } > the-millionaire-forward-line-manuscript.md
+```
+
+**Placeholders to fill before publishing:**
+- `[AUTHOR NAME]` on the title page and in the bio.
+- `[Copyright Holder]` and `[Publisher Name]` on the copyright page.
+- Both ISBN lines.
+- The bracketed parts of **About the Author**. Only include experience that's true. The chapters don't claim any personal experience for the author, so the book stays accurate whoever's name goes on it.
+- The optional last line of **Next Steps** (a companion workbook or next book teaser), or delete it.
+
+**Editorial notes:**
+- All example owners are composites, as the copyright page says. Money figures carry no currency symbol, so the book reads the same in any country.
+- Every worked figure (margins, break-even points, loan repayments, compounding) was checked by calculation.
+- Investment returns are labeled as 7% illustrations each time, never promises. Chapter 9 and the copyright page carry the not-financial-advice disclaimer.
