@@ -18,22 +18,32 @@
 | 3. Chapter 9: Move Money Out of the Business and Into Real Wealth | [`manuscript/chapter-09.md`](manuscript/chapter-09.md) | ✅ Done |
 | 3. Chapter 10: The Long Game | [`manuscript/chapter-10.md`](manuscript/chapter-10.md) | ✅ Done |
 | 3. Back matter (review request, author bio, next steps) | [`manuscript/99-back-matter.md`](manuscript/99-back-matter.md) | ✅ Done |
-| 4. Cover art and upload package | `04-kdp-cover-and-upload-package.md` | ⏳ Next |
+| 4. Cover art and upload package | [`04-kdp-cover-and-upload-package.md`](04-kdp-cover-and-upload-package.md), [`art/final/`](art/final/) | ✅ Done |
+| 5. KDP step-by-step setup | [`05-kdp-step-by-step-setup.md`](05-kdp-step-by-step-setup.md) | ✅ Done |
 
 **Manuscript complete:** about 40,500 words (introduction, 10 chapters, front and back matter), roughly 180 pages at 6 x 9 in. The whole book in one file: [`manuscript/the-millionaire-forward-line-manuscript.md`](manuscript/the-millionaire-forward-line-manuscript.md).
 
-To rebuild the combined file after editing any chapter:
+**Upload to KDP:** [`manuscript/the-millionaire-forward-line-KDP-ebook.docx`](manuscript/the-millionaire-forward-line-KDP-ebook.docx) as the eBook manuscript, and [`art/final/cover-FINAL-ebook.jpg`](art/final/cover-FINAL-ebook.jpg) as the cover. Every KDP screen and field is covered in [`05-kdp-step-by-step-setup.md`](05-kdp-step-by-step-setup.md).
+
+After editing any chapter, rebuild the combined Markdown and the KDP .docx with:
 
 ```bash
-cd manuscript && { cat 00-front-matter.md; for f in chapter-*.md 99-back-matter.md; do echo; cat "$f"; done; } > the-millionaire-forward-line-manuscript.md
+manuscript/build-kdp-ebook.sh
+```
+
+To re-render the covers after changing the title, subtitle or author name in `art/src/cover.html`:
+
+```bash
+cd art/src && node render.js
 ```
 
 **Before you publish:**
-- Replace both ISBN lines on the copyright page.
+- ISBNs: not needed for the eBook (the build drops those lines). Add the paperback ISBN to the copyright page before building a print interior.
 - The author name is **Lasantha Karunarathne** on the title page and in the bio. Enter it in KDP's Author field exactly that way (first name `Lasantha`, last name `Karunarathne`) and use the same spelling on the cover.
 - Copyright and publisher: `© 2026 HELAO2 (PVT) LTD. All rights reserved.` / `Published by HELAO2 (PVT) LTD`.
 - Check **About the Author**: it says Lasantha is a founding engineer of a million-dollar company, and describes what being there from the early days taught. Edit anything that isn't accurate.
-- The optional last line of **Next Steps** (a companion workbook or next book teaser): fill it in or delete it.
+- The optional last line of **Next Steps** (a companion workbook or next book teaser): fill it in or delete it. The eBook build leaves it out either way.
+- Select **Yes** for AI-generated text and images in KDP's Content step (see `04-kdp-cover-and-upload-package.md`).
 
 **Editorial notes:**
 - All example owners are composites, as the copyright page says. Money figures carry no currency symbol, so the book reads the same in any country.

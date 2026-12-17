@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>The Millionaire Forward Line: Cover</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #000; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<!--
+  Render with ?concept=a|b&text=1|0
+  a = "Forward Line": deep navy graph paper, one gold line climbing in steps, with dips, from lower left to upper right.
+  b = "Ledger": cream accounting-ledger paper with a red margin rule and a dark green line climbing across the columns.
+  text=0 gives text-free art for KDP Cover Creator, with clean space at the top and bottom.
+-->
+<svg id="cover" xmlns="http://www.w3.org/2000/svg" width="1600" height="2560" viewBox="0 0 1600 2560"></svg>
+<script>
+const P = new URLSearchParams(location.search);
+const CONCEPT = P.get('concept') || 'a';
+const TEXT = P.get('text') !== '0';
+const svg = document.getElementById('cover');
+const NS = 'http://www.w3.org/2000/svg';
+
+const TITLE_TOP = 'THE MILLIONAIRE';
+const TITLE_MAIN = 'FORWARD LINE';
+const SUB1 = 'A Small Business Owner\u2019s Field Guide';
+const SUB2 = 'to Building Real Wealth';
+const AUTHOR = 'LASANTHA KARUNARATHNE';
+
+// The line: steady climb with honest dips (x, y)
+const PTS = [[130,2130],[270,2070],[380,2100],[520,1975],[640,2010],[780,1850],[900,1885],
+             [1040,1690],[1160,1650],[1270,1700],[1380,1460],[1475,1270]];
+
+const defs = `
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 0.35"/></feComponentTransfer>
+  </filter>
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="4" seed="11"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.22  0 0 0 0.10 0"/>
+  </filter>
+  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="10" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <radialGradient id="vignette" cx="50%" cy="50%" r="75%">
+    <stop offset="60%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0.55"/>
+  </radialGradient>
+  <radialGradient id="vignetteLight" cx="50%" cy="50%" r="75%">
+    <stop offset="60%" stop-color="#5a4320" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#5a4320" stop-opacity="0.28"/>
+  </radialGradient>
+  <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0b1726"/>
+    <stop offset="0.55" stop-color="#112338"/>
+    <stop offset="1" stop-color="#0a1522"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#b8862f"/>
+    <stop offset="0.5" stop-color="#e9c46a"/>
+    <stop offset="1" stop-color="#fbe7a6"/>
+  </linearGradient>
+  <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f7dd96"/>
+    <stop offset="0.55" stop-color="#e0b457"/>
+    <stop offset="1" stop-color="#c39338"/>
+  </linearGradient>
+  <linearGradient id="areaA" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#e9c46a" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#e9c46a" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="areaB" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1f5a3d" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#1f5a3d" stop-opacity="0"/>
+  </linearGradient>
+`;
+
+function el(name, attrs, text) {
+  const e = document.createElementNS(NS, name);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text) e.textContent = text;
+  svg.appendChild(e);
+  return e;
+}
+
+// shrink or grow a text element so it fills exactly maxWidth
+function fit(t, maxWidth) {
+  const w = t.getBBox().width;
+  const size = parseFloat(t.getAttribute('font-size'));
+  t.setAttribute('font-size', (size * maxWidth / w).toFixed(1));
+}
+
+function linePath() { return 'M' + PTS.map(p => p.join(',')).join(' L'); }
+function areaPath(bottom) {
+  return linePath() + ` L${PTS[PTS.length-1][0]},${bottom} L${PTS[0][0]},${bottom} Z`;
+}
+function arrowHead(color) {
+  const [x1, y1] = PTS[PTS.length - 2], [x2, y2] = PTS[PTS.length - 1];
+  const a = Math.atan2(y2 - y1, x2 - x1), L = 70, W = 0.5;
+  const p1 = [x2 - L * Math.cos(a - W), y2 - L * Math.sin(a - W)];
+  const p2 = [x2 - L * Math.cos(a + W), y2 - L * Math.sin(a + W)];
+  return `<path d="M${x2 + 12 * Math.cos(a)},${y2 + 12 * Math.sin(a)} L${p1} L${p2} Z" fill="${color}"/>`;
+}
+
+function conceptA() {
+  let g = `<rect width="1600" height="2560" fill="url(#navy)"/>`;
+  // graph paper: fine grid every 80px, stronger every 400px
+  for (let x = 0; x <= 1600; x += 80)
+    g += `<line x1="${x}" y1="0" x2="${x}" y2="2560" stroke="#8fb3d9" stroke-opacity="${x % 400 ? 0.05 : 0.11}" stroke-width="2"/>`;
+  for (let y = 0; y <= 2560; y += 80)
+    g += `<line x1="0" y1="${y}" x2="1600" y2="${y}" stroke="#8fb3d9" stroke-opacity="${y % 400 ? 0.05 : 0.11}" stroke-width="2"/>`;
+  g += `<path d="${areaPath(2240)}" fill="url(#areaA)"/>`;
+  g += `<line x1="110" y1="2240" x2="1500" y2="2240" stroke="#e9c46a" stroke-opacity="0.35" stroke-width="3"/>`;
+  g += `<g filter="url(#glow)"><path d="${linePath()}" fill="none" stroke="url(#gold)" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>${arrowHead('#fbe7a6')}</g>`;
+  for (const [x, y] of PTS.slice(0, -1))
+    g += `<circle cx="${x}" cy="${y}" r="11" fill="#0b1726" stroke="#e9c46a" stroke-width="5"/>`;
+  g += `<rect width="1600" height="2560" fill="url(#vignette)"/>`;
+  g += `<rect width="1600" height="2560" filter="url(#grain)" opacity="0.5"/>`;
+  svg.insertAdjacentHTML('beforeend', g);
+  if (!TEXT) return;
+  const top = el('text', { x: 800, y: 430, 'text-anchor': 'middle', 'font-family': 'Oswald', 'font-weight': 500,
+    'font-size': 150, 'letter-spacing': 18, fill: 'url(#goldText)' }, TITLE_TOP);
+  fit(top, 1300);
+  const main = el('text', { x: 800, y: 760, 'text-anchor': 'middle', 'font-family': 'Bebas Neue',
+    'font-size': 300, 'letter-spacing': 6, fill: '#ffffff' }, TITLE_MAIN);
+  fit(main, 1390);
+  el('line', { x1: 560, y1: 845, x2: 1040, y2: 845, stroke: '#e9c46a', 'stroke-width': 4 });
+  el('text', { x: 800, y: 950, 'text-anchor': 'middle', 'font-family': 'Cormorant Garamond', 'font-style': 'italic',
+    'font-weight': 500, 'font-size': 76, fill: '#e8eef5' }, SUB1);
+  el('text', { x: 800, y: 1040, 'text-anchor': 'middle', 'font-family': 'Cormorant Garamond', 'font-style': 'italic',
+    'font-weight': 500, 'font-size': 76, fill: '#e8eef5' }, SUB2);
+  const au = el('text', { x: 800, y: 2420, 'text-anchor': 'middle', 'font-family': 'Oswald', 'font-weight': 500,
+    'font-size': 84, 'letter-spacing': 10, fill: '#ffffff' }, AUTHOR);
+  fit(au, 1180);
+}
+
+function conceptB() {
+  let g = `<rect width="1600" height="2560" fill="#f2ead8"/>`;
+  g += `<rect width="1600" height="2560" filter="url(#paper)"/>`;
+  // ledger rules: faint blue lines, green column rules, red double margin
+  for (let y = 120; y <= 2500; y += 64)
+    g += `<line x1="0" y1="${y}" x2="1600" y2="${y}" stroke="#7aa6c9" stroke-opacity="0.32" stroke-width="2"/>`;
+  for (const x of [1060, 1240, 1420])
+    g += `<line x1="${x}" y1="1150" x2="${x}" y2="2250" stroke="#2f6b4c" stroke-opacity="0.25" stroke-width="2"/>`;
+  g += `<line x1="196" y1="0" x2="196" y2="2560" stroke="#c0392b" stroke-opacity="0.55" stroke-width="3"/>`;
+  g += `<line x1="206" y1="0" x2="206" y2="2560" stroke="#c0392b" stroke-opacity="0.55" stroke-width="3"/>`;
+  g += `<path d="${areaPath(2240)}" fill="url(#areaB)"/>`;
+  g += `<line x1="110" y1="2240" x2="1500" y2="2240" stroke="#1d3b2c" stroke-opacity="0.6" stroke-width="4"/>`;
+  g += `<path d="${linePath()}" fill="none" stroke="#1f5a3d" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/>${arrowHead('#1f5a3d')}`;
+  for (const [x, y] of PTS.slice(0, -1))
+    g += `<circle cx="${x}" cy="${y}" r="10" fill="#f2ead8" stroke="#1f5a3d" stroke-width="5"/>`;
+  g += `<rect width="1600" height="2560" fill="url(#vignetteLight)"/>`;
+  svg.insertAdjacentHTML('beforeend', g);
+  if (!TEXT) return;
+  const top = el('text', { x: 800, y: 420, 'text-anchor': 'middle', 'font-family': 'Oswald', 'font-weight': 500,
+    'font-size': 150, 'letter-spacing': 18, fill: '#1f5a3d' }, TITLE_TOP);
+  fit(top, 1260);
+  const main = el('text', { x: 800, y: 740, 'text-anchor': 'middle', 'font-family': 'Playfair Display', 'font-weight': 900,
+    'font-size': 220, fill: '#141c24' }, TITLE_MAIN);
+  fit(main, 1380);
+  el('line', { x1: 560, y1: 830, x2: 1040, y2: 830, stroke: '#c0392b', 'stroke-width': 4 });
+  el('text', { x: 800, y: 935, 'text-anchor': 'middle', 'font-family': 'Cormorant Garamond', 'font-style': 'italic',
+    'font-weight': 600, 'font-size': 76, fill: '#2a2f35' }, SUB1);
+  el('text', { x: 800, y: 1025, 'text-anchor': 'middle', 'font-family': 'Cormorant Garamond', 'font-style': 'italic',
+    'font-weight': 600, 'font-size': 76, fill: '#2a2f35' }, SUB2);
+  const au = el('text', { x: 800, y: 2420, 'text-anchor': 'middle', 'font-family': 'Oswald', 'font-weight': 500,
+    'font-size': 84, 'letter-spacing': 10, fill: '#141c24' }, AUTHOR);
+  fit(au, 1180);
+}
+
+svg.insertAdjacentHTML('beforeend', `<defs>${defs}</defs>`);
+document.fonts.ready.then(() => Promise.all([
+  document.fonts.load('500 150px Oswald'), document.fonts.load('300px "Bebas Neue"'),
+  document.fonts.load('900 200px "Playfair Display"'), document.fonts.load('italic 500 76px "Cormorant Garamond"'),
+  document.fonts.load('italic 600 76px "Cormorant Garamond"')
+])).then(() => {
+  (CONCEPT === 'b' ? conceptB : conceptA)();
+  document.body.dataset.ready = '1';
+});
+</script>
+</body>
+</html>
