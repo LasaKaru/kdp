@@ -13,8 +13,8 @@ On **"What would you like to create?"**, click **Create eBook** (Kindle eBook).
 | Tile | What to do |
 |---|---|
 | **Kindle eBook** | ✅ **Start here.** Everything for the eBook is ready. |
-| Paperback | Do this second, once the eBook is live. It needs its own print-ready 6 x 9 in PDF interior (page numbers, margins, and the ISBN on the copyright page) and a full-wrap cover with a spine. The eBook .docx and the JPG cover **can't** be used for print. KDP links the paperback to the eBook automatically when the title and author match. |
-| Hardcover | Optional later. At roughly 180–200 printed pages, a hardcover is possible but rarely worth it for a first edition. |
+| Paperback | Do this second, once the eBook is live. The print files are ready: a 164-page 6 x 9 in interior PDF and a full-wrap cover PDF. Follow **section 6** below. The eBook .docx and the JPG cover **can't** be used for print. KDP links the paperback to the eBook automatically when the title and author match. |
+| Hardcover | Optional later. At 164 printed pages a hardcover is possible (KDP's minimum is 75 pages), but it needs its own cover size and is rarely worth it for a first edition. |
 | Series page | Skip. This book isn't part of a series. |
 
 **The account itself:** if you've already finished the company details, bank account and W-8BEN-E tax interview for *The Guest House Key*, nothing changes for a second book. If not, complete section 0 of `../the-guest-house-key/05-kdp-step-by-step-setup.md` first. KDP won't publish until the tax interview is done.
@@ -128,4 +128,98 @@ Click **Publish Your Kindle eBook**. Amazon reviews it, usually within 72 hours,
 ## 5. After it goes live
 
 - Add the book to your author page at **author.amazon.com** (Amazon Author Central) under **Lasantha Karunarathne**, and add the bio from the back of the book. This is a different author name from L.K. Vale, so it gets its own author profile.
-- Paperback: when you're ready, ask for the print package: a 6 x 9 in interior PDF with page numbers, and a full-wrap cover sized to the final page count. Get the ISBN first, either a free KDP ISBN or your own, and put it on the copyright page.
+- Paperback: follow section 6 below.
+
+---
+
+## 6. Paperback, step by step
+
+On your Bookshelf, find the eBook and click **+ Create paperback** next to it. KDP copies the title, author, description, keywords and categories across. Check each one against the eBook. They must match for the two formats to be linked on one product page.
+
+### The print files (in this folder)
+
+| File | What it is |
+|---|---|
+| `print/the-millionaire-forward-line-paperback-interior.pdf` | Interior, **164 pages**, 6 x 9 in, no bleed. Page numbers, running heads, a contents page with real page numbers, every chapter starting on a right-hand page. Fonts embedded. |
+| `art/final/cover-PAPERBACK-wrap-164p-white.pdf` | Full-wrap cover, **12.619 x 9.25 in** (6 x 9 trim, 0.125 in bleed, 0.369 in spine for 164 pages on white paper). |
+
+Margins used: 0.8 in on the inside (gutter), 0.6 in outside, 0.75 in top, 0.8 in bottom. KDP's minimum for 151 to 300 pages is 0.5 in inside and 0.25 in outside, so there's room to spare.
+
+### Step 1: Paperback Details
+
+| Field | What to enter |
+|---|---|
+| Language, title, subtitle, author | Same as the eBook. **Don't** change a letter, or KDP won't link the formats. |
+| Edition number | Leave blank (or `1`). |
+| Description, keywords | Already copied from the eBook. Check they're there. |
+| Publishing rights | *I own the copyright and I hold the necessary publishing rights.* |
+| Primary audience | Sexually explicit content: **No**. Reading age: leave blank. |
+| Categories | Same three as the eBook (see `01-blueprint.md`). |
+| Release date | *Release my book for sale now.* |
+
+Click **Save and Continue**.
+
+### Step 2: Paperback Content
+
+| Field | What to choose |
+|---|---|
+| **Print ISBN** | Click **Get a free KDP ISBN**, then **Assign ISBN**. Write the number down. Free KDP ISBNs only work on KDP, and Amazon lists the publisher as *Independently published*. To show **HELAO2 (PVT) LTD** as the publisher instead, buy or request an ISBN from your national ISBN agency (if the company is registered in Sri Lanka, that's the National Library and Documentation Services Board), choose *Use my own ISBN*, and type `HELAO2 (PVT) LTD` in the Imprint field. **The ISBN can't be changed once the book is published.** |
+| Publication date | Leave blank. |
+| Ink and paper type | **Black & white interior with white paper.** (The cover is sized for white paper. If you pick cream, rebuild the cover first; see the end of this section.) |
+| Trim size | **6 x 9 in** (15.24 x 22.86 cm). |
+| Bleed settings | **No Bleed.** The interior has no images that run to the edge. |
+| Paperback cover finish | **Glossy** suits the dark navy cover best: matte looks elegant, but it shows scuffs and fingerprints on dark colours. Either is fine. |
+| Reading direction | Left to right. |
+
+**Before uploading the manuscript, put the ISBN on the copyright page.** From the book folder (`books/the-millionaire-forward-line`), run this with your real ISBN:
+
+```bash
+ISBN=979-8-XXXXXXXXX print/build-print.sh
+```
+
+This adds `ISBN: 979-8-...` to the copyright page and rewrites the interior PDF. The page count stays at 164, so the cover doesn't change.
+
+| Field | What to do |
+|---|---|
+| **Manuscript** | Upload `print/the-millionaire-forward-line-paperback-interior.pdf`. |
+| **Book cover** | Choose **Upload a cover you already have (print-ready PDF only)** and upload `art/final/cover-PAPERBACK-wrap-164p-white.pdf`. Leave the barcode box ticked so KDP prints the barcode. The empty space at the bottom right of the back cover is there for it. |
+| **AI-generated content** | **Yes**, the same answers as the eBook (text: AI-generated with your edits; images: AI-generated). |
+| **Book Preview** | Click **Launch Previewer** and wait for it to process. Check: the cover's spine text sits inside the spine, page 1 is the Introduction, chapters open on right-hand pages, nothing is flagged in the margins. Then click **Approve**. If KDP says the cover is the wrong size, the page count or paper choice doesn't match: see "If anything changes" below. |
+| **Summary** | Printing cost shows here. For 164 black-and-white pages on the US store it should be about **$2.97** (KDP's current US rate for 110 to 828 pages is $1.00 + $0.012 a page). Trust the number KDP shows over this one. |
+
+Click **Save and Continue**.
+
+### Step 3: Paperback Rights & Pricing
+
+| Field | What to choose |
+|---|---|
+| Territories | **All territories.** |
+| Primary marketplace | Amazon.com. |
+| List price | **$14.99.** At 60% royalty minus printing, that's about **$6.02** a copy on Amazon.com. At $16.99 it's about $7.22. Let the other marketplaces convert, then round each to a clean price. |
+| Expanded distribution | Optional. It offers the book to bookshops and libraries, but royalty on those sales drops to 40% (about $3.03 at $14.99). Leave it off for launch, and turn it on later if you want wider reach. |
+| Proof copies | Recommended: **Request printed proofs** before you publish (left-hand menu on the Content page). Check the cover colours and the spine on a real copy. |
+
+Click **Publish Your Paperback Book.** Review takes up to 72 hours. The eBook and paperback usually link on one product page within a few days; if they don't, ask KDP Support to link them.
+
+### If anything changes
+
+The interior and cover are generated from the Markdown, so edits stay consistent:
+
+1. Edit the chapter files in `manuscript/`.
+2. Rebuild the interior (with your ISBN):
+
+   ```bash
+   ISBN=979-8-XXXXXXXXX print/build-print.sh
+   ```
+
+   It prints the new page count and saves it in `print/page-count.txt`. KDP needs an even count; the build adds a blank last page when needed.
+3. Rebuild the cover so the spine matches the new count. Use `cream` instead of `white` if you chose cream paper:
+
+   ```bash
+   cd art/src && node render-wrap.js white
+   ```
+
+   It checks that the back copy clears the barcode box and that the spine text stays 0.0625 in inside each fold, and stops with `FAIL` if not. The file name includes the page count, so upload the new one.
+
+The build needs `pandoc`, Python's `weasyprint` and `pypdf`, and Node with Playwright.
+

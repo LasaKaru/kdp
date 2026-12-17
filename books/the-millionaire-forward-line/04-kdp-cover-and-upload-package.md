@@ -20,7 +20,15 @@
 cd art/src && node render.js
 ```
 
-> **Paperback full wrap:** A full-wrap paperback cover needs the final page count to size the spine. Upload the 6 x 9 in interior PDF first, so KDP knows the exact page count, then build the wrap in Cover Creator using `cover-A-forward-line-art-textfree.png`. At about 40,500 words, expect roughly 180–200 pages on white paper.
+> **Paperback full wrap (ready):** `cover-PAPERBACK-wrap-164p-white.pdf` is the print-ready wrap (back, spine and front) for the 164-page interior in `print/`. It is sized for 6 x 9 in, white paper, with 0.125 in bleed: **12.619 x 9.25 in**, spine **0.369 in**. Upload it in KDP's Paperback Content step under *Upload a cover you already have*. KDP prints the ISBN barcode in the empty box at the bottom right of the back cover.
+>
+> | File | Use |
+> |---|---|
+> | `cover-PAPERBACK-wrap-164p-white.pdf` | ✅ **Upload this** as the paperback cover. |
+> | `cover-PAPERBACK-wrap-164p-white-preview.png` | 300 DPI picture of the same wrap, for checking or for social posts. |
+> | `cover-PAPERBACK-wrap-164p-white-GUIDES-do-not-upload.png` | Same wrap with trim (red), safe area (green), spine and fold clearance (blue) and barcode box (yellow) drawn on. For checking only. |
+>
+> The spine width depends on the page count and paper. If the interior changes length, or you pick cream paper, rebuild the cover (see `05-kdp-step-by-step-setup.md`, section 6). Cover Creator with `cover-A-forward-line-art-textfree.png` is still an option if you'd rather design the wrap inside KDP.
 
 ---
 
@@ -83,6 +91,6 @@ You don't need a big idea or a lucky break. You need a line drawn forward from t
 - **Final cover:** Concept A, "Forward Line", uploaded as `art/final/cover-FINAL-ebook.jpg`
 - **Categories:** see `01-blueprint.md` (Small Business; Wealth Management or Budgeting & Money Management; Entrepreneurship)
 - **Reading age:** Leave blank (adult nonfiction)
-- **Price:** eBook $4.99 at launch, $6.99 once reviews are in (70% royalty band). Paperback $14.99–$16.99 once the page count is known.
+- **Price:** eBook $4.99 at launch, $6.99 once reviews are in (70% royalty band). Paperback $14.99 (164 pages; see `05-kdp-step-by-step-setup.md`, section 6, for the printing cost and royalty).
 - **KDP Select:** Optional. Enrolling for the first 90 days puts the book in Kindle Unlimited, but the eBook must then be exclusive to Amazon for each 90-day term.
 - **⚠️ AI Disclosure (mandatory):** In KDP's Content step, select **"Yes"** for **AI-generated text**. Select **"Yes"** for **AI-generated images** too: the cover was designed with AI assistance, and so will any art you make from the prompts above. Amazon requires this disclosure.

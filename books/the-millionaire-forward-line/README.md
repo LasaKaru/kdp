@@ -20,10 +20,13 @@
 | 3. Back matter (review request, author bio, next steps) | [`manuscript/99-back-matter.md`](manuscript/99-back-matter.md) | ✅ Done |
 | 4. Cover art and upload package | [`04-kdp-cover-and-upload-package.md`](04-kdp-cover-and-upload-package.md), [`art/final/`](art/final/) | ✅ Done |
 | 5. KDP step-by-step setup | [`05-kdp-step-by-step-setup.md`](05-kdp-step-by-step-setup.md) | ✅ Done |
+| 6. Paperback print files (interior PDF + full-wrap cover) | [`print/`](print/), [`art/final/cover-PAPERBACK-wrap-164p-white.pdf`](art/final/cover-PAPERBACK-wrap-164p-white.pdf), setup in section 6 of [`05-kdp-step-by-step-setup.md`](05-kdp-step-by-step-setup.md) | ✅ Done |
 
-**Manuscript complete:** about 40,500 words (introduction, 10 chapters, front and back matter), roughly 180 pages at 6 x 9 in. The whole book in one file: [`manuscript/the-millionaire-forward-line-manuscript.md`](manuscript/the-millionaire-forward-line-manuscript.md).
+**Manuscript complete:** about 40,500 words (introduction, 10 chapters, front and back matter), 164 printed pages at 6 x 9 in. The whole book in one file: [`manuscript/the-millionaire-forward-line-manuscript.md`](manuscript/the-millionaire-forward-line-manuscript.md).
 
 **Upload to KDP:** [`manuscript/the-millionaire-forward-line-KDP-ebook.docx`](manuscript/the-millionaire-forward-line-KDP-ebook.docx) as the eBook manuscript, and [`art/final/cover-FINAL-ebook.jpg`](art/final/cover-FINAL-ebook.jpg) as the cover. Every KDP screen and field is covered in [`05-kdp-step-by-step-setup.md`](05-kdp-step-by-step-setup.md).
+
+**Paperback:** [`print/the-millionaire-forward-line-paperback-interior.pdf`](print/the-millionaire-forward-line-paperback-interior.pdf) (164 pages) as the manuscript, and [`art/final/cover-PAPERBACK-wrap-164p-white.pdf`](art/final/cover-PAPERBACK-wrap-164p-white.pdf) as the cover. Section 6 of the setup guide walks through each paperback screen.
 
 After editing any chapter, rebuild the combined Markdown and the KDP .docx with:
 
@@ -37,8 +40,18 @@ To re-render the covers after changing the title, subtitle or author name in `ar
 cd art/src && node render.js
 ```
 
+To rebuild the paperback interior (add your ISBN once KDP assigns it), then the wrap cover sized to the new page count:
+
+```bash
+ISBN=979-8-XXXXXXXXX print/build-print.sh
+```
+
+```bash
+cd art/src && node render-wrap.js white
+```
+
 **Before you publish:**
-- ISBNs: not needed for the eBook (the build drops those lines). Add the paperback ISBN to the copyright page before building a print interior.
+- ISBNs: not needed for the eBook (the build drops those lines). For the paperback, assign the ISBN in KDP first, then rebuild the interior with `ISBN=... print/build-print.sh` so it prints on the copyright page. The page count stays at 164, so the cover doesn't change.
 - The author name is **Lasantha Karunarathne** on the title page and in the bio. Enter it in KDP's Author field exactly that way (first name `Lasantha`, last name `Karunarathne`) and use the same spelling on the cover.
 - Copyright and publisher: `© 2026 HELAO2 (PVT) LTD. All rights reserved.` / `Published by HELAO2 (PVT) LTD`.
 - Check **About the Author**: it says Lasantha is a founding engineer of a million-dollar company, and describes what being there from the early days taught. Edit anything that isn't accurate.

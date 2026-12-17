@@ -1,0 +1,91 @@
+/* 6 x 9 in KDP paperback interior, black ink, no bleed.
+   KDP minimums for 151-300 pages: inside (gutter) 0.5 in, outside 0.25 in. These margins are wider. */
+@import url('fonts/fonts.css');
+
+@page {
+  size: 6in 9in;
+  margin: 0.75in 0.6in 0.8in 0.8in;
+  @top-center { font: 500 7.5pt/1 'Oswald'; letter-spacing: 0.12em; text-transform: uppercase; color: #333; }
+  @bottom-center { content: counter(page); font: 9pt 'Source Serif 4'; color: #222; }
+}
+@page :left {
+  margin-left: 0.6in; margin-right: 0.8in;
+  @top-center { content: string(booktitle, first-except); }
+}
+@page :right {
+  margin-left: 0.8in; margin-right: 0.6in;
+  @top-center { content: string(chaptitle, first-except); }
+}
+/* front matter: no running heads, no page numbers; resetting to 0 on every front page makes the
+   Introduction page 1 */
+@page front { counter-reset: page 0; @top-center { content: none; } @bottom-center { content: none; } }
+/* blank pages added to start chapters on the right: completely empty */
+@page :blank { @top-center { content: none; } @bottom-center { content: none; } }
+
+html { font-family: 'Source Serif 4', serif; font-size: 10.5pt; line-height: 1.45; color: #000; }
+body { margin: 0; }
+
+p { margin: 0 0 0.55em; text-align: justify; hyphens: auto; orphans: 2; widows: 2; }
+a { color: inherit; text-decoration: none; }
+strong { font-weight: 600; }
+em { font-style: italic; }
+
+/* ---------- title page and front matter ---------- */
+#titlepage { page: front; text-align: center; padding-top: 1.3in; }
+#titlepage p { text-align: center; hyphens: none; }
+.book-title p { font: 600 27pt/1.15 'Oswald'; letter-spacing: 0.03em; text-transform: uppercase; margin-bottom: 0.25in; }
+.subtitle p { font-style: italic; font-size: 13pt; margin-top: 0.15in; }
+.author { margin-top: 3.4in; }
+.author strong { font: 500 12pt 'Oswald'; letter-spacing: 0.18em; }
+.publisher p { font: 500 8pt 'Oswald'; letter-spacing: 0.2em; margin-top: 0.12in; color: #333; }
+
+.sec.front { page: front; break-before: page; }
+.sec.front > h2 { font: 500 14pt 'Oswald'; letter-spacing: 0.12em; text-transform: uppercase; text-align: center; margin: 0.6in 0 0.3in; }
+.sec.copyright > h2, .sec.dedication > h2 { display: none; }
+.sec.copyright { padding-top: 2.6in; }
+.sec.copyright p { font-size: 8pt; line-height: 1.35; text-align: left; hyphens: none; margin-bottom: 0.7em; }
+.sec.dedication { break-before: right; padding-top: 2.4in; }
+.sec.dedication p { text-align: center; font-size: 11pt; hyphens: none; }
+.sec.contents { break-before: right; }
+
+/* the contents fit on one recto page; this fills the verso behind it as an unnumbered front page */
+.front-filler { page: front; break-before: left; }
+.toc-list p { text-align: left; hyphens: none; margin: 0 0 0.5em; font-size: 10pt; }
+.toc-list a::after { content: leader('.') target-counter(attr(href), page); }
+
+/* ---------- chapters ---------- */
+.sec.chapter { break-before: right; }
+.sec.back { break-before: right; }
+
+h2 { string-set: chaptitle content(), booktitle 'The Millionaire Forward Line'; }
+.sec.chapter > h2 {
+  font: 600 20pt/1.2 'Oswald'; text-align: left; margin: 0.9in 0 0.45in; padding-top: 0.12in;
+  border-top: 1.5pt solid #000; hyphens: none;
+}
+.sec.chapter > h2::before {
+  content: attr(data-num); display: block; font: 500 9pt 'Oswald'; letter-spacing: 0.22em;
+  text-transform: uppercase; color: #444; margin-bottom: 0.1in;
+}
+.sec.back > h2 { font: 600 18pt/1.2 'Oswald'; margin: 0.9in 0 0.4in; padding-top: 0.12in; border-top: 1.5pt solid #000; }
+
+h3 { font: 600 12pt/1.3 'Source Serif 4'; margin: 1.3em 0 0.5em; break-after: avoid; hyphens: none; }
+h4 { font: italic 600 10.5pt/1.3 'Source Serif 4'; margin: 1.1em 0 0.4em; break-after: avoid; }
+
+ul, ol { margin: 0 0 0.7em; padding-left: 1.3em; }
+li { margin-bottom: 0.3em; }
+li p { margin: 0; }
+
+blockquote { margin: 0.8em 0 1em; padding: 0.5em 0.9em; border-left: 2pt solid #555; break-inside: avoid; }
+blockquote p { text-align: left; font-size: 9.5pt; hyphens: none; }
+blockquote ul, blockquote ol { font-size: 9.5pt; }
+
+table { width: 100%; table-layout: auto; border-collapse: collapse; margin: 0.8em 0 1em; font-size: 8.5pt; line-height: 1.3; break-inside: avoid; }
+th { font-weight: 600; text-align: left; border-bottom: 1pt solid #000; padding: 3pt 4pt; vertical-align: bottom; }
+td { border-bottom: 0.4pt solid #999; padding: 3pt 4pt; vertical-align: top; }
+
+.checklist { margin: 0.4em 0 1em; }
+.checklist p { position: relative; padding-left: 1.5em; text-align: left; hyphens: none; margin-bottom: 0.45em; }
+.checklist p::before {
+  content: ''; position: absolute; left: 0; top: 0.22em; width: 0.72em; height: 0.72em;
+  border: 0.9pt solid #000;
+}
