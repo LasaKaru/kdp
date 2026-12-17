@@ -2,8 +2,8 @@
 
 **Title:** *The Millionaire Forward Line*
 **Subtitle:** A Small Business Owner's Field Guide to Building Real Wealth
-**Author:** *[To confirm: real name or pen name]*
-**Publisher:** *[To confirm: HELAO2 (PVT) LTD, as with The Guest House Key?]*
+**Author:** Lasantha Karunarathne
+**Publisher:** HELAO2 (PVT) LTD (also the copyright holder)
 **Format:** Kindle eBook + Paperback
 **Trim size:** 6 x 9 in (nonfiction standard), white paper, matte cover
 **Target length:** 10 chapters × 3,500–4,500 words, plus front and back matter ≈ 40,000–45,000 words (about 180–200 printed pages at 6 x 9 in)

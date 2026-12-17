@@ -1,6 +1,6 @@
 # The Millionaire Forward Line: KDP Production Folder
 
-*A Small Business Owner's Field Guide to Building Real Wealth* · Nonfiction · 6 x 9 in
+*A Small Business Owner's Field Guide to Building Real Wealth* by Lasantha Karunarathne · Published by HELAO2 (PVT) LTD · Nonfiction · 6 x 9 in
 
 | Step | File | Status |
 |---|---|---|
@@ -17,7 +17,7 @@
 | 3. Chapter 8: Debt, Risk, and the Disasters You Can See Coming | [`manuscript/chapter-08.md`](manuscript/chapter-08.md) | ✅ Done |
 | 3. Chapter 9: Move Money Out of the Business and Into Real Wealth | [`manuscript/chapter-09.md`](manuscript/chapter-09.md) | ✅ Done |
 | 3. Chapter 10: The Long Game | [`manuscript/chapter-10.md`](manuscript/chapter-10.md) | ✅ Done |
-| 3. Back matter (review request, author bio, next steps) | [`manuscript/99-back-matter.md`](manuscript/99-back-matter.md) | ✅ Done (bio is a template) |
+| 3. Back matter (review request, author bio, next steps) | [`manuscript/99-back-matter.md`](manuscript/99-back-matter.md) | ✅ Done |
 | 4. Cover art and upload package | `04-kdp-cover-and-upload-package.md` | ⏳ Next |
 
 **Manuscript complete:** about 40,500 words (introduction, 10 chapters, front and back matter), roughly 180 pages at 6 x 9 in. The whole book in one file: [`manuscript/the-millionaire-forward-line-manuscript.md`](manuscript/the-millionaire-forward-line-manuscript.md).
@@ -28,12 +28,12 @@ To rebuild the combined file after editing any chapter:
 cd manuscript && { cat 00-front-matter.md; for f in chapter-*.md 99-back-matter.md; do echo; cat "$f"; done; } > the-millionaire-forward-line-manuscript.md
 ```
 
-**Placeholders to fill before publishing:**
-- `[AUTHOR NAME]` on the title page and in the bio.
-- `[Copyright Holder]` and `[Publisher Name]` on the copyright page.
-- Both ISBN lines.
-- The bracketed parts of **About the Author**. Only include experience that's true. The chapters don't claim any personal experience for the author, so the book stays accurate whoever's name goes on it.
-- The optional last line of **Next Steps** (a companion workbook or next book teaser), or delete it.
+**Before you publish:**
+- Replace both ISBN lines on the copyright page.
+- The author name is **Lasantha Karunarathne** on the title page and in the bio. Enter it in KDP's Author field exactly that way (first name `Lasantha`, last name `Karunarathne`) and use the same spelling on the cover.
+- Copyright and publisher: `© 2026 HELAO2 (PVT) LTD. All rights reserved.` / `Published by HELAO2 (PVT) LTD`.
+- Check **About the Author**: it says Lasantha is a founding engineer of a million-dollar company, and describes what being there from the early days taught. Edit anything that isn't accurate.
+- The optional last line of **Next Steps** (a companion workbook or next book teaser): fill it in or delete it.
 
 **Editorial notes:**
 - All example owners are composites, as the copyright page says. Money figures carry no currency symbol, so the book reads the same in any country.

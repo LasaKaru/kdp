@@ -2,13 +2,13 @@
 
 *A Small Business Owner's Field Guide to Building Real Wealth*
 
-**[AUTHOR NAME]**
+**LASANTHA KARUNARATHNE**
 
 ## Copyright
 
-© 2026 [Copyright Holder]. All rights reserved.
+© 2026 HELAO2 (PVT) LTD. All rights reserved.
 
-Published by [Publisher Name]
+Published by HELAO2 (PVT) LTD
 
 No part of this book may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, whether electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the publisher, except for brief quotations in a book review.
 

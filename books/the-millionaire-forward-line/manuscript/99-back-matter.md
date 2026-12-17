@@ -4,7 +4,9 @@ Thank you for reading *The Millionaire Forward Line*. If this book helped you se
 
 ## About the Author
 
-**[AUTHOR NAME]** [has spent X years running / working in / advising] small businesses, including [types of businesses, for example a retail shop, a trade business, or a service company]. [One or two sentences, true to your own experience, about what you learned the hard way: for example underpricing, running short of cash, or carrying a business in your head before building one that could run without you.] [AUTHOR NAME] writes for owners who want honest, practical guidance instead of hype, and believes that real wealth comes from ordinary habits repeated over years. [Optional: one personal line about where you live or what you do outside work.]
+**Lasantha Karunarathne** is a founding engineer of a million-dollar company. Being there from the early days, when every sale, every hire, and every cash decision mattered, showed Lasantha how real business value gets built: not through one big break, but through honest pricing, tight control of cash, systems that don't depend on one person, and the discipline to keep doing the basics year after year.
+
+Lasantha wrote *The Millionaire Forward Line* for small business owners who already work hard and want that work to add up to something lasting. The book is published by HELAO2 (PVT) LTD.
 
 ## Next Steps: The Forward Line on One Page
 
