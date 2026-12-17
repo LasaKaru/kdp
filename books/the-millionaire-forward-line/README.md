@@ -11,7 +11,9 @@
 | 3. Chapter 2: Know Your Numbers Before They Know You | [`manuscript/chapter-02.md`](manuscript/chapter-02.md) | ✅ Done |
 | 3. Chapter 3: Price Like You Plan to Stay in Business | [`manuscript/chapter-03.md`](manuscript/chapter-03.md) | ✅ Done |
 | 3. Chapter 4: Cash Flow Is Oxygen | [`manuscript/chapter-04.md`](manuscript/chapter-04.md) | ✅ Done |
-| 3. Chapters 5–10 (2 per batch) | `manuscript/` | ⏳ Next: Chapters 5–6 |
+| 3. Chapter 5: Pay Yourself First, Then Pay the Business | [`manuscript/chapter-05.md`](manuscript/chapter-05.md) | ✅ Done |
+| 3. Chapter 6: Get the Business Out of Your Head | [`manuscript/chapter-06.md`](manuscript/chapter-06.md) | ✅ Done |
+| 3. Chapters 7–10 (2 per batch) | `manuscript/` | ⏳ Next: Chapters 7–8 |
 | 3. Back matter (review request, author bio, next steps) | `manuscript/99-back-matter.md` | ⏳ Final batch |
 | 4. Cover art and upload package | `04-kdp-cover-and-upload-package.md` | ⏳ |
 
