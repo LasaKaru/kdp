@@ -1,0 +1,81 @@
+/* KDP paperback interior: 5.5 x 8.5 in trim, no bleed, mirrored margins.
+   KDP minimums for 24-150 pages: inside 0.375 in, outside 0.25 in. These are roomier. */
+
+@page {
+  size: 5.5in 8.5in;
+  margin: 0.72in 0.6in 0.78in 0.8in;
+}
+@page :right {
+  margin-left: 0.8in; margin-right: 0.6in;          /* gutter on the left of a recto */
+  @top-center { content: string(rr, first-except); font: 400 7pt "Oswald"; letter-spacing: 0.22em; color: #333; padding-top: 0.32in; vertical-align: top; }
+  @bottom-center { content: counter(page); font: 400 9.5pt "EB Garamond"; color: #222; padding-bottom: 0.38in; vertical-align: bottom; }
+}
+@page :left {
+  margin-left: 0.6in; margin-right: 0.8in;          /* gutter on the right of a verso */
+  @top-center { content: string(rl, first-except); font: 400 7pt "Oswald"; letter-spacing: 0.22em; color: #333; padding-top: 0.32in; vertical-align: top; }
+  @bottom-center { content: counter(page); font: 400 9.5pt "EB Garamond"; color: #222; padding-bottom: 0.38in; vertical-align: bottom; }
+}
+/* Running heads come from each chapter's h1 with first-except, so the page a chapter opens on has no head.
+   No running head or folio on front matter or blank pages. */
+@page front        { @top-center { content: none } @bottom-center { content: none } }
+@page front:left   { @top-center { content: none } @bottom-center { content: none } }
+@page front:right  { @top-center { content: none } @bottom-center { content: none } }
+@page :blank       { @top-center { content: none } @bottom-center { content: none } }
+
+html { font-family: "EB Garamond"; font-size: 11pt; line-height: 14.6pt; color: #111; }
+body { margin: 0; }
+img { display: block; margin: 0 auto; }
+
+section.front   { page: front; break-before: right; }
+section.copyright { break-before: left; }
+section.endblank  { break-before: page; }
+section.chapter { page: chapter; break-before: page; }
+section.chapter.first { break-before: right; }
+
+/* ---- prose ---- */
+p { margin: 0; text-align: justify; text-indent: 0.22in; hyphens: auto; hyphenate-character: "-"; orphans: 2; widows: 2; }
+h1 + p, .cam + p, .scene + p, h2 + p { text-indent: 0; }
+em { font-style: italic; }
+.scene { margin: 9pt 0 8pt; break-after: avoid; }
+.scene img { width: 0.62in; }
+
+/* ---- chapter openers ---- */
+.ornament { margin-top: 0.95in; }
+.ornament img { width: 2.4in; }
+.chnum { text-align: center; text-indent: 0; font: 400 8pt "Oswald"; letter-spacing: 0.32em; text-transform: uppercase; color: #333; margin-top: 12pt; }
+h1 { string-set: rr "THE GUEST HOUSE KEY", rl "L.K. VALE"; font: 900 22pt/1.15 "Playfair Display"; text-align: center; margin: 6pt 0 20pt; break-after: avoid; }
+.back h1, .teaser h1 { margin-top: 14pt; font-size: 19pt; }
+.cam { text-align: center; text-indent: 0; font: 300 7pt "Oswald"; letter-spacing: 0.18em; color: #444; margin: 0 0 14pt; }
+
+/* ---- front matter ---- */
+.title-page { text-align: center; }
+.title-page p { text-align: center; text-indent: 0; }
+.tp-title { font: 900 30pt/1.08 "Playfair Display"; margin-top: 1.55in; }
+.tp-sub { font: italic 400 12.5pt "EB Garamond"; margin-top: 12pt; }
+.tp-orn .ornament { margin-top: 0.5in; }
+.tp-orn .ornament img { width: 2in; }
+.tp-author { font: 400 12pt "Oswald"; letter-spacing: 0.4em; margin-top: 0.55in; }
+.tp-series { font: italic 400 10pt "EB Garamond"; margin-top: 8pt; color: #333; }
+
+.copyright { font-size: 8.5pt; line-height: 11.5pt; padding-top: 3.4in; }
+.copyright p { text-align: left; text-indent: 0; margin-bottom: 7pt; hyphens: manual; }
+
+.dedication { padding-top: 2.4in; }
+.dedication p { text-align: center; text-indent: 0; font-size: 12pt; line-height: 18pt; }
+
+h2 { font: 700 15pt "Playfair Display"; text-align: center; margin: 0.95in 0 18pt; }
+.note p { text-indent: 0; margin-bottom: 8pt; text-align: left; hyphens: manual; }
+
+.contents ul { list-style: none; margin: 0; padding: 0; }
+.contents li { font-size: 10.5pt; line-height: 17.5pt; }
+.contents a { color: #111; text-decoration: none; display: block; }
+.contents a::after { content: leader(".") target-counter(attr(href), page); }
+.contents .tn { display: inline-block; width: 0.26in; font: 400 8.5pt "Oswald"; color: #444; }
+
+/* Book 2 sneak peek: compact opener so it fits on one printed page */
+.teaser .ornament { margin-top: 0.15in; }
+.teaser .ornament img { width: 1.8in; }
+.teaser h1 { margin: 8pt 0 6pt; font-size: 17pt; }
+.teaser h1 + p { text-align: center; text-indent: 0; font-style: italic; font-size: 9.5pt; margin-bottom: 2pt; }
+.teaser .cam { margin-bottom: 9pt; }
+.teaser p { font-size: 10.5pt; line-height: 13.6pt; }

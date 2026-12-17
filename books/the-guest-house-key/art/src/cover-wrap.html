@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>The Guest House Key — Paperback full-wrap cover</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="../../print/fonts/print-fonts.css">
+<!--
+  Full-wrap paperback cover, laid out at 300 px per inch (render at deviceScaleFactor 2 for 600 dpi).
+  ?spine=<inches>&guides=0|1
+  Layout, left to right: back bleed | back | spine | front | front bleed.
+  The front panel is the selected eBook design ("The Keyhole Is a Lens"), rendered separately at 2x
+  and passed in as front-print.png. Back and spine continue its boards and high water mark.
+-->
+<style>
+  html, body { margin: 0; padding: 0; background: #000; }
+  #wrap { position: relative; overflow: hidden; }
+  svg { display: block; position: absolute; left: 0; top: 0; }
+  .t { position: absolute; color: #e9e0cc; }
+  .hook { font-family: 'Playfair Display'; font-weight: 900; text-align: center; letter-spacing: 1px; line-height: 1.08; text-shadow: 0 6px 18px rgba(0,0,0,.8); }
+  .hook .a { font-size: 82px; color: #efe6d2; display: block; }
+  .hook .b { font-size: 50px; white-space: nowrap; display: block; margin-top: 14px;
+             background: linear-gradient(180deg, #f6e2a8 0%, #d8ad5e 38%, #9a6e2c 52%, #c79a4f 62%, #f0d08a 100%);
+             -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
+  .blurb { font-family: 'EB Garamond'; font-weight: 500; font-size: 51px; line-height: 70px; text-shadow: 0 2px 10px rgba(0,0,0,.85); }
+  .blurb p { margin: 0 0 30px; }
+  .blurb .now { font-weight: 600; color: #f2d58c; }
+  .pull { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 500; font-size: 66px; text-align: center; color: #f0e7d3; text-shadow: 0 3px 12px rgba(0,0,0,.9); }
+  .rule { position: absolute; height: 3px; background: linear-gradient(90deg, rgba(216,173,94,0), #d8ad5e 30%, #d8ad5e 70%, rgba(216,173,94,0)); }
+  .bio { font-family: 'Oswald'; font-weight: 300; font-size: 33px; letter-spacing: 2.5px; line-height: 50px; color: #d8ccb0; text-align: center; }
+  .bio b { font-weight: 500; letter-spacing: 7px; color: #efe6d2; }
+  .meta { font-family: 'Oswald'; font-weight: 400; font-size: 27px; letter-spacing: 7px; color: #cdbf9f; line-height: 46px; }
+  .spine-t { position: absolute; transform-origin: 0 0; transform: rotate(90deg); white-space: nowrap; display: flex; align-items: center; }
+  .spine-t .st { font-family: 'Playfair Display'; font-weight: 900; color: #efe6d2; letter-spacing: 3px; }
+  .spine-t .st .k { background: linear-gradient(180deg, #f6e2a8, #d8ad5e 45%, #9a6e2c 60%, #f0d08a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .spine-t .sa { font-family: 'Oswald'; font-weight: 400; color: #e3d8bf; letter-spacing: 9px; }
+  .guide { position: absolute; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="wrap"></div>
+<script>
+const P = new URLSearchParams(location.search);
+const DPI = 300;
+const SPINE = parseFloat(P.get('spine') || '0.275');
+const GUIDES = P.get('guides') === '1';
+const BLEED = 0.125, TRIM_W = 5.5, TRIM_H = 8.5;
+const px = i => i * DPI;
+const W = Math.round(px(BLEED * 2 + TRIM_W * 2 + SPINE)), H = Math.round(px(TRIM_H + BLEED * 2));
+const BACK_W = px(BLEED + TRIM_W);          // back panel incl. its outer bleed
+const SPINE_X = BACK_W, SPINE_W = px(SPINE), FRONT_X = SPINE_X + SPINE_W;
+
+// The front artwork is 1600 x 2560 units on 1600 px, cropped 35.5 units top and bottom to the
+// 5.625 x 8.75 in front panel. Back boards use the same unit scale so the texture matches.
+const S = px(BLEED + TRIM_W) / 1600;        // px per front-art unit (~1.0547)
+const CROP = 35.5;
+const BU = (SPINE_X + SPINE_W) / S;         // back + spine width in art units
+const HWM = 1985;
+
+let seed = 20261217;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+const wrap = document.getElementById('wrap');
+wrap.style.width = W + 'px'; wrap.style.height = H + 'px';
+
+// boards: plank seams, nails, high water mark, wrack
+const seams = [300, 630, 960, 1290];
+let planks = '', nails = '';
+seams.forEach(x => planks += `<rect x="${x - 6}" y="0" width="12" height="2560" fill="#04080b" opacity="0.9"/><rect x="${x + 6}" y="0" width="3" height="2560" fill="#55707c" opacity="0.18"/>`);
+[0, ...seams].forEach((x, i) => {
+  const next = seams[i] || 1600, mid = (x + next) / 2;
+  [260, 2380].forEach(y => nails += `<circle cx="${mid - 40 + (i % 2) * 70}" cy="${y + (i % 3) * 18}" r="7" fill="#2a1a10"/><circle cx="${mid - 42 + (i % 2) * 70}" cy="${y - 2 + (i % 3) * 18}" r="3" fill="#6b4a32" opacity="0.6"/>`);
+});
+let wrack = '';
+for (let i = 0; i < 300; i++) {
+  const x = rnd() * BU, y = HWM + (rnd() - 0.5) * 26 + Math.sin(x / 90) * 10;
+  wrack += `<ellipse cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" rx="${(rnd() * 5 + 1).toFixed(1)}" ry="${(rnd() * 2 + 0.6).toFixed(1)}" fill="${rnd() > 0.5 ? '#0a1410' : '#c9d2c6'}" opacity="${(rnd() * 0.5 + 0.2).toFixed(2)}"/>`;
+}
+let hwm = `M0 ${HWM}`;
+for (let x = 0; x <= BU + 25; x += 25) hwm += ` L${x} ${(HWM + Math.sin(x / 90) * 10 + Math.sin(x / 23) * 3).toFixed(1)}`;
+
+const svg = `
+<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  <defs>
+    <filter id="woodGrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0025 0.11" numOctaves="4" seed="17"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.02  0 0 0 0 0.04  0 0 0 0 0.05  1.9 0 0 0 -0.75"/>
+    </filter>
+    <filter id="woodLight" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.004 0.2" numOctaves="3" seed="29"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.55  0 0 0 0 0.6  0 1.8 0 0 -1.05"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.55"/></feComponentTransfer>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="blur60" filterUnits="userSpaceOnUse" x="-200" y="-200" width="${BU + 400}" height="2960"><feGaussianBlur stdDeviation="60"/></filter>
+    <linearGradient id="below" x1="0" y1="${HWM}" x2="0" y2="2560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0c2a2a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#020606" stop-opacity="0.8"/>
+    </linearGradient>
+    <radialGradient id="vigBack" cx="50%" cy="46%" r="78%">
+      <stop offset="50%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="spineShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity="0.78"/>
+      <stop offset="0.5" stop-color="#05090c" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.78"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="scale(${S}) translate(0, ${-CROP})">
+    <rect width="${BU}" height="2560" fill="#1d2c35"/>
+    <rect width="${BU}" height="2560" filter="url(#woodGrain)"/>
+    <rect width="${BU}" height="2560" filter="url(#woodLight)" opacity="0.5"/>
+    ${planks}
+    ${nails}
+    <ellipse cx="800" cy="1150" rx="900" ry="1000" fill="#9cc4d6" opacity="0.08" filter="url(#blur60)"/>
+    <path d="${hwm} L${BU + 25} 2560 L0 2560 Z" fill="url(#below)"/>
+    <path d="${hwm}" stroke="#d6ddd2" stroke-width="5" fill="none" opacity="0.35" filter="url(#soft)"/>
+    ${wrack}
+    <rect width="1600" height="2560" fill="url(#vigBack)"/>
+  </g>
+
+  <!-- spine: darker band so small fold variances never show a seam -->
+  <rect x="${SPINE_X - 4}" y="0" width="${SPINE_W + 8}" height="${H}" fill="url(#spineShade)"/>
+  <rect x="${SPINE_X + 10}" y="0" width="2" height="${H}" fill="#d8ad5e" opacity="0.35"/>
+  <rect x="${SPINE_X + SPINE_W - 12}" y="0" width="2" height="${H}" fill="#d8ad5e" opacity="0.35"/>
+
+  <image href="front-print.png" x="${FRONT_X}" y="0" width="${W - FRONT_X}" height="${H}" preserveAspectRatio="none"/>
+
+  <rect width="${W}" height="${H}" filter="url(#grain)" opacity="0.08" style="mix-blend-mode:overlay"/>
+</svg>`;
+wrap.insertAdjacentHTML('beforeend', svg);
+
+// ---- back copy (inches from the back panel's outer bleed edge; trim starts at 0.125) ----
+const L = px(0.6), R = px(0.5);                     // generous side margins inside trim
+const colW = BACK_W - L - R;
+const add = (cls, x, y, w, html, extra = '') =>
+  wrap.insertAdjacentHTML('beforeend', `<div class="t ${cls}" style="left:${x}px;top:${y}px;width:${w}px;${extra}">${html}</div>`);
+
+add('hook', L, px(0.68), colW, `<span class="a">THE FIRST WIFE DROWNED.</span><span class="b">THE CAMERA NEVER STOPPED RECORDING.</span>`);
+add('blurb', L + px(0.05), px(1.62), colW - px(0.1), `
+  <p>Wrackline House stands alone on a tidal island off the coast of Maine. Twice a day, the sea swallows the only road to the mainland. Three years ago, Owen Strand’s first wife walked into that sea and never came back.</p>
+  <p>At least, that’s the story everyone in Calder Harbor tells.</p>
+  <p>On her first morning as Owen’s new bride, Thea finds an old brass key on the bedroom windowsill. It opens the guest house her husband keeps locked. Inside, behind a dusty curtain, a hidden camera is pointed straight at their bed.</p>
+  <p>Its light just turned blue. Someone is watching the feed. <span class="now" style="white-space:nowrap">Right now.</span></p>
+  <p>And Thea has a secret of her own. Three years ago, she was the last person Marin ever spoke to.</p>`);
+wrap.insertAdjacentHTML('beforeend', `<div class="rule" style="left:${L + px(0.9)}px;top:${px(5.3)}px;width:${colW - px(1.8)}px"></div>`);
+add('pull', L, px(5.4), colW, `If something happens to me tonight,<br>it won’t be the sea.`);
+add('bio', L + px(0.2), px(6.16), colW - px(0.4), `<b>L.K. VALE</b> writes fast-paced psychological thrillers filled with domestic secrets, unreliable narrators, and late-night twists.`);
+
+// bottom-left: kept clear of KDP's barcode area (bottom right of the back, 2 x 1.2 in)
+add('meta', L, px(7.9), px(2.7), `FICTION / THRILLERS<br>THE WRACKLINE FILES · BOOK ONE`);
+
+// ---- spine (title reads top to bottom, US convention) ----
+const spineFont = Math.min(52, SPINE_W * 0.56);
+wrap.insertAdjacentHTML('beforeend', `
+  <div class="spine-t" style="left:${SPINE_X + SPINE_W / 2 + spineFont * 0.55}px;top:${px(0.62)}px;height:${spineFont * 1.1}px">
+    <span class="st" style="font-size:${spineFont}px">THE GUEST HOUSE <span class="k">KEY</span></span>
+  </div>
+  <div class="spine-t" id="spineAuthor" style="left:${SPINE_X + SPINE_W / 2 + spineFont * 0.45}px;top:0;height:${spineFont * 0.9}px">
+    <span class="sa" style="font-size:${spineFont * 0.72}px">L.K. VALE</span>
+  </div>`);
+
+// ---- guides (preview only: never in the KDP file) ----
+if (GUIDES) {
+  const g = (x, y, w, h, c, dash) => wrap.insertAdjacentHTML('beforeend',
+    `<div class="guide" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;border:4px ${dash ? 'dashed' : 'solid'} ${c}"></div>`);
+  const b = px(BLEED), safe = px(0.125);
+  g(b, b, W - 2 * b, H - 2 * b, '#ff3b30');                                  // trim
+  g(b + safe, b + safe, BACK_W - b - 2 * safe, H - 2 * b - 2 * safe, '#34c759', true); // back safe area
+  g(FRONT_X + safe, b + safe, W - FRONT_X - b - 2 * safe, H - 2 * b - 2 * safe, '#34c759', true);
+  g(SPINE_X, 0, SPINE_W, H, '#ffcc00');                                       // spine
+  g(SPINE_X - px(0.25) - px(2), H - b - px(0.25) - px(1.2), px(2), px(1.2), '#0a84ff'); // barcode
+  wrap.insertAdjacentHTML('beforeend', `<div class="guide t meta" style="left:${SPINE_X - px(2.2)}px;top:${H - b - px(0.25) - px(0.8)}px;color:#0a84ff">KDP BARCODE AREA</div>`);
+}
+
+Promise.all(['900 80px "Playfair Display"', '500 50px "EB Garamond"', '600 50px "EB Garamond"',
+  'italic 500 60px "Cormorant Garamond"', '300 30px Oswald', '400 30px Oswald', '500 30px Oswald']
+  .map(f => document.fonts.load(f))).then(() => document.fonts.ready).then(() => {
+  // author sits at the foot of the spine
+  const a = document.getElementById('spineAuthor');
+  a.style.top = (H - px(0.62) - a.getBoundingClientRect().height) + 'px';
+  const done = () => document.body.setAttribute('data-ready', '1');
+  const probe = new Image(); probe.onload = done; probe.onerror = done; probe.src = 'front-print.png';
+});
+</script>
+</body>
+</html>

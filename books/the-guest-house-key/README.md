@@ -30,6 +30,8 @@
 
 **Upload to KDP (recommended):** Upload [`manuscript/the-guest-house-key-KDP-ebook.docx`](manuscript/the-guest-house-key-KDP-ebook.docx) directly as the eBook manuscript. It uses Heading 1 chapters, real page breaks, no headers, footers or page numbers, and a real Word Table of Contents field (what KDP's TOC check looks for). Rebuild it with `manuscript/build-kdp-ebook.sh`. Every KDP screen and field is covered in [`05-kdp-step-by-step-setup.md`](05-kdp-step-by-step-setup.md).
 
+**Paperback:** upload [`print/the-guest-house-key-paperback-interior.pdf`](print/the-guest-house-key-paperback-interior.pdf) (110 pages, 5.5x8.5 in, cream) and [`print/the-guest-house-key-paperback-cover.pdf`](print/the-guest-house-key-paperback-cover.pdf) (full wrap, 0.275 in spine). ISBN 9798153111254, imprint Independently published. Every paperback screen is covered in [`06-kdp-paperback-setup.md`](06-kdp-paperback-setup.md), and rebuilding is covered in [`print/README.md`](print/README.md).
+
 **Kindle Create import:** Open [`manuscript/the-guest-house-key-kindle-create.docx`](manuscript/the-guest-house-key-kindle-create.docx) in Kindle Create. It's generated from the combined Markdown with a page break before every chapter, centered scene breaks, and `Heading 2` chapter titles that Kindle Create detects automatically.
 
 To regenerate it after edits:
@@ -39,7 +41,7 @@ cd manuscript && pandoc the-guest-house-key-manuscript.md -t docx --lua-filter=k
 ```
 
 **Before you publish:**
-- Replace the ISBN placeholders on the copyright page.
+- Paperback ISBN 9798153111254 is printed on the paperback copyright page. The eBook needs no ISBN.
 - The author name is **L.K. Vale** everywhere: cover, title page, and KDP. Enter it in KDP's Author field exactly as `L.K. Vale` (first name `L.K.`, last name `Vale`) so it matches the cover.
 - The copyright belongs to the company: `© 2026 HELAO2 (PVT) LTD. All rights reserved.` HELAO2 (PVT) LTD is also the publisher. The bio doesn't name a location.
 - Upload `art/final/cover-FINAL-ebook.jpg` as the eBook cover. KDP requires JPG or TIFF.
