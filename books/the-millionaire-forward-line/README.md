@@ -13,7 +13,9 @@
 | 3. Chapter 4: Cash Flow Is Oxygen | [`manuscript/chapter-04.md`](manuscript/chapter-04.md) | ✅ Done |
 | 3. Chapter 5: Pay Yourself First, Then Pay the Business | [`manuscript/chapter-05.md`](manuscript/chapter-05.md) | ✅ Done |
 | 3. Chapter 6: Get the Business Out of Your Head | [`manuscript/chapter-06.md`](manuscript/chapter-06.md) | ✅ Done |
-| 3. Chapters 7–10 (2 per batch) | `manuscript/` | ⏳ Next: Chapters 7–8 |
+| 3. Chapter 7: Grow Only What Pays You | [`manuscript/chapter-07.md`](manuscript/chapter-07.md) | ✅ Done |
+| 3. Chapter 8: Debt, Risk, and the Disasters You Can See Coming | [`manuscript/chapter-08.md`](manuscript/chapter-08.md) | ✅ Done |
+| 3. Chapters 9–10 | `manuscript/` | ⏳ Next: final batch |
 | 3. Back matter (review request, author bio, next steps) | `manuscript/99-back-matter.md` | ⏳ Final batch |
 | 4. Cover art and upload package | `04-kdp-cover-and-upload-package.md` | ⏳ |
 
