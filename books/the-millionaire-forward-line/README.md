@@ -9,7 +9,9 @@
 | 3. Front matter + Introduction | [`manuscript/00-front-matter.md`](manuscript/00-front-matter.md) | ✅ Done |
 | 3. Chapter 1: The Business Is Not the Wealth | [`manuscript/chapter-01.md`](manuscript/chapter-01.md) | ✅ Done |
 | 3. Chapter 2: Know Your Numbers Before They Know You | [`manuscript/chapter-02.md`](manuscript/chapter-02.md) | ✅ Done |
-| 3. Chapters 3–10 (2 per batch) | `manuscript/` | ⏳ Next: Chapters 3–4 |
+| 3. Chapter 3: Price Like You Plan to Stay in Business | [`manuscript/chapter-03.md`](manuscript/chapter-03.md) | ✅ Done |
+| 3. Chapter 4: Cash Flow Is Oxygen | [`manuscript/chapter-04.md`](manuscript/chapter-04.md) | ✅ Done |
+| 3. Chapters 5–10 (2 per batch) | `manuscript/` | ⏳ Next: Chapters 5–6 |
 | 3. Back matter (review request, author bio, next steps) | `manuscript/99-back-matter.md` | ⏳ Final batch |
 | 4. Cover art and upload package | `04-kdp-cover-and-upload-package.md` | ⏳ |
 
